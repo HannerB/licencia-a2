@@ -1,6 +1,6 @@
 # Despliegue en el VPS: licencia.hanner.dev
 
-Decidido con Hanner el 28/11/2026. El simulador deja de ser un Artifact de claude.ai, porque ahí no guardaba el progreso, y pasa a ser una **app web propia** en su VPS. Tiene login y guarda el progreso en una base de datos, así que se ve igual en el celular y en el computador.
+Decidido con Hanner el 28/11/2026. **En línea desde el 28/11/2026.** El simulador deja de ser un Artifact de claude.ai, porque ahí no guardaba el progreso, y pasa a ser una **app web propia** en su VPS. Tiene login y guarda el progreso en una base de datos, así que se ve igual en el celular y en el computador.
 
 ## Decisiones
 
@@ -79,4 +79,4 @@ Decidido con Hanner el 28/11/2026. El simulador deja de ser un Artifact de claud
 bash deploy/publicar.sh
 ```
 
-El script entra al VPS por SSH, hace `git pull` y `docker compose up -d --build`. El host y la llave los toma de las variables `LICENCIA_SSH` y `LICENCIA_SSH_KEY`, que están en `CLAUDE.local.md`. Cada vez que cambian preguntas, fichas o imágenes: commit, push y publicar.
+El script entra al VPS por SSH, hace `git pull` y `sudo docker compose up -d --build` (el usuario del VPS no está en el grupo docker). El host y la llave los toma de las variables `LICENCIA_SSH` y `LICENCIA_SSH_KEY`, que están en `CLAUDE.local.md`. Cada vez que cambian preguntas, fichas o imágenes: commit, push y publicar.

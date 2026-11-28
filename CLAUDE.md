@@ -37,7 +37,7 @@ Estado al 27/11/2026: el examen en los CALE (centros de la UNAD; en Barranquilla
 ## Estado (28/11/2026)
 
 - **Completo para las 11 clases vistas:** 42 fichas del espacio de conocimiento (`temario/`), 794 preguntas (`banco/`) y 150 imágenes (`recursos/`), todo revisado y aprobado.
-- **Simulador:** https://licencia.hanner.dev (en montaje desde el 28/11/2026; lo arma `app/build.mjs` y lo sirve `app/server/server.mjs`). Para publicar una versión: commit, push y `deploy/publicar.sh`.
+- **Simulador:** https://licencia.hanner.dev, en línea desde el 28/11/2026, con HTTPS de certbot. Lo arma `app/build.mjs` y lo sirve `app/server/server.mjs`. Para crear una cuenta hace falta el código de invitación (ver `CLAUDE.local.md`). Para publicar una versión: commit, push y `bash deploy/publicar.sh`.
 - **Calidad del banco:** `python coordinacion/verificar-banco.py` debe dar exit 0. El estándar del fundamento y del largo de las opciones está en `coordinacion/para-preguntas.md`.
 - **Pendiente:** los apuntes de las 4 clases que faltan (Movilidad I y V, Norma V, Señalización IV). Cuando lleguen: coordinación los verifica contra la ley y actualiza o crea fichas; preguntas escribe sobre lo nuevo; la revisora aprueba; el simulador vuelve a publicar.
 
