@@ -1,0 +1,569 @@
+[
+  {
+    "id": "ACT-001",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 118: 'No debe iniciarse la marcha en luz amarilla, ni incrementarse la velocidad durante ese lapso'. Conducta riesgosa bien fundamentada.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-002",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 111. Además es la infracción C.31 (no acatar al agente); se puede mencionar en la explicación, opcional.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-003",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 67 par. 1: 30 m urbano, 60 m carretera. Conducta segura.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-004",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 152 par. 3. Conducta segura. La frase 'con plenitud de garantías' del parágrafo respalda que la prueba es exigible.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-005",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 118 y D.4. Riesgosa.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-006",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Manual ANSV pág. 38: 'delegando un conductor elegido'. Segura.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-007",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 118: ya dentro del cruce se mantiene la prelación. Riesgosa.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-008",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 111 y C.31. Segura.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-009",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 67 par. 1. Riesgosa.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-010",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 152 par. 3. La redacción 'puede terminar tratándose como darse a la fuga' es prudente: el parágrafo exige que el conductor haya sido requerido; está bien no afirmarlo como automático. Riesgosa.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-011",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 135 (5 días hábiles) y 136 (audiencia y pruebas). Tema provisional normas.infracciones-y-multas aceptado; cuando exista normas.comparendo-y-procedimiento, reapuntar (sube versión). Segura.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-012",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 135/136. Riesgosa. Misma nota de tema que ACT-011.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-013",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 67 par. 2. Segura.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-014",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 67 par. 2 y art. 131 C.32. Riesgosa.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-015",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Manual ANSV pág. 38 ('el conductor cree que tiene el control'). Riesgosa.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-016",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 118. Segura.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-017",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Arts. 111 y 116. Segura.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-018",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Arts. 116 y C.31. Riesgosa.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-019",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 67 y C.7. Riesgosa.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-020",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 67. Segura.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-011",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "v2: solo cambió el tema a normas.comparendo-y-procedimiento (ficha ya lista).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-012",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "v2: solo cambió el tema a normas.comparendo-y-procedimiento (ficha ya lista).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-021",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-022",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-023",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-024",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-025",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-026",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-027",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-028",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-029",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-030",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-031",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-032",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-033",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-034",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-035",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-036",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-037",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-038",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-039",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-040",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-041",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-042",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-043",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-044",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-045",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-046",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-047",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-048",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-049",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-050",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-051",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-052",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-053",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-054",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-055",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-056",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-057",
+    "version": 1,
+    "veredicto": "corregir",
+    "nota": "La regla mezcla dos infracciones: la D.5 es conducir sobre aceras o vías peatonales; estacionar sobre el andén está prohibido por el art. 76 numeral 1 y es la C.2 (estacionar en sitio prohibido, 15 SMDLV). Como la afirmación habla de subir la moto para estacionarla, citar art. 76 num. 1 y C.2 (y, si se quiere, la D.5 por el tramo que se conduce sobre el andén), y corregir «30 SMDLV» en la explicación.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-058",
+    "version": 1,
+    "veredicto": "corregir",
+    "nota": "Misma mezcla: la explicación dice «evita la infracción D.5»; para estacionar en el andén la infracción es la C.2 (art. 76 num. 1). Ajustar la referencia.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-059",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-060",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-061",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-062",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-063",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-064",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-065",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-066",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-067",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-068",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-069",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-070",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-071",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-072",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-073",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-074",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-075",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-076",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-077",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Afirmación clara, conducta bien clasificada (riesgosa/segura), regla y explicación con el porqué, fuente verificada en revisiones anteriores (arts. 60, 64, 67, 68, 74, 94, 96, 106, 131, 135–136, 152; manual ANSV págs. 27, 33–41, 49, 65, 101–103).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-057",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Referencia corregida a C.2 y art. 76 num. 1.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "ACT-058",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Referencia corregida a C.2 y art. 76 num. 1.",
+    "fecha": "2026-11-28"
+  }
+]

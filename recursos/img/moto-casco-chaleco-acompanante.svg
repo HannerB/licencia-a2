@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300" width="360" height="300" role="img" aria-label="Moto con conductor y un acompañante, los dos con casco abrochado y chaleco reflectivo, y la luz delantera encendida de día">
+  <rect x="0" y="0" width="360" height="300" rx="16" fill="#ffffff"/>
+  <rect x="1" y="1" width="358" height="298" rx="15" fill="none" stroke="#e4e4e4" stroke-width="2"/>
+
+  <circle cx="90" cy="220" r="36" fill="none" stroke="#15171c" stroke-width="6"/>
+  <circle cx="290" cy="220" r="36" fill="none" stroke="#15171c" stroke-width="6"/>
+  <polyline points="90,220 90,190 130,175 250,175 290,190 290,220" fill="none" stroke="#15171c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="298" cy="178" r="12" fill="#f2e6c8" stroke="#e2a82f" stroke-width="3"/>
+  <path d="M310 178 l24 0" stroke="#f2e6c8" stroke-width="8" stroke-linecap="round" opacity="0.6"/>
+
+  <circle cx="190" cy="98" r="16" fill="#15171c"/>
+  <rect x="172" y="128" width="36" height="40" rx="8" fill="#e2a82f"/>
+  <line x1="190" y1="168" x2="185" y2="218" stroke="#15171c" stroke-width="8" stroke-linecap="round"/>
+  <line x1="190" y1="168" x2="220" y2="200" stroke="#15171c" stroke-width="7" stroke-linecap="round"/>
+
+  <circle cx="230" cy="78" r="16" fill="#15171c"/>
+  <rect x="212" y="108" width="36" height="40" rx="8" fill="#e2a82f"/>
+  <line x1="230" y1="148" x2="225" y2="198" stroke="#15171c" stroke-width="8" stroke-linecap="round"/>
+  <line x1="230" y1="130" x2="200" y2="150" stroke="#15171c" stroke-width="7" stroke-linecap="round"/>
+
+  <text x="180" y="270" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#5a5f6b">casco y chaleco en los dos, luz encendida</text>
+</svg>

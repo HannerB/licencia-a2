@@ -1,0 +1,146 @@
+[
+  {
+    "id": "moto-partes",
+    "descripcion": "Moto de calle vista de lado, con etiquetas en las partes que hay que ubicar: tablero (testigos), manigueta del freno delantero, pedal del freno trasero, acelerador (puño derecho), embrague, palanca de cambios, depósito del líquido de frenos, faro, stop, direccionales, espejos, llantas, kit de arrastre, tanque, estribos, escape y placa trasera. Dibujo limpio, sin fondo de calle.",
+    "referencia": "manual-ansv págs. 61, 96–98, 101–102; ley-769 art. 45 (una sola placa, trasera y reflectiva)",
+    "usada_en": [
+      "vehiculo.moto-saberes-esenciales"
+    ]
+  },
+  {
+    "id": "moto-revision-preoperacional",
+    "descripcion": "Moto vista de lado con los 6 puntos de la revisión preoperacional resaltados y numerados: 1 líquidos (aceite, líquido de frenos, combustible), 2 frenos (manigueta, pedal, disco), 3 sistema eléctrico (faro, stop, direccionales, pito), 4 llantas, 5 espejos, 6 kit de arrastre. Un rótulo: 'Con la moto apagada · menos de 10 minutos'.",
+    "referencia": "manual-ansv pág. 65",
+    "usada_en": [
+      "vehiculo.revision-preoperacional"
+    ]
+  },
+  {
+    "id": "moto-kit-de-arrastre",
+    "descripcion": "Detalle del kit de arrastre de la moto: el piñón pequeño a la salida del motor, la cadena y la corona grande en la rueda trasera, con sus nombres. Sin otras piezas.",
+    "referencia": "manual-ansv pág. 65 (nombra el kit de arrastre); sus partes son de clase (apuntes: Normas 1)",
+    "usada_en": [
+      "vehiculo.revision-preoperacional"
+    ]
+  },
+  {
+    "id": "diagrama-seguridad-activa-pasiva",
+    "descripcion": "Dos columnas. Izquierda, 'Seguridad activa: evita el choque (antes)': frenos y ABS, luces, dirección y llantas, suspensión, control de estabilidad. Derecha, 'Seguridad pasiva: reduce las lesiones (durante)': cinturón, airbag, apoyacabezas, habitáculo; y en la moto, el casco. Un icono simple por elemento.",
+    "referencia": "manual-ansv págs. 66, 80–82, 92",
+    "usada_en": [
+      "vehiculo.seguridad-activa-y-pasiva"
+    ]
+  },
+  {
+    "id": "diagrama-labrado-llanta",
+    "descripcion": "Corte transversal de la banda de una llanta: los surcos del labrado, el testigo de desgaste en el fondo de un surco y una regla que mide la profundidad. Rótulos: 'Mínimo moto: 1 mm (NTC 5375)' y 'Aconsejable: más de 3 mm (manual ANSV)'.",
+    "referencia": "manual-ansv pág. 76; NTC 5375:2012 num. 7.9",
+    "usada_en": [
+      "vehiculo.llantas"
+    ]
+  },
+  {
+    "id": "diagrama-desgaste-presion",
+    "descripcion": "Tres bandas de rodamiento vistas de frente, lado a lado: 'Presión correcta' (desgaste parejo), 'Exceso de aire' (gastada en el centro) y 'Falta de aire' (gastada en los bordes).",
+    "referencia": "manual-ansv pág. 76",
+    "usada_en": [
+      "vehiculo.llantas"
+    ]
+  },
+  {
+    "id": "diagrama-kit-carretera",
+    "descripcion": "Los 9 elementos del equipo de prevención y seguridad, dibujados y con su nombre: gato, cruceta, dos triángulos reflectivos, botiquín, extintor, dos tacos, caja de herramientas (alicate, destornilladores, llave de expansión, llaves fijas), llanta de repuesto y linterna.",
+    "referencia": "ley-769 art. 30; manual-ansv pág. 83",
+    "usada_en": [
+      "vehiculo.equipo-de-prevencion"
+    ]
+  },
+  {
+    "id": "diagrama-triangulos-distancia",
+    "descripcion": "Vista desde arriba de una vía: vehículo varado en su carril y un triángulo reflectivo detrás, en el mismo carril, con la cara reflectiva hacia los vehículos que se acercan. Debajo, las distancias: manual ANSV 12 m (vía residencial, 30 km/h), 24 m (arteria, 60 km/h), 44 m (carretera); ley en zona rural: señales entre 50 y 100 m adelante y atrás, con el vehículo fuera de la zona transitable.",
+    "referencia": "manual-ansv pág. 84; ley-769 art. 79",
+    "usada_en": [
+      "vehiculo.equipo-de-prevencion"
+    ]
+  },
+  {
+    "id": "moto-postura-correcta",
+    "descripcion": "Motociclista sentado en la moto, de perfil, con los 7 puntos de la postura numerados: 1 postura (brazos manejan la moto, unos 120°), 2 asiento adelantado (brazos un poco doblados), 3 codos relajados, 4 manos firmes a la altura de los codos o más abajo y muñeca derecha plana, 5 caderas centradas, 6 rodillas contra el tanque, 7 pies firmes en los estribos.",
+    "referencia": "manual-ansv págs. 96–97",
+    "usada_en": [
+      "vehiculo.puesta-en-marcha"
+    ]
+  },
+  {
+    "id": "moto-casco-ajuste",
+    "descripcion": "Cabeza de perfil con el casco bien puesto: la cabeza totalmente dentro del casco, la correa abrochada por debajo de la mandíbula (no sobre el mentón) con un espacio de 1 cm entre la correa y el cuello. Recuadro aparte: casco abatible con la mentonera cerrada. Sin placa pintada en el casco (la Ley 2251 de 2022 prohíbe exigirla).",
+    "referencia": "manual-ansv pág. 93; res-45295 art. 7.4.4; ley-769 art. 96 num. 5",
+    "usada_en": [
+      "vehiculo.moto-proteccion-personal"
+    ]
+  },
+  {
+    "id": "moto-elementos-proteccion",
+    "descripcion": "Motociclista de pie con el equipo completo y cada elemento señalado: casco certificado abrochado (obligatorio), chaleco o chaqueta reflectiva (obligatorio de 18:00 a 6:00 y con poca visibilidad), guantes, chaqueta, rodilleras y botas que cubren el tobillo, sin cordones (recomendados).",
+    "referencia": "manual-ansv págs. 92, 102; ley-769 arts. 94, 96",
+    "usada_en": [
+      "vehiculo.moto-proteccion-personal"
+    ]
+  },
+  {
+    "id": "moto-frenos-controles",
+    "descripcion": "Esquema de la moto con los dos controles de freno y a qué rueda llega cada uno: la manigueta del freno delantero (en el manubrio) a la rueda de adelante y el pedal del freno trasero a la de atrás. Recuadro 'CBS': un solo control frena las dos ruedas. Recuadro 'ABS': la rueda no se bloquea al frenar fuerte.",
+    "referencia": "manual-ansv págs. 61, 94, 98",
+    "usada_en": [
+      "vehiculo.moto-frenos-abs-cbs"
+    ]
+  },
+  {
+    "id": "moto-visibilidad-dia-noche",
+    "descripcion": "Dos escenas lado a lado. 'De día': moto en la vía con la luz delantera y la trasera encendidas. 'De 18:00 a 6:00': conductor y acompañante con chaleco reflectivo visible (no tapado por un morral) y las luces encendidas.",
+    "referencia": "ley-769 arts. 94 y 96 nums. 2 y 4; manual-ansv págs. 74, 95",
+    "usada_en": [
+      "vehiculo.moto-luces-y-visibilidad"
+    ]
+  },
+  {
+    "id": "diagrama-regla-3-segundos",
+    "descripcion": "Vista lateral o desde arriba de una vía: un carro pasa junto a un poste y una moto viene detrás. Globos de conteo: 'mil ciento uno, mil ciento dos, mil ciento tres'. La moto llega al poste cuando termina de contar.",
+    "referencia": "manual-ansv pág. 96",
+    "usada_en": [
+      "vehiculo.moto-tecnicas-y-maniobras"
+    ]
+  },
+  {
+    "id": "diagrama-curva-moto",
+    "descripcion": "Curva vista desde arriba con la trayectoria de una moto y tres puntos marcados: inicio (frenos ya sueltos, empieza a inclinar), medio o ápice (hacia donde se dirige la moto) y salida (acelera progresivamente mientras endereza). Una línea punteada muestra la mirada del motociclista hacia el punto de fuga.",
+    "referencia": "manual-ansv págs. 99–100",
+    "usada_en": [
+      "vehiculo.moto-tecnicas-y-maniobras"
+    ]
+  },
+  {
+    "id": "diagrama-maniobras-a2",
+    "descripcion": "Pista de maniobras vista desde arriba: franja angosta de 25 cm de ancho por 4 m de largo; eslalon lento (máximo 30 km/h) con conos cada 3,75 m; eslalon rápido (mínimo 30 km/h) con conos cada 7 m; y un recorrido en ocho. Con las medidas escritas.",
+    "referencia": "manual-ansv pág. 104",
+    "usada_en": [
+      "vehiculo.moto-tecnicas-y-maniobras"
+    ]
+  },
+  {
+    "id": "moto-acompanante-subir",
+    "descripcion": "Acompañante subiendo a la moto por el lado izquierdo: una mano en el hombro del conductor, el pie izquierdo en el reposapiés y la pierna derecha pasando sobre el asiento. El conductor con los dos pies en el suelo y la mano en el freno delantero. El escape, del otro lado, marcado como zona caliente.",
+    "referencia": "manual-ansv pág. 101",
+    "usada_en": [
+      "vehiculo.moto-acompanante"
+    ]
+  },
+  {
+    "id": "moto-acompanante-posicion",
+    "descripcion": "Conductor y acompañante en marcha, de perfil: el acompañante lo más adelante posible sin invadir el puesto del conductor, a horcajadas, con los pies en los reposapiés y los brazos alrededor de la cintura del conductor; el morral lo lleva puesto el acompañante, no va entre los dos; ambos con casco. Recuadro con una X: acompañante agarrado de los hombros del conductor.",
+    "referencia": "manual-ansv págs. 101–103",
+    "usada_en": [
+      "vehiculo.moto-acompanante"
+    ]
+  }
+]

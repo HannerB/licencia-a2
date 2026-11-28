@@ -1,0 +1,14 @@
+[
+  {
+    "id": "agente-de-frente",
+    "descripcion": "Agente de tránsito de pie, de frente al conductor (o de espalda), con los brazos pegados al cuerpo, sin extenderlos. Indica que la circulación está cerrada.",
+    "referencia": "Ley 769 de 2002, artículo 116",
+    "usada_en": ["SEN-004"]
+  },
+  {
+    "id": "mano-giro-derecha",
+    "descripcion": "Motociclista sobre su moto, con el brazo izquierdo extendido hacia afuera formando escuadra, con la mano hacia arriba. Señal manual para indicar un giro a la derecha o cambio de carril.",
+    "referencia": "Ley 769 de 2002, artículo 67",
+    "usada_en": ["SEN-005"]
+  }
+]

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 320" width="340" height="320" role="img" aria-label="Esquina urbana vista desde arriba: vehículo estacionado paralelo al andén, a máximo 30 centímetros de la llanta al andén y mínimo 5 metros de la esquina">
+  <rect x="0" y="0" width="340" height="320" rx="16" fill="#ffffff"/>
+  <rect x="1" y="1" width="338" height="318" rx="15" fill="none" stroke="#e4e4e4" stroke-width="2"/>
+
+  <rect x="20" y="20" width="300" height="200" fill="#f4f5f7"/>
+  <rect x="20" y="20" width="80" height="200" fill="#eceef1"/>
+  <rect x="96" y="20" width="6" height="200" fill="#9aa0ad"/>
+
+  <rect x="110" y="110" width="140" height="42" rx="8" fill="none" stroke="#15171c" stroke-width="4"/>
+  <line x1="102" y1="131" x2="110" y2="131" stroke="#c9871f" stroke-width="3"/>
+  <text x="100" y="125" text-anchor="end" font-family="Arial, sans-serif" font-weight="700" font-size="12" fill="#c9871f">máx 30 cm</text>
+
+  <line x1="250" y1="90" x2="320" y2="90" stroke="#c9871f" stroke-width="3"/>
+  <line x1="250" y1="82" x2="250" y2="98" stroke="#c9871f" stroke-width="3"/>
+  <line x1="320" y1="20" x2="320" y2="98" stroke="#c9871f" stroke-width="3"/>
+  <text x="285" y="78" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="12" fill="#c9871f">mín 5 m</text>
+  <text x="300" y="60" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#5a5f6b">esquina</text>
+</svg>

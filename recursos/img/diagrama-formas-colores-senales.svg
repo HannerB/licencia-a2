@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 340" width="440" height="340" role="img" aria-label="Formas y colores de las señales: reglamentaria, PARE, CEDA EL PASO, sentido único, preventiva, preventiva de usuarios vulnerables, informativa de destino, informativa de servicios, turística, de obra y de evento especial">
+  <rect x="0" y="0" width="440" height="340" rx="16" fill="#ffffff"/>
+  <rect x="1" y="1" width="438" height="338" rx="15" fill="none" stroke="#e4e4e4" stroke-width="2"/>
+  <g font-family="Arial, sans-serif" font-size="10" text-anchor="middle" fill="#15171c">
+    <!-- fila 1 -->
+    <circle cx="50" cy="45" r="26" fill="#ffffff" stroke="#c81e2b" stroke-width="5"/>
+    <text x="50" y="82">Reglamentaria</text>
+
+    <polygon points="140,20 161,31 172,52 161,73 140,84 119,73 108,52 119,31" fill="#c81e2b" stroke="#ffffff" stroke-width="3"/>
+    <text x="140" y="97">PARE</text>
+
+    <polygon points="230,22 260,78 200,78" fill="#ffffff" stroke="#c81e2b" stroke-width="5"/>
+    <text x="230" y="97">CEDA EL PASO</text>
+
+    <rect x="295" y="28" width="60" height="34" rx="4" fill="#15171c"/>
+    <polygon points="310,45 335,37 335,53" fill="#ffffff"/>
+    <text x="325" y="82">Sentido único</text>
+
+    <polygon points="405,18 433,45 405,72 377,45" fill="#f2c230" stroke="#15171c" stroke-width="3"/>
+    <text x="405" y="97">Preventiva</text>
+
+    <!-- fila 2 -->
+    <polygon points="50,135 78,162 50,189 22,162" fill="#b4d343" stroke="#15171c" stroke-width="3"/>
+    <text x="50" y="203" font-size="9">Prev. vulnerables</text>
+
+    <rect x="115" y="140" width="60" height="38" rx="3" fill="#1a6b4a"/>
+    <text x="145" y="163" font-size="9" fill="#ffffff">DESTINO</text>
+    <text x="145" y="203">Informativa destino</text>
+
+    <rect x="205" y="140" width="60" height="38" rx="3" fill="#1b4f8f"/>
+    <rect x="218" y="149" width="34" height="20" fill="#ffffff"/>
+    <text x="235" y="203">Inf. de servicios</text>
+
+    <rect x="295" y="140" width="60" height="38" rx="3" fill="#6b4a33"/>
+    <text x="325" y="163" font-size="9" fill="#ffffff">PLAYA</text>
+    <text x="325" y="203">Turística</text>
+
+    <polygon points="405,130 433,157 405,184 377,157" fill="#e2772e" stroke="#15171c" stroke-width="3"/>
+    <text x="405" y="203">Obra</text>
+
+    <!-- fila 3 -->
+    <polygon points="140,250 168,277 140,304 112,277" fill="#f06292" stroke="#15171c" stroke-width="3"/>
+    <text x="140" y="318">Evento especial</text>
+  </g>
+</svg>

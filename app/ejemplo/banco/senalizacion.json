@@ -1,0 +1,54 @@
+[
+  {
+    "id": "EJ-SEN-001",
+    "version": 1,
+    "nucleo": "senalizacion",
+    "tema": "senalizacion.reglamentarias",
+    "tipo": "conocimiento",
+    "situacion": "Hanner llega en su moto a una intersección sin agente ni semáforo y ve esta señal.",
+    "enunciado": "¿Qué debe hacer al ver esta señal?",
+    "opciones": {
+      "A": "Reducir la velocidad y seguir si no viene nadie.",
+      "B": "Detenerse por completo, verificar y continuar solo cuando sea seguro.",
+      "C": "Pitar para avisar que va a pasar y continuar."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "La señal PARE obliga a una detención total, no solo a bajar la velocidad.",
+      "explicacion": "A: una reducción no es una detención; sigue siendo una infracción. B: correcto, es lo único que cumple con una señal reglamentaria de PARE. C: pitar no reemplaza la obligación de detenerse.",
+      "fuentes": [{ "doc": "manual-senalizacion", "ref": "cap. 2, señal SR-01" }]
+    },
+    "imagen": { "id": "ejemplo-senal-pare", "alt": "Señal octogonal roja con la palabra PARE en blanco" },
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "EJ-SEN-002",
+    "version": 1,
+    "nucleo": "senalizacion",
+    "tema": "senalizacion.semaforos",
+    "tipo": "conocimiento",
+    "situacion": "El semáforo de una intersección está en amarillo intermitente.",
+    "enunciado": "¿Cómo debe interpretarlo un conductor?",
+    "opciones": {
+      "A": "Como una luz roja: debe detenerse siempre.",
+      "B": "Como una zona de precaución: puede pasar reduciendo la velocidad y verificando que esté libre.",
+      "C": "Como una falla del semáforo que puede ignorar."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "El amarillo intermitente indica precaución, no una orden de detenerse como el rojo.",
+      "explicacion": "A: confunde el intermitente con la luz roja fija. B: correcto, es exactamente lo que indica el amarillo intermitente. C: no es una falla a ignorar, es una indicación válida del semáforo.",
+      "fuentes": [{ "doc": "ley-769", "ref": "art. 118" }]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": "Señalización 1",
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  }
+]

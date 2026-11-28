@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 320" width="280" height="320" role="img" aria-label="Espacio de estacionamiento visto desde arriba, delimitado por un rectángulo, con el símbolo de accesibilidad universal demarcado en el centro">
+  <rect x="0" y="0" width="280" height="320" rx="16" fill="#ffffff"/>
+  <rect x="1" y="1" width="278" height="318" rx="15" fill="none" stroke="#e4e4e4" stroke-width="2"/>
+  <rect x="40" y="30" width="200" height="260" fill="none" stroke="#2b67c9" stroke-width="6"/>
+  <g transform="translate(140,160)" fill="#2b67c9">
+    <circle cx="0" cy="-55" r="14"/>
+    <path d="M-10 -30 q10 -10 20 0 l5 35 q-2 8 -10 7 l-6 -28 -4 0 2 50 q-1 8 -9 8 q-8 0 -9 -8 l-4 -40 -8 18 q-4 7 -11 3 q-6 -4 -3 -11 l14 -28 q5 -9 13 -6 z" />
+  </g>
+  <text x="140" y="305" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#5a5f6b">símbolo de accesibilidad universal</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320" role="img" aria-label="Línea de tiempo del comparendo: hasta 5 días pagas 50% más curso, hasta 5 días hábiles presentarte o pedir audiencia, hasta 20 días pagas 75% más curso, después 100% más intereses; si no aceptas, audiencia pública; con alcohol no hay descuento">
+  <rect x="0" y="0" width="400" height="320" rx="16" fill="#ffffff"/>
+  <rect x="1" y="1" width="398" height="318" rx="15" fill="none" stroke="#e4e4e4" stroke-width="2"/>
+  <circle cx="30" cy="40" r="9" fill="#15171c"/>
+  <text x="46" y="44" font-family="Arial, sans-serif" font-weight="700" font-size="12" fill="#15171c">Día 0: comparendo</text>
+  <line x1="30" y1="48" x2="30" y2="230" stroke="#e4e4e4" stroke-width="3"/>
+
+  <g font-family="Arial, sans-serif" font-size="12">
+    <circle cx="30" cy="80" r="6" fill="#2f9e58"/>
+    <text x="46" y="78" fill="#15171c" font-weight="700">Hasta 5 días</text>
+    <text x="46" y="94" fill="#5a5f6b">pagas 50% + curso</text>
+
+    <circle cx="30" cy="125" r="6" fill="#c9871f"/>
+    <text x="46" y="123" fill="#15171c" font-weight="700">Hasta 5 días hábiles</text>
+    <text x="46" y="139" fill="#5a5f6b">presentarte o pedir audiencia</text>
+
+    <circle cx="30" cy="170" r="6" fill="#e2772e"/>
+    <text x="46" y="168" fill="#15171c" font-weight="700">Hasta 20 días</text>
+    <text x="46" y="184" fill="#5a5f6b">pagas 75% + curso</text>
+
+    <circle cx="30" cy="215" r="6" fill="#c81e2b"/>
+    <text x="46" y="213" fill="#15171c" font-weight="700">Después</text>
+    <text x="46" y="229" fill="#5a5f6b">100% + intereses</text>
+  </g>
+
+  <path d="M30 125 q-16 30 0 55" fill="none" stroke="#9aa0ad" stroke-width="2" stroke-dasharray="4 4"/>
+  <rect x="18" y="250" width="364" height="44" rx="8" fill="#f4f5f7" stroke="#e4e4e4" stroke-width="1.5"/>
+  <text x="34" y="268" font-family="Arial, sans-serif" font-weight="700" font-size="12" fill="#15171c">Si no aceptas → audiencia pública → sanción (100%) o absolución</text>
+  <text x="34" y="286" font-family="Arial, sans-serif" font-size="11" fill="#c81e2b">Con alcohol no hay descuento</text>
+</svg>

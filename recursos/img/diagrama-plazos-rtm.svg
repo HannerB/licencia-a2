@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 240" width="440" height="240" role="img" aria-label="Plazos de la revisión técnico-mecánica: la moto la hace por primera vez a los 2 años y luego cada año; el carro particular, por primera vez a los 5 años y luego cada año">
+  <rect x="0" y="0" width="440" height="240" rx="16" fill="#ffffff"/>
+  <rect x="1" y="1" width="438" height="238" rx="15" fill="none" stroke="#e4e4e4" stroke-width="2"/>
+  <g font-family="IBM Plex Mono, monospace" font-size="11" fill="#5a5f6b">
+    <text x="30" y="55" font-family="Arial, sans-serif" font-weight="700" font-size="13" fill="#15171c">Moto</text>
+    <line x1="30" y1="70" x2="410" y2="70" stroke="#e4e4e4" stroke-width="3"/>
+    <g fill="#c9871f">
+      <circle cx="138" cy="70" r="7"/><circle cx="192" cy="70" r="7"/><circle cx="246" cy="70" r="7"/><circle cx="300" cy="70" r="7"/><circle cx="354" cy="70" r="7"/><circle cx="408" cy="70" r="7"/>
+    </g>
+    <text x="30" y="85">0</text><text x="84" y="85">1</text><text x="132" y="85">2 ★</text><text x="186" y="85">3</text><text x="240" y="85">4</text><text x="294" y="85">5</text><text x="348" y="85">6</text><text x="402" y="85">7</text>
+
+    <text x="30" y="145" font-family="Arial, sans-serif" font-weight="700" font-size="13" fill="#15171c">Carro particular</text>
+    <line x1="30" y1="160" x2="410" y2="160" stroke="#e4e4e4" stroke-width="3"/>
+    <g fill="#c9871f">
+      <circle cx="300" cy="160" r="7"/><circle cx="354" cy="160" r="7"/><circle cx="408" cy="160" r="7"/>
+    </g>
+    <text x="30" y="175">0</text><text x="84" y="175">1</text><text x="138" y="175">2</text><text x="192" y="175">3</text><text x="246" y="175">4</text><text x="294" y="175">5 ★</text><text x="348" y="175">6</text><text x="402" y="175">7</text>
+  </g>
+  <text x="220" y="215" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#5a5f6b">★ primera revisión · luego, una marca cada año</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Regla de los 3 segundos: un carro pasa un poste de referencia y la moto, más atrás, cuenta 1101, 1102, 1103 antes de llegar al mismo punto">
+  <rect x="0" y="0" width="400" height="300" rx="16" fill="#ffffff"/>
+  <rect x="1" y="1" width="398" height="298" rx="15" fill="none" stroke="#e4e4e4" stroke-width="2"/>
+
+  <line x1="20" y1="230" x2="380" y2="150" stroke="#e4e4e4" stroke-width="30"/>
+  <line x1="280" y1="40" x2="280" y2="185" stroke="#5a5f6b" stroke-width="5"/>
+  <rect x="270" y="30" width="30" height="20" rx="3" fill="#e2772e"/>
+  <text x="285" y="22" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#5a5f6b">poste</text>
+
+  <rect x="300" y="165" width="48" height="24" rx="5" fill="#5a5f6b"/>
+  <circle cx="312" cy="191" r="7" fill="#15171c"/><circle cx="338" cy="191" r="7" fill="#15171c"/>
+
+  <circle cx="90" cy="222" r="16" fill="none" stroke="#15171c" stroke-width="5"/>
+  <circle cx="140" cy="222" r="16" fill="none" stroke="#15171c" stroke-width="5"/>
+  <polyline points="90,222 90,205 110,198 120,198 140,222" fill="none" stroke="#15171c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <g font-family="IBM Plex Mono, monospace" font-weight="700" font-size="13" fill="#ffffff">
+    <rect x="60" y="150" width="44" height="22" rx="10" fill="#c9871f"/><text x="82" y="166" text-anchor="middle">1101</text>
+    <rect x="110" y="135" width="44" height="22" rx="10" fill="#c9871f"/><text x="132" y="151" text-anchor="middle">1102</text>
+    <rect x="160" y="120" width="44" height="22" rx="10" fill="#c9871f"/><text x="182" y="136" text-anchor="middle">1103</text>
+  </g>
+
+  <text x="200" y="258" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#15171c">Si llegas al poste antes de terminar de</text>
+  <text x="200" y="278" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#c81e2b">contar, vas muy cerca</text>
+</svg>

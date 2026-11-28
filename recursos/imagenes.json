@@ -1,0 +1,1204 @@
+{
+  "imagenes": [
+    {
+      "id": "diagrama-semaforo",
+      "archivo": "diagrama-semaforo.svg",
+      "alt": "Semáforo vertical con las luces roja arriba, amarilla al centro y verde abajo",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, manual-ansv glosario (orden rojo-amarillo-verde)",
+      "estado": "aprobada"
+    },
+    {
+      "id": "diagrama-semaforo-rojo-raya",
+      "archivo": "diagrama-semaforo-rojo-raya.svg",
+      "alt": "Semáforo en rojo con un paso peatonal y una moto detenida antes de la raya, sin pisarla",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, ley-769 art. 118",
+      "estado": "aprobada"
+    },
+    {
+      "id": "agente-de-frente",
+      "archivo": "agente-de-frente.svg",
+      "alt": "Agente de tránsito de pie, de frente al conductor, con los brazos pegados al cuerpo",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, ley-769 art. 116",
+      "estado": "aprobada"
+    },
+    {
+      "id": "agente-de-lado",
+      "archivo": "agente-de-lado.svg",
+      "alt": "Agente de tránsito de perfil, mostrando el costado al conductor, con los brazos abajo",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, ley-769 art. 116",
+      "estado": "aprobada"
+    },
+    {
+      "id": "agente-brazos-90",
+      "archivo": "agente-brazos-90.svg",
+      "alt": "Agente de tránsito de perfil, mostrando el costado, con los dos brazos extendidos a 90 grados y las manos horizontales",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, ley-769 art. 116",
+      "estado": "aprobada"
+    },
+    {
+      "id": "mano-giro-izquierda",
+      "archivo": "mano-giro-izquierda.svg",
+      "alt": "Motociclista visto desde atrás, con el brazo izquierdo extendido horizontalmente, señalando un giro a la izquierda",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, ley-769 art. 67",
+      "estado": "aprobada"
+    },
+    {
+      "id": "mano-giro-derecha",
+      "archivo": "mano-giro-derecha.svg",
+      "alt": "Motociclista visto desde atrás, con el brazo izquierdo en escuadra y la mano hacia arriba, señalando un giro a la derecha",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, ley-769 art. 67",
+      "estado": "aprobada"
+    },
+    {
+      "id": "mano-reducir-detenerse",
+      "archivo": "mano-reducir-detenerse.svg",
+      "alt": "Motociclista visto desde atrás, con el brazo izquierdo en escuadra y la mano hacia abajo, señalando reducir la velocidad o detenerse",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, ley-769 art. 67",
+      "estado": "aprobada"
+    },
+    {
+      "id": "diagrama-prelacion-senales",
+      "archivo": "diagrama-prelacion-senales.svg",
+      "alt": "Escalera de prelación de señales: agente, transitoria, semáforo, vertical, horizontal, de mayor a menor importancia",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, ley-769 art. 111",
+      "estado": "aprobada"
+    },
+    {
+      "id": "diagrama-victimas-exceso-velocidad-2020",
+      "archivo": "diagrama-victimas-exceso-velocidad-2020.svg",
+      "alt": "Barras de muertos por exceso de velocidad en Colombia en 2020 por actor vial: moto 69%, peatón 17%, vehículo 10%, bicicleta 4%",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, manual-ansv pág. 44, gráfica 4 (ONSV 2021 con datos de Medicina Legal)",
+      "estado": "aprobada"
+    },
+    {
+      "id": "diagrama-sistema-seguro",
+      "archivo": "diagrama-sistema-seguro.svg",
+      "alt": "Persona en el centro rodeada de vías, velocidades, vehículos y usuarios seguros; el sistema tolera el error humano",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, ley-2251 art. 2 lit. a; manual-ansv pág. 20",
+      "estado": "aprobada"
+    },
+    {
+      "id": "diagrama-tipos-seguridad-vial",
+      "archivo": "diagrama-tipos-seguridad-vial.svg",
+      "alt": "Línea de tiempo de la seguridad vial: preventiva, activa, el choque, pasiva y paliativa",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, manual-ansv págs. 66 y 80; apuntes Movilidad 2",
+      "estado": "aprobada"
+    },
+    {
+      "id": "diagrama-adelantar-ciclista",
+      "archivo": "diagrama-adelantar-ciclista.svg",
+      "alt": "Vista desde arriba de una moto adelantando a un ciclista con 1,5 metros mínimo de separación",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, ley-769 art. 60 par. 3; manual-ansv pág. 50",
+      "estado": "aprobada"
+    },
+    {
+      "id": "diagrama-protocolo-pas",
+      "archivo": "diagrama-protocolo-pas.svg",
+      "alt": "Protocolo PAS en tres pasos: Proteger, Avisar, Socorrer",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, manual-ansv pág. 23, gráfica 3",
+      "estado": "aprobada"
+    },
+    {
+      "id": "diagrama-distancia-seguridad",
+      "archivo": "diagrama-distancia-seguridad.svg",
+      "alt": "Distancia de seguridad según la velocidad: 10, 20, 25 y 30 metros",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, ley-769 art. 108; manual-ansv págs. 24–25",
+      "estado": "aprobada"
+    },
+    {
+      "id": "diagrama-regla-3-segundos",
+      "archivo": "diagrama-regla-3-segundos.svg",
+      "alt": "Regla de los 3 segundos entre un carro y la moto que lo sigue, usando un poste de referencia",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, manual-ansv pág. 96",
+      "estado": "aprobada"
+    },
+    {
+      "id": "diagrama-puntos-ciegos-vehiculo-grande",
+      "archivo": "diagrama-puntos-ciegos-vehiculo-grande.svg",
+      "alt": "Vista desde arriba de un bus con sus zonas ciegas; una moto dentro de la sombra no la ve y otra atrás, a distancia, sí",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, manual-ansv págs. 100 y 108; ley-769 art. 94",
+      "estado": "aprobada"
+    },
+    {
+      "id": "diagrama-zonas-observacion",
+      "archivo": "diagrama-zonas-observacion.svg",
+      "alt": "Vía dividida en zona proactiva (verde, lejos), activa (amarilla, media distancia) y reactiva (roja, cerca)",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, apuntes Movilidad 4; manual-ansv pág. 100",
+      "estado": "aprobada"
+    },
+    {
+      "id": "diagrama-escala-actitudes",
+      "archivo": "diagrama-escala-actitudes.svg",
+      "alt": "Tarjeta de ejemplo del examen con la escala de 4 niveles y cuáles aciertan ante una conducta riesgosa",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, manual-ansv pág. 112; res-37125 anexo 60 num. 1.2",
+      "estado": "aprobada"
+    },
+    {
+      "id": "moto-partes",
+      "archivo": "moto-partes.svg",
+      "alt": "Moto de calle de lado con sus 17 partes numeradas y su legenda",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, manual-ansv págs. 61, 96–98, 101–102; ley-769 art. 45",
+      "estado": "aprobada"
+    },
+    {
+      "id": "moto-revision-preoperacional",
+      "archivo": "moto-revision-preoperacional.svg",
+      "alt": "Moto de lado con los 6 puntos de la revisión preoperacional numerados",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, manual-ansv pág. 65",
+      "estado": "aprobada"
+    },
+    {
+      "id": "moto-kit-de-arrastre",
+      "archivo": "moto-kit-de-arrastre.svg",
+      "alt": "Detalle del piñón, la cadena y la corona del kit de arrastre",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, manual-ansv pág. 65; apuntes Normas 1",
+      "estado": "aprobada"
+    },
+    {
+      "id": "diagrama-seguridad-activa-pasiva",
+      "archivo": "diagrama-seguridad-activa-pasiva.svg",
+      "alt": "Dos columnas: seguridad activa que evita el choque y seguridad pasiva que reduce las lesiones",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, manual-ansv págs. 66, 80–82, 92",
+      "estado": "aprobada"
+    },
+    {
+      "id": "diagrama-labrado-llanta",
+      "archivo": "diagrama-labrado-llanta.svg",
+      "alt": "Corte de la banda de una llanta con el testigo de desgaste y una regla midiendo la profundidad del labrado",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, manual-ansv pág. 76; NTC 5375:2012 num. 7.9",
+      "estado": "aprobada"
+    },
+    {
+      "id": "diagrama-desgaste-presion",
+      "archivo": "diagrama-desgaste-presion.svg",
+      "alt": "Tres bandas de rodamiento: presión correcta, exceso de aire y falta de aire",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, manual-ansv pág. 76",
+      "estado": "aprobada"
+    },
+    {
+      "id": "diagrama-kit-carretera",
+      "archivo": "diagrama-kit-carretera.svg",
+      "alt": "Los 9 elementos del equipo de prevención y seguridad",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, ley-769 art. 30; manual-ansv pág. 83",
+      "estado": "aprobada"
+    },
+    {
+      "id": "diagrama-triangulos-distancia",
+      "archivo": "diagrama-triangulos-distancia.svg",
+      "alt": "Vehículo varado con un triángulo reflectivo detrás y las distancias recomendadas",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, manual-ansv pág. 84; ley-769 art. 79",
+      "estado": "aprobada"
+    },
+    {
+      "id": "moto-postura-correcta",
+      "archivo": "moto-postura-correcta.svg",
+      "alt": "Motociclista sentado de perfil con los 7 puntos de la postura correcta numerados",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, manual-ansv págs. 96–97",
+      "estado": "aprobada"
+    },
+    {
+      "id": "moto-casco-ajuste",
+      "archivo": "moto-casco-ajuste.svg",
+      "alt": "Cabeza de perfil con el casco bien puesto, la correa bajo la mandíbula y un casco abatible con la mentonera cerrada",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, manual-ansv pág. 93; res-45295 art. 7.4.4; ley-769 art. 96 num. 5",
+      "estado": "aprobada"
+    },
+    {
+      "id": "moto-elementos-proteccion",
+      "archivo": "moto-elementos-proteccion.svg",
+      "alt": "Motociclista de pie con el equipo de protección completo señalado",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, manual-ansv págs. 92, 102; ley-769 arts. 94, 96",
+      "estado": "aprobada"
+    },
+    {
+      "id": "moto-visibilidad-dia-noche",
+      "archivo": "moto-visibilidad-dia-noche.svg",
+      "alt": "De día la moto con las luces encendidas; de 18:00 a 6:00 el conductor y el acompañante con el chaleco reflectivo visible",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, ley-769 arts. 94 y 96 nums. 2 y 4; manual-ansv págs. 74, 95",
+      "estado": "aprobada"
+    },
+    {
+      "id": "diagrama-curva-moto",
+      "archivo": "diagrama-curva-moto.svg",
+      "alt": "Curva vista desde arriba con los puntos de entrada, ápice y salida de la trayectoria de la moto",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, manual-ansv págs. 99–100",
+      "estado": "aprobada"
+    },
+    {
+      "id": "diagrama-maniobras-a2",
+      "archivo": "diagrama-maniobras-a2.svg",
+      "alt": "Pista de maniobras A2 vista desde arriba: franja angosta, eslalon lento, eslalon rápido y recorrido en ocho",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, manual-ansv pág. 104",
+      "estado": "aprobada"
+    },
+    {
+      "id": "moto-acompanante-subir",
+      "archivo": "moto-acompanante-subir.svg",
+      "alt": "Acompañante subiendo a la moto por el lado izquierdo, con el escape marcado como zona caliente",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, manual-ansv pág. 101",
+      "estado": "aprobada"
+    },
+    {
+      "id": "moto-acompanante-posicion",
+      "archivo": "moto-acompanante-posicion.svg",
+      "alt": "Conductor y acompañante en marcha, con la posición correcta y un recuadro mostrando el error de agarrarse de los hombros",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, manual-ansv págs. 101–103",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SR-01",
+      "archivo": "senal-SR-01.png",
+      "alt": "Pare",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 924, código SR-01",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SR-02",
+      "archivo": "senal-SR-02.png",
+      "alt": "Ceda el paso",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 926, código SR-02",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SR-03",
+      "archivo": "senal-SR-03.png",
+      "alt": "Dirección obligada o siga de frente",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 975, código SR-03",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SR-04",
+      "archivo": "senal-SR-04.png",
+      "alt": "No pase",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 930, código SR-04",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SR-06",
+      "archivo": "senal-SR-06.png",
+      "alt": "Prohibido girar a la izquierda",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 931, código SR-06",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SR-08",
+      "archivo": "senal-SR-08.png",
+      "alt": "Prohibido girar a la derecha",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 932, código SR-08",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SR-10",
+      "archivo": "senal-SR-10.png",
+      "alt": "Prohibido girar en “u”",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 933, código SR-10",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SR-11",
+      "archivo": "senal-SR-11.png",
+      "alt": "Circulación en ambos sentidos",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 963, código SR-11",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SR-30",
+      "archivo": "senal-SR-30.png",
+      "alt": "Velocidad máxima permitida",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 966, código SR-30",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SR-30A",
+      "archivo": "senal-SR-30A.png",
+      "alt": "Velocidad mínima permitida",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 967, código SR-30A",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SR-35",
+      "archivo": "senal-SR-35.png",
+      "alt": "Circulación con luces bajas",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 981, código SR-35",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SR-36",
+      "archivo": "senal-SR-36.png",
+      "alt": "Retén",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 982, código SR-36",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SR-38",
+      "archivo": "senal-SR-38.png",
+      "alt": "Sentido único de circulación",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 983, código SR-38",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SR-39",
+      "archivo": "senal-SR-39.png",
+      "alt": "Circulación en ambos sentidos",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 984, código SR-39",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SR-40",
+      "archivo": "senal-SR-40.png",
+      "alt": "Zona exclusiva de paradero",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 993, código SR-40",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SR-44",
+      "archivo": "senal-SR-44.png",
+      "alt": "Conservar espaciamiento",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 985, código SR-44",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SR-48",
+      "archivo": "senal-SR-48.png",
+      "alt": "Fin prohibición",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 973, código SR-48",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SR-49",
+      "archivo": "senal-SR-49.png",
+      "alt": "Prioridad al sentido contrario",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 927, código SR-49",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SR-50",
+      "archivo": "senal-SR-50.png",
+      "alt": "Prohibido girar a la derecha",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 937, código SR-50",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SR-58",
+      "archivo": "senal-SR-58.png",
+      "alt": "Carril exclusivo (brt )",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 988, código SR-58",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SR-59",
+      "archivo": "senal-SR-59.png",
+      "alt": "Distancia lateral de seguridad con ciclistas",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 990, código SR-59",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SR-23",
+      "archivo": "senal-SR-23.png",
+      "alt": "Prohibida circulación de motocicletas",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1215, código SR-23",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SRM-01",
+      "archivo": "senal-SRM-01.png",
+      "alt": "Solo motocicletas",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1256, código SRM-01",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SP-01",
+      "archivo": "senal-SP-01.png",
+      "alt": "Curva cerrada a la iz",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 997, código SP-01",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SP-03",
+      "archivo": "senal-SP-03.png",
+      "alt": "Curva pronunciada a la izquierda",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 999, código SP-03",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SP-05",
+      "archivo": "senal-SP-05.png",
+      "alt": "Curva y contra-curva cerrada primera",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1001, código SP-05",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SP-75",
+      "archivo": "senal-SP-75.png",
+      "alt": "Delineador de curva horizontal",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 996, código SP-75",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SP-27",
+      "archivo": "senal-SP-27.png",
+      "alt": "Pendiente fuerte de descenso",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1010, código SP-27",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SP-24",
+      "archivo": "senal-SP-24.png",
+      "alt": "Superficie rizada",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1013, código SP-24",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SP-25",
+      "archivo": "senal-SP-25.png",
+      "alt": "Proximidad a resalto",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1014, código SP-25",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SP-44",
+      "archivo": "senal-SP-44.png",
+      "alt": "Superficie deslizante",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1088, código SP-44",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SP-71",
+      "archivo": "senal-SP-71.png",
+      "alt": "Proyección de gravilla",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1090, código SP-71",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SP-28",
+      "archivo": "senal-SP-28.png",
+      "alt": "Reducción de calzada a ambos lados",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1022, código SP-28",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SP-36",
+      "archivo": "senal-SP-36.png",
+      "alt": "Puente angosto",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1028, código SP-36",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SP-11",
+      "archivo": "senal-SP-11.png",
+      "alt": "Intersección de vías",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1034, código SP-11",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SP-14",
+      "archivo": "senal-SP-14.png",
+      "alt": "Intersección en “t”",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1037, código SP-14",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SP-20",
+      "archivo": "senal-SP-20.png",
+      "alt": "Glorieta",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1043, código SP-20",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SP-52",
+      "archivo": "senal-SP-52.png",
+      "alt": "Cruce ferroviario a nivel sin barrera",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1046, código SP-52",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SP-54",
+      "archivo": "senal-SP-54.png",
+      "alt": "Cruz de san andrés",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1050, código SP-54",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SP-23",
+      "archivo": "senal-SP-23.png",
+      "alt": "Proximidad de semáforo",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1052, código SP-23",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SP-29",
+      "archivo": "senal-SP-29.png",
+      "alt": "Proximidad a señal de “pare”",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1053, código SP-29",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SP-33",
+      "archivo": "senal-SP-33.png",
+      "alt": "Proximidad de señal “ceda el paso”",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1054, código SP-33",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SP-39",
+      "archivo": "senal-SP-39.png",
+      "alt": "Dos sentidos de tránsito",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1055, código SP-39",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SP-46",
+      "archivo": "senal-SP-46.png",
+      "alt": "Zona de peatones",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1060, código SP-46",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SP-46A",
+      "archivo": "senal-SP-46A.png",
+      "alt": "Proximidad de cruce peatonal",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1061, código SP-46A",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SP-48",
+      "archivo": "senal-SP-48.png",
+      "alt": "Niños jugando",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1066, código SP-48",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SP-49",
+      "archivo": "senal-SP-49.png",
+      "alt": "Presencia de animales en la vía",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1067, código SP-49",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SP-59",
+      "archivo": "senal-SP-59.png",
+      "alt": "Ciclistas en la vía",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1081, código SP-59",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SP-42",
+      "archivo": "senal-SP-42.png",
+      "alt": "Zona de desprendimiento de rocas",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1087, código SP-42",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SP-73",
+      "archivo": "senal-SP-73.png",
+      "alt": "Ráfagas de viento lateral",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1092, código SP-73",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SP-77",
+      "archivo": "senal-SP-77.png",
+      "alt": "Zona de niebla",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1094, código SP-77",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SP-47",
+      "archivo": "senal-SP-47.png",
+      "alt": "Zona escolar",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1063, código SP-47",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SI-06",
+      "archivo": "senal-SI-06.png",
+      "alt": "Señal de confirmación (un destino)",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1110, código SI-06",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SI-01",
+      "archivo": "senal-SI-01.png",
+      "alt": "Ruta nacional",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1114, código SI-01",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SI-26",
+      "archivo": "senal-SI-26.png",
+      "alt": "Nombre de calles y nomenclatura urbana",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1118, código SI-26",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SI-04",
+      "archivo": "senal-SI-04.png",
+      "alt": "Postes de referencia",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1119, código SI-04",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SI-16",
+      "archivo": "senal-SI-16.png",
+      "alt": "Primeros auxilios",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1134, código SI-16",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SI-16A",
+      "archivo": "senal-SI-16A.png",
+      "alt": "Hospital",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1135, código SI-16A",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SI-22",
+      "archivo": "senal-SI-22.png",
+      "alt": "Estación de servicio",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1142, código SI-22",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SI-23",
+      "archivo": "senal-SI-23.png",
+      "alt": "Montallantas",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1145, código SI-23",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SI-08",
+      "archivo": "senal-SI-08.png",
+      "alt": "Paradero de buses",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1125, código SI-08",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SI-35",
+      "archivo": "senal-SI-35.png",
+      "alt": "Sistema para detección electrónica de",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1158, código SI-35",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SI-05A",
+      "archivo": "senal-SI-05A.png",
+      "alt": "Señales de dirección / salida inmediata",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1105, código SI-05A",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SIM-06",
+      "archivo": "senal-SIM-06.png",
+      "alt": "Parqueadero para motos",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1263, código SIM-06",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SIM-03",
+      "archivo": "senal-SIM-03.png",
+      "alt": "Zona de espera adelantada de",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1260, código SIM-03",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-ST-02",
+      "archivo": "senal-ST-02.png",
+      "alt": "Playa",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1163, código ST-02",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SPO-01",
+      "archivo": "senal-SPO-01.png",
+      "alt": "Trabajo en la vía",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1338, código SPO-01",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SPO-03",
+      "archivo": "senal-SPO-03.png",
+      "alt": "Auxiliar de transito",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1340, código SPO-03",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SPPO-01",
+      "archivo": "senal-SPPO-01.png",
+      "alt": "Curva cerrada a la izquierda",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1269, código SPPO-01",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SRO-01",
+      "archivo": "senal-SRO-01.png",
+      "alt": "Vía cerrada",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1265, código SRO-01",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SRO-02",
+      "archivo": "senal-SRO-02.png",
+      "alt": "Desvío",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1266, código SRO-02",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SRO-03",
+      "archivo": "senal-SRO-03.png",
+      "alt": "Uno a uno",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1267, código SRO-03",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SIO-02",
+      "archivo": "senal-SIO-02.png",
+      "alt": "Inicio de obra",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1345, código SIO-02",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SIO-03",
+      "archivo": "senal-SIO-03.png",
+      "alt": "Fin de obra",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1346, código SIO-03",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-PEE-01",
+      "archivo": "senal-PEE-01.png",
+      "alt": "Siniestro vial",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 1371, código PEE-01",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SR-22",
+      "archivo": "senal-SR-22.png",
+      "alt": "Prohibida circulación de bicicletas y motociclos",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 56, código SR-22",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SR-26",
+      "archivo": "senal-SR-26.png",
+      "alt": "No adelantar",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 55, código SR-26",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SR-28",
+      "archivo": "senal-SR-28.png",
+      "alt": "Prohibido parquear",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 56, código SR-28",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SR-28A",
+      "archivo": "senal-SR-28A.png",
+      "alt": "Prohibido parquear o detenerse",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 57, código SR-28A",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SR-29",
+      "archivo": "senal-SR-29.png",
+      "alt": "Prohibido pitar",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 57, código SR-29",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SR-47",
+      "archivo": "senal-SR-47.png",
+      "alt": "No bloquear intersección",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 57, código SR-47",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SR-56",
+      "archivo": "senal-SR-56.png",
+      "alt": "Zona peatonal (el pictograma del manual todavía dice \"prioridad peatonal\")",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 73, código SR-56",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SI-05",
+      "archivo": "senal-SI-05.png",
+      "alt": "Señal de dirección verde con tres destinos y flechas: Bogotá (recto), Toca (izquierda), Tunja (derecha)",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 171, Figura 2-54, código SI-05",
+      "estado": "aprobada"
+    },
+    {
+      "id": "senal-SRO-04",
+      "archivo": "senal-SRO-04.png",
+      "alt": "Paleta de mano para auxiliar de tránsito con la cara PARE (octágono rojo) y la cara SIGA (círculo verde), con sus medidas",
+      "tipo": "senal",
+      "fuente": "Manual de Señalización Vial 2024, pág. 662, Figura 7-23, código SRO-04",
+      "estado": "aprobada"
+    },
+    {
+      "id": "diagrama-autoridades-transito",
+      "archivo": "diagrama-autoridades-transito.svg",
+      "alt": "Escalera de las 8 autoridades de tránsito en orden del artículo 3",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, ley-769 art. 3",
+      "estado": "aprobada"
+    },
+    {
+      "id": "moto-placa-trasera",
+      "archivo": "moto-placa-trasera.svg",
+      "alt": "Moto vista desde atrás con una sola placa reflectiva trasera, sin placa adelante",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, ley-769 art. 45",
+      "estado": "aprobada"
+    },
+    {
+      "id": "diagrama-plazos-rtm",
+      "archivo": "diagrama-plazos-rtm.svg",
+      "alt": "Plazos de la revisión técnico-mecánica: moto a los 2 años, carro particular a los 5, luego cada año",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, ley-769 arts. 51 y 52 (Ley 2294 de 2023)",
+      "estado": "aprobada"
+    },
+    {
+      "id": "diagrama-plazos-comparendo",
+      "archivo": "diagrama-plazos-comparendo.svg",
+      "alt": "Línea de tiempo del comparendo: descuentos por pago anticipado y rama de audiencia pública",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, ley-769 arts. 135, 136 y 152 par. 5",
+      "estado": "aprobada"
+    },
+    {
+      "id": "diagrama-adelantar-ciclista-1-5m",
+      "archivo": "diagrama-adelantar-ciclista-1-5m.svg",
+      "alt": "Carro adelantando a un ciclista con 1,5 metros mínimo de separación",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, ley-769 art. 60 par. 3 (Ley 2635 de 2026); manual-ansv pág. 50",
+      "estado": "aprobada"
+    },
+    {
+      "id": "diagrama-prelacion-derecha",
+      "archivo": "diagrama-prelacion-derecha.svg",
+      "alt": "Intersección sin señales: el vehículo que viene por la derecha del otro tiene prelación",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, ley-769 art. 70",
+      "estado": "aprobada"
+    },
+    {
+      "id": "diagrama-giro-izquierda-cede",
+      "archivo": "diagrama-giro-izquierda-cede.svg",
+      "alt": "Intersección: el vehículo que sigue derecho pasa, el que gira a la izquierda espera",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, ley-769 art. 70",
+      "estado": "aprobada"
+    },
+    {
+      "id": "diagrama-glorieta-prelacion",
+      "archivo": "diagrama-glorieta-prelacion.svg",
+      "alt": "Glorieta: el vehículo que ya circula dentro tiene prelación sobre el que entra",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, ley-769 art. 70",
+      "estado": "aprobada"
+    },
+    {
+      "id": "diagrama-emergencia-orillarse",
+      "archivo": "diagrama-emergencia-orillarse.svg",
+      "alt": "Calzada de tres carriles: una ambulancia por el carril del medio, los demás se orillan",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, ley-769 art. 64",
+      "estado": "aprobada"
+    },
+    {
+      "id": "diagrama-distancia-celular",
+      "archivo": "diagrama-distancia-celular.svg",
+      "alt": "A 60 km/h, 10 segundos mirando el celular equivalen a unos 167 metros sin mirar la vía",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, manual-ansv pág. 37",
+      "estado": "aprobada"
+    },
+    {
+      "id": "diagrama-estacionar-30cm-5m",
+      "archivo": "diagrama-estacionar-30cm-5m.svg",
+      "alt": "Esquina urbana: vehículo estacionado a máximo 30 cm del andén y mínimo 5 m de la esquina",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, ley-769 arts. 75 y 76 num. 8; manual-ansv págs. 45–46",
+      "estado": "aprobada"
+    },
+    {
+      "id": "demarcacion-estacionamiento-discapacidad",
+      "archivo": "demarcacion-estacionamiento-discapacidad.svg",
+      "alt": "Espacio de estacionamiento con el símbolo de accesibilidad universal demarcado",
+      "tipo": "demarcacion",
+      "fuente": "Diagrama propio, manual-senalizacion num. 3.16.5.3, fig. 3-26, pág. 319",
+      "estado": "aprobada"
+    },
+    {
+      "id": "moto-ocupar-carril",
+      "archivo": "moto-ocupar-carril.svg",
+      "alt": "Moto ocupando su carril detrás de un carro (correcto) y moto entre dos carros (prohibido)",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, ley-769 arts. 94 y 96 num. 1; manual-ansv pág. 95",
+      "estado": "aprobada"
+    },
+    {
+      "id": "moto-casco-chaleco-acompanante",
+      "archivo": "moto-casco-chaleco-acompanante.svg",
+      "alt": "Moto con conductor y acompañante, los dos con casco y chaleco, luz delantera encendida",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, ley-769 arts. 94 y 96 nums. 2, 4 y 5",
+      "estado": "aprobada"
+    },
+    {
+      "id": "moto-frenos-controles",
+      "archivo": "moto-frenos-controles.svg",
+      "alt": "Manigueta del freno delantero y pedal del freno trasero, con recuadros de CBS y ABS",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, manual-ansv págs. 61, 94, 98",
+      "estado": "aprobada"
+    },
+    {
+      "id": "diagrama-formas-colores-senales",
+      "archivo": "diagrama-formas-colores-senales.svg",
+      "alt": "Formas y colores de cada grupo de señales: reglamentaria, PARE, CEDA EL PASO, preventiva, informativas, turística, obra y evento especial",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, manual-senalizacion num. 2.1.3.3, tabla 2-2, pág. 36",
+      "estado": "aprobada"
+    },
+    {
+      "id": "diagrama-zonas-obra",
+      "archivo": "diagrama-zonas-obra.svg",
+      "alt": "Zonas de una obra vial en orden: prevención, transición, seguridad, obras y fin",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, manual-senalizacion num. 7.2, pág. 599, Figura 7-1",
+      "estado": "aprobada"
+    },
+    {
+      "id": "demarcacion-lineas-centrales",
+      "archivo": "demarcacion-lineas-centrales.svg",
+      "alt": "Cuatro líneas centrales amarillas: segmentada, continua, doble continua y mixta",
+      "tipo": "demarcacion",
+      "fuente": "Diagrama propio, manual-senalizacion num. 3.9.4 y 3.10, tablas 3-7a a 3-7d",
+      "estado": "aprobada"
+    },
+    {
+      "id": "demarcacion-lineas-carril",
+      "archivo": "demarcacion-lineas-carril.svg",
+      "alt": "Líneas de carril que pasan de segmentadas a continuas antes de un cruce, con flechas de giro",
+      "tipo": "demarcacion",
+      "fuente": "Diagrama propio, manual-senalizacion num. 3.11, pág. 310",
+      "estado": "aprobada"
+    },
+    {
+      "id": "demarcacion-achurados",
+      "archivo": "demarcacion-achurados.svg",
+      "alt": "Isla pintada con franjas diagonales amarillas entre dos flujos de tránsito",
+      "tipo": "demarcacion",
+      "fuente": "Diagrama propio, manual-senalizacion num. 3.17.1, Figura 3-38",
+      "estado": "aprobada"
+    },
+    {
+      "id": "demarcacion-linea-detencion-ceda",
+      "archivo": "demarcacion-linea-detencion-ceda.svg",
+      "alt": "Línea de detención de PARE (continua y ancha) y de CEDA EL PASO (segmentada)",
+      "tipo": "demarcacion",
+      "fuente": "Diagrama propio, manual-senalizacion num. 3.15 y 3.18.1-3.18.2",
+      "estado": "aprobada"
+    },
+    {
+      "id": "demarcacion-paso-cebra",
+      "archivo": "demarcacion-paso-cebra.svg",
+      "alt": "Paso cebra con línea de detención 1,2 m antes y una moto detenida",
+      "tipo": "demarcacion",
+      "fuente": "Diagrama propio, manual-senalizacion num. 3.18.5.1, Figura 3-45",
+      "estado": "aprobada"
+    },
+    {
+      "id": "demarcacion-antibloqueo",
+      "archivo": "demarcacion-antibloqueo.svg",
+      "alt": "Rectángulo amarillo antibloqueo con diagonales en X en un cruce, junto a la señal SR-47",
+      "tipo": "demarcacion",
+      "fuente": "Diagrama propio, manual-senalizacion num. 3.18.4, Figura 3-44",
+      "estado": "aprobada"
+    },
+    {
+      "id": "demarcacion-sardineles",
+      "archivo": "demarcacion-sardineles.svg",
+      "alt": "Sardineles de color: rojo en hidrante y bomberos, azul en hospital, rojo-amarillo-rojo en paradero",
+      "tipo": "demarcacion",
+      "fuente": "Diagrama propio, manual-senalizacion num. 3.9.3, 3.20.1, 3.23, 3.25",
+      "estado": "aprobada"
+    },
+    {
+      "id": "demarcacion-zona-espera-motos",
+      "archivo": "demarcacion-zona-espera-motos.svg",
+      "alt": "Cajón de espera para motos antes de la línea de los carros, con carril exclusivo de llegada",
+      "tipo": "demarcacion",
+      "fuente": "Diagrama propio, manual-senalizacion num. 6.3.3, Figura 6-61",
+      "estado": "aprobada"
+    },
+    {
+      "id": "demarcacion-motovia",
+      "archivo": "demarcacion-motovia.svg",
+      "alt": "Carril exclusivo de motos con línea azul interior, símbolo MOTO y tachas",
+      "tipo": "demarcacion",
+      "fuente": "Diagrama propio, manual-senalizacion num. 6.3.3, Figuras 6-58 a 6-60",
+      "estado": "aprobada"
+    },
+    {
+      "id": "diagrama-partes-via",
+      "archivo": "diagrama-partes-via.svg",
+      "alt": "Corte transversal de una carretera de doble calzada y de una calle urbana, con sus partes",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, ley-769 art. 2; manual-senalizacion glosario",
+      "estado": "aprobada"
+    },
+    {
+      "id": "diagrama-ciclo-infraestructura",
+      "archivo": "diagrama-ciclo-infraestructura.svg",
+      "alt": "Ciclorruta separada por bordillo y ciclobanda separada solo por demarcación, con una moto fuera",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, manual-ansv pág. 59; manual-senalizacion glosario",
+      "estado": "aprobada"
+    },
+    {
+      "id": "diagrama-resaltos",
+      "archivo": "diagrama-resaltos.svg",
+      "alt": "Resalto parabólico o circular y resalto trapezoidal o pompeyano, con sus marcas",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, manual-senalizacion num. 5.5.1.1 y 5.5.1.2",
+      "estado": "aprobada"
+    },
+    {
+      "id": "diagrama-dispositivos-via",
+      "archivo": "diagrama-dispositivos-via.svg",
+      "alt": "Tacha, estoperol, boya, tachón, bordillo traspasable, delineador tubular y marcador de obstáculo",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, manual-senalizacion num. 5.3.4",
+      "estado": "aprobada"
+    },
+    {
+      "id": "diagrama-glorieta",
+      "archivo": "diagrama-glorieta.svg",
+      "alt": "Glorieta con isleta central, flechas de giro y la señal CEDA EL PASO en cada entrada",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio, ley-769 arts. 2 y 70; manual-senalizacion SR-02 pág. 66",
+      "estado": "aprobada"
+    }
+  ]
+}

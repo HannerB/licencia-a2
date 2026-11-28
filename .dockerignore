@@ -1,0 +1,13 @@
+# Al contenedor solo van app/, banco/, revision/, temario/ y recursos/ (ver Dockerfile)
+.git
+.env
+CLAUDE.local.md
+data/
+data-local/
+app/dist/
+node_modules/
+fuentes/
+coordinacion/
+deploy/
+*.md
+!temario/**/*.md

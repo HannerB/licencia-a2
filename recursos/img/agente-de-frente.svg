@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 260" width="200" height="260" role="img" aria-label="Agente de tránsito de pie, de frente al conductor, con los brazos pegados al cuerpo">
+  <rect x="0" y="0" width="200" height="260" rx="16" fill="#ffffff"/>
+  <rect x="1" y="1" width="198" height="258" rx="15" fill="none" stroke="#e4e4e4" stroke-width="2"/>
+
+  <circle cx="100" cy="46" r="20" fill="#2b2f38"/>
+  <rect x="80" y="26" width="40" height="12" rx="5" fill="#15171c"/>
+
+  <rect x="74" y="68" width="52" height="84" rx="10" fill="#e2a82f"/>
+  <rect x="74" y="68" width="52" height="18" fill="#2b2f38" opacity="0.15"/>
+  <line x1="78" y1="80" x2="122" y2="140" stroke="#2b2f38" stroke-width="4" opacity="0.5"/>
+
+  <line x1="80" y1="78" x2="80" y2="146" stroke="#2b2f38" stroke-width="13" stroke-linecap="round"/>
+  <line x1="120" y1="78" x2="120" y2="146" stroke="#2b2f38" stroke-width="13" stroke-linecap="round"/>
+
+  <line x1="88" y1="150" x2="88" y2="222" stroke="#15171c" stroke-width="15" stroke-linecap="round"/>
+  <line x1="112" y1="150" x2="112" y2="222" stroke="#15171c" stroke-width="15" stroke-linecap="round"/>
+  <ellipse cx="86" cy="228" rx="14" ry="6" fill="#0b0c0f"/>
+  <ellipse cx="114" cy="228" rx="14" ry="6" fill="#0b0c0f"/>
+
+  <text x="100" y="250" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#5a5f6b">de frente, brazos abajo = <tspan fill="#c81e2b" font-weight="700">cerrado</tspan></text>
+</svg>

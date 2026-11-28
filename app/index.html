@@ -1,0 +1,1333 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#eef0f3">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0d0f13">
+<title>Pista A2</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; height: 100%; }
+  [hidden] { display: none !important; }
+  :root {
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+    --bg: #eef0f3;
+    --surface: #ffffff;
+    --surface-2: #f4f5f7;
+    --border: #e1e4e9;
+    --ink: #15171c;
+    --ink-soft: #5a5f6b;
+    --accent: #c9871f;
+    --accent-strong: #a66c12;
+    --accent-contrast: #1c1304;
+    --accent-bg: #faecd3;
+    --good: #2f9e58;
+    --good-bg: #e4f5ea;
+    --bad: #c81e2b;
+    --bad-bg: #fbe6e7;
+    --warn: #b65a19;
+    --warn-bg: #fbe8d9;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0d0f13;
+      --surface: #171a21;
+      --surface-2: #1c2029;
+      --border: #2a2f3a;
+      --ink: #e7e9ee;
+      --ink-soft: #9aa0ad;
+      --accent: #f0b94a;
+      --accent-strong: #f6cd77;
+      --accent-contrast: #1c1304;
+      --accent-bg: #352a12;
+      --good: #4cbd77;
+      --good-bg: #113522;
+      --bad: #e5676b;
+      --bad-bg: #3a1619;
+      --warn: #e2914f;
+      --warn-bg: #3a2712;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0d0f13;
+    --surface: #171a21;
+    --surface-2: #1c2029;
+    --border: #2a2f3a;
+    --ink: #e7e9ee;
+    --ink-soft: #9aa0ad;
+    --accent: #f0b94a;
+    --accent-strong: #f6cd77;
+    --accent-contrast: #1c1304;
+    --accent-bg: #352a12;
+    --good: #4cbd77;
+    --good-bg: #113522;
+    --bad: #e5676b;
+    --bad-bg: #3a1619;
+    --warn: #e2914f;
+    --warn-bg: #3a2712;
+    color-scheme: dark;
+  }
+
+  html, body { height: 100%; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'IBM Plex Sans', -apple-system, 'Segoe UI', Arial, sans-serif;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-text-size-adjust: 100%;
+    overscroll-behavior: none;
+  }
+  #raiz { height: 100%; display: flex; justify-content: center; }
+  #app {
+    width: 100%;
+    max-width: 520px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    background: var(--bg);
+    position: relative;
+  }
+
+  h1, h2, h3, h4 { font-family: 'Big Shoulders Text', 'Arial Narrow', sans-serif; font-weight: 700; text-wrap: balance; margin: 0; color: var(--ink); }
+  h3 { font-size: 1.15rem; margin: 18px 0 8px; letter-spacing: 0.2px; }
+  h4 { font-size: 1rem; margin: 14px 0 6px; color: var(--ink-soft); text-transform: uppercase; letter-spacing: 0.5px; }
+  p { margin: 0 0 10px; line-height: 1.5; }
+  ul, ol { margin: 0 0 10px; padding-left: 22px; line-height: 1.5; }
+  li > ul, li > ol { margin-top: 6px; margin-bottom: 0; }
+  strong { font-weight: 700; }
+  .mono { font-family: 'IBM Plex Mono', monospace; font-variant-numeric: tabular-nums; }
+
+  #topbar {
+    flex: 0 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 14px 16px;
+    border-bottom: 1px solid var(--border);
+    background: var(--surface);
+  }
+  #topbar h1 { font-size: 1.3rem; }
+  #topbar .sub { font-family: 'IBM Plex Sans', sans-serif; font-size: 0.78rem; color: var(--ink-soft); font-weight: 500; }
+  #topbar-action { font-family: 'IBM Plex Mono', monospace; font-weight: 600; font-size: 1rem; color: var(--accent-strong); }
+  #topbar-action.urgente { color: var(--bad); }
+
+  #content { flex: 1 1 auto; overflow-y: auto; padding: 16px; padding-bottom: 28px; }
+
+  #tabbar {
+    flex: 0 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border-top: 1px solid var(--border);
+    background: var(--surface);
+    padding-bottom: 6px;
+  }
+  .tab-btn {
+    appearance: none; border: none; background: none; cursor: pointer;
+    display: flex; flex-direction: column; align-items: center; gap: 4px;
+    padding: 10px 2px 6px; color: var(--ink-soft);
+    font-family: 'Big Shoulders Text', sans-serif; font-weight: 700; font-size: 0.78rem; letter-spacing: 0.3px;
+    touch-action: manipulation; -webkit-user-select: none; user-select: none;
+  }
+  .tab-btn .icono { width: 22px; height: 22px; }
+  .tab-btn.activo { color: var(--accent-strong); }
+  .tab-btn.activo .icono { stroke: var(--accent-strong); }
+
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 16px; margin-bottom: 14px; }
+  .card.plano { background: var(--surface-2); }
+  .fila { display: flex; align-items: center; gap: 10px; }
+  .fila.entre { justify-content: space-between; }
+  .pila { display: flex; flex-direction: column; gap: 10px; }
+
+  .badge { display: inline-flex; align-items: center; gap: 4px; padding: 3px 9px; border-radius: 999px; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.3px; }
+  .badge.moto { background: var(--accent-bg); color: var(--accent-strong); }
+  .badge.destacada { background: var(--warn-bg); color: var(--warn); }
+  .badge.pendiente { background: var(--surface-2); color: var(--ink-soft); border: 1px solid var(--border); }
+  .badge.lista { background: var(--good-bg); color: var(--good); }
+  .badge.ejemplo { background: var(--warn-bg); color: var(--warn); }
+
+  .btn {
+    appearance: none; border: 1px solid var(--border); background: var(--surface);
+    color: var(--ink); font-family: 'IBM Plex Sans', sans-serif; font-weight: 600; font-size: 0.92rem;
+    padding: 12px 16px; border-radius: 12px; cursor: pointer; touch-action: manipulation;
+    -webkit-user-select: none; user-select: none; width: 100%; text-align: center;
+  }
+  .btn:active { transform: scale(0.98); }
+  .btn.primario { background: var(--accent); border-color: var(--accent); color: var(--accent-contrast); }
+  .btn.peligro { background: var(--bad-bg); border-color: var(--bad); color: var(--bad); }
+  .btn.fantasma { background: transparent; border-color: transparent; color: var(--accent-strong); width: auto; padding: 8px 4px; }
+  .btn[disabled] { opacity: 0.45; pointer-events: none; }
+  .btn-fila { display: flex; gap: 10px; }
+  .btn-fila .btn { width: auto; flex: 1; }
+
+  .chip { appearance: none; border: 1px solid var(--border); background: var(--surface); color: var(--ink-soft);
+    font-family: 'Big Shoulders Text', sans-serif; font-weight: 700; font-size: 0.82rem; letter-spacing: 0.2px;
+    padding: 8px 14px; border-radius: 999px; cursor: pointer; white-space: nowrap; touch-action: manipulation; }
+  .chip.activo { background: var(--accent); border-color: var(--accent); color: var(--accent-contrast); }
+  .chips-fila { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; margin-bottom: 14px; }
+
+  select {
+    font-family: 'IBM Plex Sans', sans-serif; font-size: 0.92rem; color: var(--ink); background: var(--surface);
+    border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; width: 100%;
+  }
+
+  .situacion { font-style: italic; color: var(--ink-soft); margin-bottom: 8px; font-size: 0.92rem; }
+  .enunciado { font-size: 1.05rem; font-weight: 600; margin-bottom: 14px; }
+  .figure-wrap { margin: 0 0 14px; }
+  .figure-wrap img { max-width: 100%; display: block; margin: 0 auto; border-radius: 10px; }
+  figcaption, .figure-cap { text-align: center; font-size: 0.78rem; color: var(--ink-soft); margin-top: 4px; }
+
+  .opcion {
+    display: flex; gap: 10px; align-items: flex-start; width: 100%; text-align: left;
+    background: var(--surface-2); border: 1.5px solid var(--border); border-radius: 12px; padding: 12px 14px;
+    font-family: 'IBM Plex Sans', sans-serif; font-size: 0.95rem; color: var(--ink); margin-bottom: 8px;
+    cursor: pointer; touch-action: manipulation; -webkit-user-select: none; user-select: none;
+  }
+  .opcion .letra { font-family: 'IBM Plex Mono', monospace; font-weight: 700; color: var(--ink-soft); flex: 0 0 auto; }
+  .opcion.seleccionada { border-color: var(--accent); background: var(--accent-bg); }
+  .opcion.correcta { border-color: var(--good); background: var(--good-bg); }
+  .opcion.incorrecta { border-color: var(--bad); background: var(--bad-bg); }
+  .opcion[disabled] { cursor: default; }
+
+  .escala { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 8px; }
+  .escala .opcion { margin-bottom: 0; justify-content: center; text-align: center; font-size: 0.85rem; }
+
+  .fundamento { margin-top: 10px; padding-top: 14px; border-top: 1px dashed var(--border); }
+  .fundamento .resultado { font-family: 'Big Shoulders Text', sans-serif; font-weight: 800; font-size: 1.05rem; margin-bottom: 8px; }
+  .fundamento .resultado.ok { color: var(--good); }
+  .fundamento .resultado.no { color: var(--bad); }
+  .fundamento .regla { background: var(--surface-2); border-radius: 10px; padding: 10px 12px; margin-bottom: 10px; font-weight: 600; }
+  .fuentes { font-size: 0.82rem; color: var(--ink-soft); margin-top: 8px; }
+  .fuentes a { color: var(--accent-strong); text-decoration: underline; }
+
+  .tabla-ancha { overflow-x: auto; margin: 0 0 14px; border-radius: 10px; border: 1px solid var(--border); }
+  table { width: 100%; border-collapse: collapse; font-size: 0.82rem; min-width: 420px; }
+  th, td { padding: 7px 10px; border-bottom: 1px solid var(--border); text-align: left; white-space: normal; }
+  th { background: var(--surface-2); font-family: 'IBM Plex Mono', monospace; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.4px; color: var(--ink-soft); }
+  tr:last-child td { border-bottom: none; }
+
+  .ficha-img { margin: 12px 0; text-align: center; }
+  .ficha-img img { max-width: 100%; border-radius: 10px; }
+
+  .fila-lista { display: flex; align-items: center; gap: 10px; padding: 12px 4px; border-bottom: 1px solid var(--border); cursor: pointer; touch-action: manipulation; }
+  .fila-lista:last-child { border-bottom: none; }
+  .fila-lista .orden { font-family: 'IBM Plex Mono', monospace; color: var(--ink-soft); font-size: 0.8rem; flex: 0 0 22px; }
+  .fila-lista .titulo { flex: 1 1 auto; font-weight: 600; }
+  .fila-lista.deshabilitada { cursor: default; opacity: 0.6; }
+  .fila-lista.activa .titulo { color: var(--accent-strong); }
+
+  #saber-layout[data-vista="lista"] #saber-detalle { display: none; }
+  #saber-layout[data-vista="detalle"] #saber-lista { display: none; }
+  .saber-vacio { color: var(--ink-soft); text-align: center; padding: 60px 20px; }
+
+  .barra-progreso { height: 8px; border-radius: 999px; background: var(--surface-2); overflow: hidden; border: 1px solid var(--border); }
+  .barra-progreso > div { height: 100%; background: var(--accent); }
+
+  .toggle-fila { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 0; }
+  .toggle-fila .etiqueta { font-weight: 600; }
+  .toggle-fila .nota { font-size: 0.78rem; color: var(--ink-soft); margin-top: 2px; }
+  .switch { position: relative; width: 46px; height: 28px; flex: 0 0 auto; }
+  .switch input { opacity: 0; width: 100%; height: 100%; position: absolute; margin: 0; cursor: pointer; }
+  .switch .track { position: absolute; inset: 0; background: var(--border); border-radius: 999px; transition: background 120ms; }
+  .switch .knob { position: absolute; top: 3px; left: 3px; width: 22px; height: 22px; border-radius: 999px; background: var(--surface); box-shadow: 0 1px 2px rgba(0,0,0,0.25); transition: transform 120ms; }
+  .switch input:checked + .track { background: var(--accent); }
+  .switch input:checked + .track + .knob { transform: translateX(18px); }
+
+  .aviso { background: var(--warn-bg); color: var(--warn); border-radius: 10px; padding: 10px 12px; font-size: 0.84rem; margin-bottom: 14px; }
+  .vacio { text-align: center; color: var(--ink-soft); padding: 40px 10px; }
+
+  #pantalla-login { min-height: 100%; display: flex; align-items: center; justify-content: center; padding: 16px; background: var(--bg); }
+  .auth-caja { width: 100%; max-width: 360px; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 28px 24px; }
+  .auth-titulo { font-size: 1.8rem; margin-bottom: 4px; }
+  .auth-sub { color: var(--ink-soft); font-size: 0.85rem; margin: 0 0 18px; }
+  .auth-tabs { display: flex; gap: 6px; background: var(--surface-2); border-radius: 10px; padding: 4px; margin-bottom: 18px; }
+  .auth-tab { flex: 1; appearance: none; border: none; background: none; padding: 9px 10px; border-radius: 8px; font-family: 'Big Shoulders Text', sans-serif; font-weight: 700; font-size: 0.9rem; color: var(--ink-soft); cursor: pointer; touch-action: manipulation; }
+  .auth-tab.activo { background: var(--surface); color: var(--ink); box-shadow: 0 1px 2px rgba(0,0,0,0.12); }
+  #form-auth label { display: block; font-size: 0.8rem; color: var(--ink-soft); margin: 12px 0 5px; }
+  #form-auth input { width: 100%; font-family: 'IBM Plex Sans', sans-serif; font-size: 1rem; padding: 11px 12px; border-radius: 10px; border: 1.5px solid var(--border); background: var(--surface-2); color: var(--ink); }
+  #form-auth input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .auth-error { background: var(--bad-bg); color: var(--bad); border-radius: 10px; padding: 9px 12px; font-size: 0.85rem; margin-top: 14px; }
+  #auth-enviar { margin-top: 18px; }
+
+  .marcador { font-family: 'Big Shoulders Text', sans-serif; font-weight: 800; }
+  .marcador.grande { font-size: 2.4rem; line-height: 1; }
+  .resultado-badge { display: inline-block; font-family: 'Big Shoulders Text', sans-serif; font-weight: 800; font-size: 1.3rem; padding: 6px 18px; border-radius: 10px; letter-spacing: 0.5px; }
+  .resultado-badge.ok { background: var(--good-bg); color: var(--good); }
+  .resultado-badge.no { background: var(--bad-bg); color: var(--bad); }
+
+  #modal-overlay { position: fixed; inset: 0; background: rgba(10,10,12,0.5); display: flex; align-items: center; justify-content: center; padding: 20px; z-index: 50; }
+  #modal-overlay[hidden] { display: none; }
+  #modal { background: var(--surface); border-radius: 16px; padding: 20px; max-width: 360px; width: 100%; }
+  #modal p { margin-bottom: 16px; }
+
+  @media (hover: hover) and (pointer: fine) {
+    .btn:hover { border-color: var(--accent); }
+    .opcion:hover { border-color: var(--accent); }
+    .fila-lista:hover { background: var(--surface-2); }
+    .chip:hover { border-color: var(--accent); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; }
+  }
+
+  @media (min-width: 900px) {
+    #app { max-width: 1100px; }
+    #content { padding: 28px 40px; }
+    .card { padding: 20px 26px; }
+    .enunciado, .situacion, .fundamento p, .fundamento .regla { max-width: 680px; }
+    #saber-layout { display: grid; grid-template-columns: 300px 1fr; gap: 28px; align-items: start; }
+    #saber-layout[data-vista] #saber-lista, #saber-layout[data-vista] #saber-detalle { display: block; }
+    #saber-lista { position: sticky; top: 28px; max-height: calc(100vh - 56px); overflow-y: auto; }
+    .atajo-teclado { display: inline-block; }
+  }
+  .atajo-teclado { display: none; margin-left: 6px; font-family: 'IBM Plex Mono', monospace; font-size: 0.72rem; color: var(--ink-soft); border: 1px solid var(--border); border-radius: 4px; padding: 1px 5px; }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Text:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap">
+</head>
+<body>
+
+<div id="pantalla-login">
+  <div class="auth-caja">
+    <h1 class="auth-titulo">Pista A2</h1>
+    <p class="auth-sub">Simulador de licencia A2 · Barranquilla</p>
+    <div class="auth-tabs">
+      <button type="button" class="auth-tab activo" data-action="auth-modo" data-modo="entrar">Entrar</button>
+      <button type="button" class="auth-tab" data-action="auth-modo" data-modo="registro">Registrarse</button>
+    </div>
+    <form id="form-auth" data-modo="entrar">
+      <label for="auth-usuario">Usuario</label>
+      <input id="auth-usuario" name="usuario" type="text" autocomplete="username" autocapitalize="none" autocorrect="off" required>
+      <label for="auth-clave">Contraseña</label>
+      <input id="auth-clave" name="clave" type="password" autocomplete="current-password" required>
+      <div id="auth-campo-codigo" hidden>
+        <label for="auth-codigo">Código de invitación</label>
+        <input id="auth-codigo" name="codigo" type="text" autocapitalize="none" autocorrect="off">
+      </div>
+      <div id="auth-error" class="auth-error" hidden></div>
+      <button type="submit" class="btn primario" id="auth-enviar">Entrar</button>
+    </form>
+  </div>
+</div>
+
+<div id="raiz" hidden>
+  <div id="app">
+    <header id="topbar">
+      <div>
+        <h1 id="topbar-titulo">Pista A2</h1>
+        <div class="sub" id="topbar-sub">simulador de examen A2</div>
+      </div>
+      <div id="topbar-action"></div>
+    </header>
+    <main id="content"></main>
+    <nav id="tabbar">
+      <button class="tab-btn" data-action="tab" data-tab="simulacro" id="tab-simulacro">
+        <svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+        SIMULACRO
+      </button>
+      <button class="tab-btn" data-action="tab" data-tab="practica" id="tab-practica">
+        <svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        PRÁCTICA
+      </button>
+      <button class="tab-btn" data-action="tab" data-tab="saber" id="tab-saber">
+        <svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        SABER
+      </button>
+      <button class="tab-btn" data-action="tab" data-tab="progreso" id="tab-progreso">
+        <svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg>
+        PROGRESO
+      </button>
+    </nav>
+  </div>
+</div>
+
+<div id="modal-overlay" hidden>
+  <div id="modal">
+    <p id="modal-texto"></p>
+    <div class="btn-fila">
+      <button class="btn" data-action="modal-no">Cancelar</button>
+      <button class="btn peligro" data-action="modal-si">Confirmar</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  var NUCLEOS = ['movilidad', 'normas', 'senalizacion', 'vehiculo', 'actitudes'];
+  var NUCLEO_LABEL = { movilidad: 'Movilidad', normas: 'Normas', senalizacion: 'Señalización', vehiculo: 'El vehículo', actitudes: 'Actitudes' };
+  var REQUISITOS = { movilidad: 10, normas: 6, senalizacion: 6, vehiculo: 6, actitudes: 12 };
+  var DURACION_SIMULACRO_SEG = 70 * 60;
+  var ESCALA = [
+    ['muy_desacuerdo', 'Muy en desacuerdo'],
+    ['desacuerdo', 'En desacuerdo'],
+    ['acuerdo', 'De acuerdo'],
+    ['muy_acuerdo', 'Muy de acuerdo']
+  ];
+  var FUENTE_LABEL = {
+    'ley-769': 'Ley 769 de 2002',
+    'manual-ansv': 'Manual ANSV',
+    'manual-senalizacion': 'Manual de Señalización 2024',
+    'res-45295': 'Resolución 20223040045295 de 2022',
+    'res-1844': 'Resolución 1844 de 2015',
+    'ley-2251': 'Ley 2251 de 2022',
+    'res-37125': 'Resolución 20253040037125 de 2025',
+    'apuntes': 'Apuntes de clase',
+    'otra': 'Fuente'
+  };
+
+  // ---------- utilidades ----------
+
+  function esc(s) {
+    return String(s == null ? '' : s)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  }
+  function md(s) { return esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>'); }
+  function shuffle(arr) {
+    var a = arr.slice();
+    for (var i = a.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
+  }
+  function sample(arr, n) { return shuffle(arr).slice(0, n); }
+  function priorizarYTomar(candidatas, n) {
+    var sinVer = [], falladas = [], acertadas = [];
+    candidatas.forEach(function (p) {
+      var r = PROGRESO.intentos[p.id];
+      if (!r || !r.vistas) sinVer.push(p);
+      else if (r.ultima === 'incorrecta') falladas.push(p);
+      else acertadas.push(p);
+    });
+    return shuffle(sinVer).concat(shuffle(falladas), shuffle(acertadas)).slice(0, n);
+  }
+  function fmtTiempo(seg) {
+    var m = Math.floor(seg / 60), s = seg % 60;
+    return (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s;
+  }
+  function porNucleo(lista) {
+    var out = {}; NUCLEOS.forEach(function (n) { out[n] = []; });
+    lista.forEach(function (p) { if (out[p.nucleo]) out[p.nucleo].push(p); });
+    return out;
+  }
+  function esConductaCorrecta(p, valor) {
+    var buenas = p.conducta === 'riesgosa' ? ['muy_desacuerdo', 'desacuerdo'] : ['acuerdo', 'muy_acuerdo'];
+    return buenas.indexOf(valor) !== -1;
+  }
+  function esRespuestaCorrecta(p, valor) {
+    if (valor == null) return false;
+    return p.tipo === 'conocimiento' ? valor === p.correcta : esConductaCorrecta(p, valor);
+  }
+
+  // ---------- datos ----------
+
+  var DATA = null;
+  var FICHAS_POR_ID = {};
+
+  function ficha(id) { return FICHAS_POR_ID[id] || null; }
+
+  // ---------- backend de progreso (servidor propio + localStorage) ----------
+
+  var LOCAL_KEY = 'pista-a2-progreso-v1';
+  var SESION = null; // { usuario } una vez autenticado
+  var SYNC_TIMER = null;
+
+  function progresoVacio() {
+    return {
+      intentos: {},
+      fichasVistas: [],
+      ajustes: { modoBorrador: null, soloMoto: false, soloDestacada: false },
+      simulacroEnCurso: null,
+      guardadoEn: 0
+    };
+  }
+  function normalizarProgreso(p) {
+    var base = progresoVacio();
+    if (!p || typeof p !== 'object') return base;
+    var sim = p.simulacroEnCurso;
+    var simValido = sim && typeof sim === 'object' && Array.isArray(sim.ordenIds) && typeof sim.horaFin === 'number';
+    var intentos = {};
+    if (p.intentos && typeof p.intentos === 'object') {
+      Object.keys(p.intentos).forEach(function (id) {
+        var r = p.intentos[id];
+        if (r && typeof r === 'object') intentos[id] = { vistas: r.vistas || 0, aciertos: r.aciertos || 0, ultima: r.ultima || null, cuando: r.cuando || 0 };
+      });
+    }
+    return {
+      intentos: intentos,
+      fichasVistas: Array.isArray(p.fichasVistas) ? p.fichasVistas : [],
+      ajustes: Object.assign(base.ajustes, p.ajustes || {}),
+      simulacroEnCurso: simValido ? sim : null,
+      guardadoEn: Number(p.guardadoEn) || 0
+    };
+  }
+
+  // Combina el progreso local con el del servidor: por pregunta gana el
+  // intento más reciente; las fichas vistas se unen; los ajustes y el
+  // simulacro en curso (que no tienen marca de tiempo por partes) los toma
+  // del lado con el guardadoEn más nuevo.
+  function fusionarProgreso(local, remoto) {
+    if (!remoto) return local;
+    if (!local) return remoto;
+    var intentos = {};
+    Object.keys(local.intentos).concat(Object.keys(remoto.intentos)).forEach(function (id) {
+      if (intentos[id]) return;
+      var a = local.intentos[id], b = remoto.intentos[id];
+      if (a && b) intentos[id] = (b.cuando || 0) > (a.cuando || 0) ? b : a;
+      else intentos[id] = a || b;
+    });
+    var fichasVistas = local.fichasVistas.slice();
+    remoto.fichasVistas.forEach(function (id) { if (fichasVistas.indexOf(id) === -1) fichasVistas.push(id); });
+    var masNuevo = (remoto.guardadoEn || 0) > (local.guardadoEn || 0) ? remoto : local;
+    return {
+      intentos: intentos,
+      fichasVistas: fichasVistas,
+      ajustes: masNuevo.ajustes,
+      simulacroEnCurso: masNuevo.simulacroEnCurso,
+      guardadoEn: Math.max(local.guardadoEn || 0, remoto.guardadoEn || 0)
+    };
+  }
+
+  function cargarProgresoLocal() {
+    try {
+      var raw = localStorage.getItem(LOCAL_KEY);
+      if (raw) return normalizarProgreso(JSON.parse(raw));
+    } catch (e) { /* ignorar */ }
+    return progresoVacio();
+  }
+
+  async function cargarProgresoInicial() {
+    var local = cargarProgresoLocal();
+    try {
+      var resp = await fetch('/api/progreso');
+      if (resp.ok) {
+        var datos = await resp.json();
+        if (datos.progreso) return fusionarProgreso(local, normalizarProgreso(datos.progreso));
+      }
+    } catch (e) { /* sin conexión: seguimos con lo local */ }
+    return local;
+  }
+
+  function guardarProgreso() {
+    PROGRESO.guardadoEn = Date.now();
+    try { localStorage.setItem(LOCAL_KEY, JSON.stringify(PROGRESO)); } catch (e) { /* ignorar */ }
+    // El servidor se actualiza un par de segundos después, para no mandar
+    // una petición por cada tecla/click si hay varios cambios seguidos.
+    if (SYNC_TIMER) clearTimeout(SYNC_TIMER);
+    SYNC_TIMER = setTimeout(sincronizarConServidor, 2000);
+  }
+
+  async function sincronizarConServidor() {
+    if (!SESION) return;
+    try {
+      await fetch('/api/progreso', {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ progreso: PROGRESO })
+      });
+    } catch (e) { /* sin conexión: localStorage ya lo tiene, se reintenta en el próximo cambio */ }
+  }
+
+  var PROGRESO = progresoVacio();
+
+  function registrarIntento(preguntaId, correcto) {
+    var r = PROGRESO.intentos[preguntaId] || { vistas: 0, aciertos: 0, ultima: null, cuando: 0 };
+    r.vistas++;
+    if (correcto) r.aciertos++;
+    r.ultima = correcto ? 'correcta' : 'incorrecta';
+    r.cuando = Date.now();
+    PROGRESO.intentos[preguntaId] = r;
+    guardarProgreso();
+  }
+  function registrarFichaVista(id) {
+    if (PROGRESO.fichasVistas.indexOf(id) === -1) {
+      PROGRESO.fichasVistas.push(id);
+      guardarProgreso();
+    }
+  }
+
+  // ---------- filtros y pool ----------
+
+  function modoBorrador() {
+    if (PROGRESO.ajustes.modoBorrador === null) {
+      return !DATA.preguntas.some(function (p) { return p.aprobada; });
+    }
+    return !!PROGRESO.ajustes.modoBorrador;
+  }
+  function poolBase() {
+    var borrador = modoBorrador();
+    return DATA.preguntas.filter(function (p) { return borrador || p.aprobada; });
+  }
+  function poolFiltrado() {
+    var pool = poolBase();
+    if (PROGRESO.ajustes.soloMoto) pool = pool.filter(function (p) { return p.moto; });
+    if (PROGRESO.ajustes.soloDestacada) pool = pool.filter(function (p) { return p.destacada; });
+    return pool;
+  }
+
+  // ---------- estado de navegación ----------
+
+  var VISTA = {
+    tab: 'simulacro',
+    simulacro: { status: 'inicio' },
+    practica: { status: 'seleccion', nucleo: 'todos', tema: null },
+    saber: { fichaId: null }
+  };
+
+  var TIMER_SIM = null;
+
+  function cambiarTab(tab) {
+    VISTA.tab = tab;
+    render();
+  }
+
+  // ---------- render raíz ----------
+
+  function render() {
+    var titulos = { simulacro: 'Simulacro', practica: 'Práctica', saber: 'Espacio de conocimiento', progreso: 'Progreso' };
+    document.getElementById('topbar-titulo').textContent = titulos[VISTA.tab] || 'Pista A2';
+    document.getElementById('topbar-sub').textContent = 'licencia A2 · Barranquilla';
+    ['simulacro', 'practica', 'saber', 'progreso'].forEach(function (t) {
+      document.getElementById('tab-' + t).classList.toggle('activo', VISTA.tab === t);
+    });
+    var accion = document.getElementById('topbar-action');
+    accion.textContent = '';
+    accion.className = '';
+
+    var html = '';
+    if (VISTA.tab === 'simulacro') html = renderSimulacro();
+    else if (VISTA.tab === 'practica') html = renderPractica();
+    else if (VISTA.tab === 'saber') html = renderSaber();
+    else html = renderProgresoTab();
+    document.getElementById('content').innerHTML = html;
+
+    if (VISTA.tab === 'simulacro' && VISTA.simulacro.status === 'en_curso') {
+      accion.textContent = fmtTiempo(VISTA.simulacro.segundos);
+      accion.className = VISTA.simulacro.segundos <= 300 ? 'urgente' : '';
+    }
+  }
+
+  // ---------- componentes compartidos ----------
+
+  function badgeEstadoFicha(f) {
+    if (!f) return '';
+    if (f.estado === 'lista') return '<span class="badge lista">lista</span>';
+    if (f.estado === 'borrador') return '<span class="badge ejemplo">borrador</span>';
+    if (f.estado === 'ejemplo') return '<span class="badge ejemplo">ejemplo</span>';
+    return '<span class="badge pendiente">pendiente</span>';
+  }
+  function fichaVisible(f) {
+    if (!f) return false;
+    if (f.estado === 'lista') return true;
+    return modoBorrador() && (f.estado === 'borrador' || f.estado === 'ejemplo');
+  }
+
+  function figuraImagen(imgRef) {
+    if (!imgRef) return '';
+    var info = DATA.imagenes[imgRef.id];
+    if (!info) return '';
+    return '<div class="figure-wrap"><img src="' + esc(info.archivo) + '" alt="' + esc(imgRef.alt || info.alt || '') + '" loading="lazy"></div>';
+  }
+
+  function renderOpciones(p, respuesta, revelado) {
+    var out = '';
+    if (p.tipo === 'conocimiento') {
+      ['A', 'B', 'C'].forEach(function (k) {
+        var clases = ['opcion'];
+        if (revelado) {
+          if (k === p.correcta) clases.push('correcta');
+          else if (k === respuesta) clases.push('incorrecta');
+        } else if (k === respuesta) clases.push('seleccionada');
+        out += '<button type="button" class="' + clases.join(' ') + '" data-action="responder-opcion" data-valor="' + k + '"' + (revelado ? ' disabled' : '') + '>' +
+          '<span class="letra">' + k + '</span><span>' + md(p.opciones[k]) + '</span></button>';
+      });
+    } else {
+      out += '<div class="escala">';
+      ESCALA.forEach(function (e) {
+        var k = e[0], etiqueta = e[1];
+        var clases = ['opcion'];
+        if (revelado) {
+          if (esConductaCorrecta(p, k)) clases.push('correcta');
+          else if (k === respuesta) clases.push('incorrecta');
+        } else if (k === respuesta) clases.push('seleccionada');
+        out += '<button type="button" class="' + clases.join(' ') + '" data-action="responder-opcion" data-valor="' + k + '"' + (revelado ? ' disabled' : '') + '>' + etiqueta + '</button>';
+      });
+      out += '</div>';
+    }
+    return out;
+  }
+
+  function renderFundamento(p, respuesta) {
+    var correcto = esRespuestaCorrecta(p, respuesta);
+    var f = ficha(p.tema);
+    var fuentesHtml = (p.fundamento.fuentes || []).map(function (fu) {
+      var label = FUENTE_LABEL[fu.doc] || fu.doc;
+      var texto = label + (fu.ref ? ', ' + fu.ref : '');
+      if (fu.url) return '<li><a href="' + esc(fu.url) + '" target="_blank" rel="noopener">' + esc(texto) + '</a></li>';
+      return '<li>' + esc(texto) + '</li>';
+    }).join('');
+    var estudiar = '';
+    if (f && fichaVisible(f)) {
+      estudiar = '<button type="button" class="btn fantasma" data-action="estudiar-tema" data-tema="' + esc(p.tema) + '">Estudiar este tema →</button>';
+    } else if (f) {
+      estudiar = '<div class="nota" style="color:var(--ink-soft);font-size:0.82rem;">La ficha de este tema está en preparación.</div>';
+    }
+    return '<div class="fundamento">' +
+      '<div class="resultado ' + (correcto ? 'ok' : 'no') + '">' + (correcto ? 'Correcto' : 'Incorrecto') + (respuesta == null ? ' (sin responder)' : '') + '</div>' +
+      '<div class="regla">' + md(p.fundamento.regla) + '</div>' +
+      '<p>' + md(p.fundamento.explicacion) + '</p>' +
+      (fuentesHtml ? '<ul class="fuentes">' + fuentesHtml + '</ul>' : '') +
+      estudiar +
+      '</div>';
+  }
+
+  function renderPreguntaCard(p, opts) {
+    opts = opts || {};
+    var meta = '<div class="fila" style="gap:6px;margin-bottom:10px;flex-wrap:wrap;">' +
+      '<span class="badge" style="background:var(--surface-2);color:var(--ink-soft);">' + NUCLEO_LABEL[p.nucleo] + '</span>' +
+      (p.moto ? '<span class="badge moto">moto</span>' : '') +
+      (p.destacada ? '<span class="badge destacada">★ examen</span>' : '') +
+      (p.ejemplo ? '<span class="badge ejemplo">ejemplo</span>' : '') +
+      '</div>';
+    var html = '<div class="card">' + meta;
+    if (p.situacion) html += '<div class="situacion">' + md(p.situacion) + '</div>';
+    html += '<div class="enunciado">' + md(p.enunciado) + '</div>';
+    html += figuraImagen(p.imagen);
+    html += renderOpciones(p, opts.respuesta, !!opts.revelado);
+    if (opts.revelado) html += renderFundamento(p, opts.respuesta);
+    html += '</div>';
+    return html;
+  }
+
+  // ---------- SIMULACRO ----------
+
+  function iniciarSimulacro() {
+    var pool = poolBase();
+    var grupos = porNucleo(pool);
+    var elegidas = [];
+    var faltantes = {};
+    NUCLEOS.forEach(function (n) {
+      var candidatas = grupos[n].filter(function (p) { return n === 'actitudes' ? p.tipo === 'actitud' : p.tipo === 'conocimiento'; });
+      var necesarias = REQUISITOS[n];
+      var tomadas = priorizarYTomar(candidatas, necesarias);
+      if (tomadas.length < necesarias) faltantes[n] = necesarias - tomadas.length;
+      elegidas = elegidas.concat(tomadas);
+    });
+    var orden = shuffle(elegidas).map(function (p) { return p.id; });
+    VISTA.simulacro = {
+      status: 'en_curso',
+      ordenIds: orden,
+      indice: 0,
+      respuestas: {},
+      horaFin: Date.now() + DURACION_SIMULACRO_SEG * 1000,
+      segundos: DURACION_SIMULACRO_SEG,
+      faltantes: faltantes
+    };
+    guardarSimulacroEnCurso();
+    arrancarCronometro();
+    render();
+  }
+
+  function guardarSimulacroEnCurso() {
+    var s = VISTA.simulacro;
+    PROGRESO.simulacroEnCurso = { ordenIds: s.ordenIds, respuestas: s.respuestas, horaFin: s.horaFin, faltantes: s.faltantes };
+    guardarProgreso();
+  }
+
+  function tiempoRestante() {
+    return Math.max(0, Math.round((VISTA.simulacro.horaFin - Date.now()) / 1000));
+  }
+
+  function arrancarCronometro() {
+    if (TIMER_SIM) clearInterval(TIMER_SIM);
+    // Se basa en la hora de reloj (horaFin), no en contar hacia atrás: así no
+    // se atrasa si el navegador pausa el intervalo con la pantalla bloqueada
+    // o la app en segundo plano.
+    TIMER_SIM = setInterval(actualizarCronometro, 1000);
+  }
+
+  function actualizarCronometro() {
+    if (VISTA.simulacro.status !== 'en_curso') return;
+    VISTA.simulacro.segundos = tiempoRestante();
+    if (VISTA.simulacro.segundos <= 0) {
+      finalizarSimulacro();
+      return;
+    }
+    if (VISTA.tab === 'simulacro') {
+      var accion = document.getElementById('topbar-action');
+      accion.textContent = fmtTiempo(VISTA.simulacro.segundos);
+      accion.className = VISTA.simulacro.segundos <= 300 ? 'urgente' : '';
+    }
+  }
+
+  document.addEventListener('visibilitychange', function () {
+    if (!document.hidden && VISTA.simulacro && VISTA.simulacro.status === 'en_curso') {
+      actualizarCronometro();
+      if (VISTA.simulacro.status === 'en_curso') render();
+    }
+  });
+
+  function finalizarSimulacro() {
+    if (TIMER_SIM) { clearInterval(TIMER_SIM); TIMER_SIM = null; }
+    var s = VISTA.simulacro;
+    var porN = {};
+    NUCLEOS.forEach(function (n) { porN[n] = { correctas: 0, total: 0 }; });
+    s.ordenIds.forEach(function (id) {
+      var p = DATA.preguntas.find(function (x) { return x.id === id; });
+      if (!p) return;
+      var r = s.respuestas[id] != null ? s.respuestas[id] : null;
+      var ok = esRespuestaCorrecta(p, r);
+      porN[p.nucleo].total++;
+      if (ok) porN[p.nucleo].correctas++;
+      registrarIntento(id, ok);
+    });
+    PROGRESO.simulacroEnCurso = null;
+    guardarProgreso();
+    var conocTotal = 0, conocOk = 0;
+    ['movilidad', 'normas', 'senalizacion', 'vehiculo'].forEach(function (n) { conocTotal += porN[n].total; conocOk += porN[n].correctas; });
+    var actTotal = porN.actitudes.total, actOk = porN.actitudes.correctas;
+    var umbralConoc = Math.ceil(conocTotal * 0.8);
+    var umbralAct = Math.ceil(actTotal * 0.8);
+    var aprobado = conocTotal > 0 && actTotal > 0 && conocOk >= umbralConoc && actOk >= umbralAct;
+    VISTA.simulacro = {
+      status: 'resultado',
+      ordenIds: s.ordenIds,
+      respuestas: s.respuestas,
+      porN: porN,
+      conocTotal: conocTotal, conocOk: conocOk, umbralConoc: umbralConoc,
+      actTotal: actTotal, actOk: actOk, umbralAct: umbralAct,
+      aprobado: aprobado,
+      faltantes: s.faltantes
+    };
+    render();
+  }
+
+  function renderSimulacro() {
+    var s = VISTA.simulacro;
+    if (s.status === 'retomar') {
+      var restantes = Math.max(0, Math.round((s.horaFin - Date.now()) / 1000));
+      var respondidas = Object.keys(s.respuestas || {}).length;
+      return '<div class="card">' +
+        '<h3>Tienes un simulacro sin terminar</h3>' +
+        '<p>Te quedan ' + fmtTiempo(restantes) + ' y ya respondiste ' + respondidas + ' de ' + s.ordenIds.length + ' preguntas.</p>' +
+        '<div class="btn-fila">' +
+        '<button type="button" class="btn" data-action="sim-descartar">Empezar uno nuevo</button>' +
+        '<button type="button" class="btn primario" data-action="sim-continuar">Continuar simulacro</button>' +
+        '</div></div>';
+    }
+    if (s.status === 'inicio' || s.status === undefined) {
+      var pool = poolBase();
+      var grupos = porNucleo(pool);
+      var filas = NUCLEOS.map(function (n) {
+        var disponibles = grupos[n].filter(function (p) { return n === 'actitudes' ? p.tipo === 'actitud' : p.tipo === 'conocimiento'; }).length;
+        var ok = disponibles >= REQUISITOS[n];
+        return '<div class="fila entre" style="padding:6px 0;">' +
+          '<span>' + NUCLEO_LABEL[n] + '</span>' +
+          '<span class="mono" style="color:' + (ok ? 'var(--ink-soft)' : 'var(--bad)') + '">' + disponibles + ' / ' + REQUISITOS[n] + '</span>' +
+          '</div>';
+      }).join('');
+      var totalDisponibles = pool.length;
+      return '<div class="card">' +
+        '<h3>Simulacro real</h3>' +
+        '<p>40 preguntas con la mezcla del examen, 70 minutos, sin ver respuestas hasta el final. Aprueba con 80&nbsp;% en conocimientos (≥23/28) y 80&nbsp;% en actitudes (≥10/12), por separado.</p>' +
+        (modoBorrador() ? '<div class="aviso">Modo borrador activo: incluye preguntas que todavía no tienen veredicto de la revisora.</div>' : '') +
+        '<div class="card plano">' + filas + '</div>' +
+        (totalDisponibles === 0 ? '<p style="color:var(--bad);">No hay preguntas disponibles todavía.</p>' : '') +
+        '<button type="button" class="btn primario" data-action="sim-iniciar"' + (totalDisponibles === 0 ? ' disabled' : '') + '>Empezar simulacro</button>' +
+        '</div>';
+    }
+    if (s.status === 'en_curso') {
+      var idActual = s.ordenIds[s.indice];
+      var p = DATA.preguntas.find(function (x) { return x.id === idActual; });
+      var html = '<div style="margin-bottom:10px;color:var(--ink-soft);font-size:0.85rem;">Pregunta ' + (s.indice + 1) + ' de ' + s.ordenIds.length + '</div>';
+      html += renderPreguntaCard(p, { respuesta: s.respuestas[idActual], revelado: false });
+      html += '<div class="btn-fila" style="margin-bottom:10px;">' +
+        '<button type="button" class="btn" data-action="sim-anterior"' + (s.indice === 0 ? ' disabled' : '') + '>← Anterior</button>' +
+        '<button type="button" class="btn" data-action="sim-siguiente"' + (s.indice === s.ordenIds.length - 1 ? ' disabled' : '') + '>Siguiente →</button>' +
+        '</div>';
+      html += '<button type="button" class="btn peligro" data-action="sim-entregar">Entregar simulacro</button>';
+      return html;
+    }
+    // resultado
+    var badge = s.aprobado ? '<span class="resultado-badge ok">APROBADO</span>' : '<span class="resultado-badge no">NO APROBADO</span>';
+    var filasN = NUCLEOS.map(function (n) {
+      var d = s.porN[n];
+      return '<div class="fila entre" style="padding:6px 0;"><span>' + NUCLEO_LABEL[n] + '</span><span class="mono">' + d.correctas + ' / ' + d.total + '</span></div>';
+    }).join('');
+    var faltantesHtml = Object.keys(s.faltantes || {}).length
+      ? '<div class="aviso">El banco todavía no tiene suficientes preguntas en: ' +
+        Object.keys(s.faltantes).map(function (n) { return NUCLEO_LABEL[n]; }).join(', ') + '. Este resultado es parcial.</div>'
+      : '';
+    var revision = s.ordenIds.map(function (id, i) {
+      var p = DATA.preguntas.find(function (x) { return x.id === id; });
+      return '<div style="margin-bottom:6px;color:var(--ink-soft);font-size:0.8rem;">Pregunta ' + (i + 1) + '</div>' +
+        renderPreguntaCard(p, { respuesta: s.respuestas[id], revelado: true });
+    }).join('');
+    return '<div class="card" style="text-align:center;">' + badge +
+      '<div class="pila" style="margin-top:16px;text-align:left;">' +
+      '<div class="fila entre"><span>Conocimientos</span><span class="mono marcador">' + s.conocOk + '/' + s.conocTotal + '</span></div>' +
+      '<div style="font-size:0.78rem;color:var(--ink-soft);">umbral para aprobar: ' + s.umbralConoc + '/' + s.conocTotal + '</div>' +
+      '<div class="fila entre" style="margin-top:8px;"><span>Actitudes</span><span class="mono marcador">' + s.actOk + '/' + s.actTotal + '</span></div>' +
+      '<div style="font-size:0.78rem;color:var(--ink-soft);">umbral para aprobar: ' + s.umbralAct + '/' + s.actTotal + '</div>' +
+      '</div></div>' +
+      faltantesHtml +
+      '<div class="card plano"><h3 style="margin-top:0;">Reporte por núcleo</h3>' + filasN + '</div>' +
+      '<button type="button" class="btn primario" data-action="sim-reiniciar" style="margin-bottom:18px;">Hacer otro simulacro</button>' +
+      '<h3>Revisión pregunta por pregunta</h3>' + revision;
+  }
+
+  // ---------- PRÁCTICA ----------
+
+  function construirColaPractica() {
+    var pool = poolFiltrado();
+    if (VISTA.practica.nucleo !== 'todos') pool = pool.filter(function (p) { return p.nucleo === VISTA.practica.nucleo; });
+    if (VISTA.practica.tema) pool = pool.filter(function (p) { return p.tema === VISTA.practica.tema; });
+    return shuffle(pool).map(function (p) { return p.id; });
+  }
+
+  function iniciarPractica() {
+    var cola = construirColaPractica();
+    VISTA.practica.status = cola.length ? 'en_curso' : 'vacio';
+    VISTA.practica.cola = cola;
+    VISTA.practica.indice = 0;
+    VISTA.practica.respuesta = null;
+    VISTA.practica.revelado = false;
+    VISTA.practica.aciertos = 0;
+    VISTA.practica.total = 0;
+    render();
+  }
+
+  function practicarTema(temaId) {
+    var f = ficha(temaId);
+    VISTA.practica.nucleo = f ? f.nucleo : 'todos';
+    VISTA.practica.tema = temaId;
+    iniciarPractica();
+    VISTA.tab = 'practica';
+    render();
+  }
+
+  function practicarFalladas() {
+    var ids = Object.keys(PROGRESO.intentos).filter(function (id) { return PROGRESO.intentos[id].ultima === 'incorrecta'; });
+    var cola = shuffle(ids.filter(function (id) { return DATA.preguntas.some(function (p) { return p.id === id; }); }));
+    VISTA.practica.nucleo = 'todos';
+    VISTA.practica.tema = null;
+    VISTA.practica.status = cola.length ? 'en_curso' : 'vacio';
+    VISTA.practica.cola = cola;
+    VISTA.practica.indice = 0;
+    VISTA.practica.respuesta = null;
+    VISTA.practica.revelado = false;
+    VISTA.practica.aciertos = 0;
+    VISTA.practica.total = 0;
+    VISTA.practica.modoRepaso = true;
+    VISTA.tab = 'practica';
+    render();
+  }
+
+  function renderPractica() {
+    var pr = VISTA.practica;
+    if (pr.status === 'seleccion' || pr.status === 'fin') {
+      var chips = ['todos'].concat(NUCLEOS).map(function (n) {
+        var activo = pr.nucleo === n;
+        var etiqueta = n === 'todos' ? 'Todos' : NUCLEO_LABEL[n];
+        return '<button type="button" class="chip' + (activo ? ' activo' : '') + '" data-action="practica-nucleo" data-nucleo="' + n + '">' + etiqueta + '</button>';
+      }).join('');
+      var temas = DATA.fichas
+        .filter(function (f) { return (pr.nucleo === 'todos' || f.nucleo === pr.nucleo) && fichaVisible(f); })
+        .sort(function (a, b) { return a.orden - b.orden; });
+      var opcionesTema = '<option value="">Todos los temas</option>' + temas.map(function (f) {
+        return '<option value="' + esc(f.id) + '"' + (pr.tema === f.id ? ' selected' : '') + '>' + esc(f.titulo) + '</option>';
+      }).join('');
+      var resumenFin = pr.status === 'fin'
+        ? '<div class="card plano"><div class="fila entre"><span>Resultado de la sesión</span><span class="mono">' + pr.aciertos + ' / ' + pr.total + '</span></div></div>'
+        : '';
+      return resumenFin + '<div class="card">' +
+        '<h3>Practicar</h3>' +
+        '<p>Elige un núcleo, y si quieres, un tema puntual. Cada pregunta muestra el fundamento al responder.</p>' +
+        '<div class="chips-fila">' + chips + '</div>' +
+        '<label for="practica-tema-select" style="font-size:0.85rem;color:var(--ink-soft);">Tema (opcional)</label>' +
+        '<select id="practica-tema-select" style="margin:6px 0 14px;">' + opcionesTema + '</select>' +
+        '<button type="button" class="btn primario" data-action="practica-iniciar">Empezar práctica</button>' +
+        '</div>';
+    }
+    if (pr.status === 'vacio') {
+      return '<div class="vacio"><p>No hay preguntas que coincidan con este filtro todavía.</p>' +
+        '<button type="button" class="btn" data-action="practica-elegir-otro">Elegir otro tema</button></div>';
+    }
+    var idActual = pr.cola[pr.indice];
+    var p = DATA.preguntas.find(function (x) { return x.id === idActual; });
+    var html = '<div class="fila entre" style="margin-bottom:10px;">' +
+      '<span style="color:var(--ink-soft);font-size:0.85rem;">' + (pr.modoRepaso ? 'Repaso de falladas · ' : '') + 'Pregunta ' + (pr.indice + 1) + ' de ' + pr.cola.length + '</span>' +
+      '<button type="button" class="btn fantasma" data-action="practica-terminar" style="width:auto;padding:4px 2px;font-size:0.82rem;">Terminar</button>' +
+      '</div>';
+    html += renderPreguntaCard(p, { respuesta: pr.respuesta, revelado: pr.revelado });
+    if (!pr.revelado) {
+      html += '<button type="button" class="btn primario" data-action="practica-responder"' + (pr.respuesta == null ? ' disabled' : '') + '>Responder<span class="atajo-teclado">Enter ↵</span></button>';
+    } else {
+      html += '<button type="button" class="btn primario" data-action="practica-siguiente">' + (pr.indice + 1 < pr.cola.length ? 'Siguiente' : 'Terminar') + '<span class="atajo-teclado">Enter ↵</span></button>';
+    }
+    return html;
+  }
+
+  // ---------- SABER ----------
+
+  function renderSaber() {
+    var f = VISTA.saber.fichaId ? ficha(VISTA.saber.fichaId) : null;
+    if (f && !fichaVisible(f)) { f = null; VISTA.saber.fichaId = null; }
+    if (f) registrarFichaVista(f.id);
+    return '<div id="saber-layout" data-vista="' + (f ? 'detalle' : 'lista') + '">' +
+      '<div id="saber-lista">' + renderListaFichas() + '</div>' +
+      '<div id="saber-detalle">' + (f ? renderDetalleFicha(f) : '<div class="saber-vacio">Elige una ficha para estudiar.</div>') + '</div>' +
+      '</div>';
+  }
+
+  function renderListaFichas() {
+    var borrador = modoBorrador();
+    var html = (borrador && (DATA.ejemplo.fichas || DATA.fichas.some(function (f) { return f.estado === 'borrador'; }))
+      ? '<div class="aviso">Modo borrador: incluye fichas de ejemplo y sin revisar. Por defecto, Pista A2 solo muestra fichas listas.</div>' : '');
+    NUCLEOS.forEach(function (n) {
+      var todas = DATA.fichas.filter(function (f) { return f.nucleo === n; }).sort(function (a, b) { return a.orden - b.orden; });
+      if (!todas.length) return;
+      var mostrar = borrador ? todas : todas.filter(function (f) { return f.estado === 'lista'; });
+      html += '<h3>' + NUCLEO_LABEL[n] + '</h3>';
+      if (!mostrar.length) {
+        html += '<div class="card plano">En preparación.</div>';
+        return;
+      }
+      html += '<div class="card" style="padding:4px 16px;">';
+      mostrar.forEach(function (f) {
+        var clicable = fichaVisible(f);
+        var activa = VISTA.saber.fichaId === f.id;
+        html += '<div class="fila-lista' + (clicable ? '' : ' deshabilitada') + (activa ? ' activa' : '') + '"' + (clicable ? ' data-action="saber-abrir" data-id="' + esc(f.id) + '"' : '') + '>' +
+          '<span class="orden">' + f.orden + '</span>' +
+          '<span class="titulo">' + esc(f.titulo) + (f.moto ? ' <span class="badge moto">moto</span>' : '') + '</span>' +
+          badgeEstadoFicha(f) +
+          '</div>';
+      });
+      html += '</div>';
+    });
+    return html;
+  }
+
+  function renderDetalleFicha(f) {
+    var fuentesHtml = (f.fuentes || []).map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('');
+    return '<button type="button" class="btn fantasma" data-action="saber-volver" style="margin-bottom:10px;">← Volver</button>' +
+      '<div class="card">' +
+      '<div class="fila" style="gap:6px;margin-bottom:8px;flex-wrap:wrap;">' +
+      '<span class="badge" style="background:var(--surface-2);color:var(--ink-soft);">' + NUCLEO_LABEL[f.nucleo] + '</span>' +
+      (f.moto ? '<span class="badge moto">moto</span>' : '') +
+      (f.ejemplo ? '<span class="badge ejemplo">ejemplo</span>' : '') +
+      '</div>' +
+      '<h3 style="margin-top:0;font-size:1.4rem;">' + esc(f.titulo) + '</h3>' +
+      (f.alcance ? '<p style="color:var(--ink-soft);">' + md(f.alcance) + '</p>' : '') +
+      '<div class="ficha-contenido">' + (f.html || '<p>Esta ficha todavía no está lista.</p>') + '</div>' +
+      (fuentesHtml ? '<h4>Fuentes</h4><ul class="fuentes">' + fuentesHtml + '</ul>' : '') +
+      '</div>' +
+      '<button type="button" class="btn primario" data-action="saber-practicar" data-tema="' + esc(f.id) + '">Practicar este tema</button>';
+  }
+
+  // ---------- PROGRESO ----------
+
+  function renderProgresoTab() {
+    var pool = poolBase();
+    var grupos = porNucleo(pool);
+    var filasNucleo = NUCLEOS.map(function (n) {
+      var lista = grupos[n];
+      var total = lista.length;
+      var correctasUltima = lista.filter(function (p) { return PROGRESO.intentos[p.id] && PROGRESO.intentos[p.id].ultima === 'correcta'; }).length;
+      var pct = total ? Math.round((correctasUltima / total) * 100) : 0;
+      return '<div style="margin-bottom:10px;">' +
+        '<div class="fila entre" style="margin-bottom:4px;"><span>' + NUCLEO_LABEL[n] + '</span><span class="mono" style="font-size:0.82rem;color:var(--ink-soft);">' + correctasUltima + ' / ' + total + '</span></div>' +
+        '<div class="barra-progreso"><div style="width:' + pct + '%;"></div></div>' +
+        '</div>';
+    }).join('');
+
+    var fichasListas = DATA.fichas.filter(function (f) { return f.estado === 'lista'; });
+    var fichasVistas = fichasListas.filter(function (f) { return PROGRESO.fichasVistas.indexOf(f.id) !== -1; }).length;
+
+    var falladasN = Object.keys(PROGRESO.intentos).filter(function (id) { return PROGRESO.intentos[id].ultima === 'incorrecta'; }).length;
+
+    var avisoEjemplo = (DATA.ejemplo.banco || DATA.ejemplo.fichas)
+      ? '<div class="aviso">Estás viendo datos de ejemplo mientras se completa el banco y el espacio de conocimiento reales.</div>' : '';
+
+    var totalBanco = DATA.preguntas.length;
+    var aprobadas = DATA.preguntas.filter(function (p) { return p.aprobada; }).length;
+    var respondidasUnicas = Object.keys(PROGRESO.intentos).filter(function (id) {
+      return PROGRESO.intentos[id].vistas > 0 && DATA.preguntas.some(function (p) { return p.id === id; });
+    }).length;
+
+    return avisoEjemplo +
+      '<div class="card plano">' +
+      '<div class="fila entre"><span>Preguntas aprobadas en el banco</span><span class="mono marcador">' + aprobadas + '</span></div>' +
+      '<div class="fila entre"><span>Has respondido al menos una vez</span><span class="mono">' + respondidasUnicas + ' / ' + aprobadas + '</span></div>' +
+      (totalBanco > aprobadas ? '<div style="font-size:0.78rem;color:var(--ink-soft);margin-top:4px;">' + (totalBanco - aprobadas) + ' más en revisión, todavía no cuentan para el simulacro ni la práctica.</div>' : '') +
+      '<div style="font-size:0.78rem;color:var(--ink-soft);margin-top:4px;">El simulacro saca 40 al azar de todo el banco aprobado, dando prioridad a las que no has visto o fallaste; la práctica recorre todas las aprobadas del tema que elijas, no solo unas cuantas.</div>' +
+      '</div>' +
+      '<div class="card"><h3 style="margin-top:0;">Avance por núcleo</h3>' + filasNucleo + '</div>' +
+      '<div class="card plano"><div class="fila entre"><span>Fichas estudiadas</span><span class="mono">' + fichasVistas + ' / ' + fichasListas.length + '</span></div></div>' +
+      '<div class="card">' +
+      '<h3 style="margin-top:0;">Repasar falladas</h3>' +
+      '<p>' + (falladasN ? 'Tienes ' + falladasN + ' pregunta(s) con el último intento incorrecto.' : 'No tienes preguntas falladas pendientes. Bien hecho.') + '</p>' +
+      '<button type="button" class="btn primario" data-action="repasar-falladas"' + (falladasN ? '' : ' disabled') + '>Repasar falladas</button>' +
+      '</div>' +
+      '<div class="card">' +
+      '<h3 style="margin-top:0;">Filtros</h3>' +
+      '<div class="toggle-fila"><div><div class="etiqueta">Solo moto</div><div class="nota">Práctica, repaso y espacio de conocimiento</div></div>' +
+      '<label class="switch"><input type="checkbox" id="filtro-moto"' + (PROGRESO.ajustes.soloMoto ? ' checked' : '') + '><span class="track"></span><span class="knob"></span></label></div>' +
+      '<div class="toggle-fila"><div><div class="etiqueta">Solo destacadas ★</div><div class="nota">Las que el profesor marcó como de examen</div></div>' +
+      '<label class="switch"><input type="checkbox" id="filtro-destacada"' + (PROGRESO.ajustes.soloDestacada ? ' checked' : '') + '><span class="track"></span><span class="knob"></span></label></div>' +
+      '<div class="toggle-fila"><div><div class="etiqueta">Modo borrador</div><div class="nota">Incluye preguntas sin aprobar · ' + aprobadas + ' de ' + totalBanco + ' aprobadas</div></div>' +
+      '<label class="switch"><input type="checkbox" id="filtro-borrador"' + (modoBorrador() ? ' checked' : '') + '><span class="track"></span><span class="knob"></span></label></div>' +
+      '</div>' +
+      '<div class="card">' +
+      '<h3 style="margin-top:0;">Cuenta</h3>' +
+      '<p>Sesión de <strong>' + esc((SESION && SESION.usuario) || '') + '</strong>. El progreso se guarda en el servidor.</p>' +
+      '<button type="button" class="btn" data-action="cerrar-sesion">Cerrar sesión</button>' +
+      '</div>' +
+      '<button type="button" class="btn peligro" data-action="borrar-progreso">Borrar mi progreso</button>';
+  }
+
+  // ---------- modal de confirmación ----------
+
+  var confirmCallback = null;
+  function mostrarConfirm(texto, cb) {
+    confirmCallback = cb;
+    document.getElementById('modal-texto').textContent = texto;
+    document.getElementById('modal-overlay').hidden = false;
+  }
+  function cerrarConfirm() {
+    document.getElementById('modal-overlay').hidden = true;
+    confirmCallback = null;
+  }
+
+  // ---------- eventos ----------
+
+  document.addEventListener('click', function (ev) {
+    var el = ev.target.closest('[data-action]');
+    if (!el) return;
+    var accion = el.dataset.action;
+
+    if (accion === 'tab') { cambiarTab(el.dataset.tab); return; }
+
+    if (accion === 'sim-iniciar') { iniciarSimulacro(); return; }
+    if (accion === 'sim-anterior') { VISTA.simulacro.indice--; render(); return; }
+    if (accion === 'sim-siguiente') { VISTA.simulacro.indice++; render(); return; }
+    if (accion === 'sim-entregar') {
+      mostrarConfirm('¿Entregar el simulacro ahora? No podrás cambiar tus respuestas.', finalizarSimulacro);
+      return;
+    }
+    if (accion === 'sim-reiniciar') { VISTA.simulacro = { status: 'inicio' }; render(); return; }
+    if (accion === 'sim-continuar') {
+      VISTA.simulacro.status = 'en_curso';
+      VISTA.simulacro.indice = 0;
+      VISTA.simulacro.segundos = tiempoRestante();
+      arrancarCronometro();
+      render();
+      return;
+    }
+    if (accion === 'sim-descartar') {
+      PROGRESO.simulacroEnCurso = null;
+      guardarProgreso();
+      VISTA.simulacro = { status: 'inicio' };
+      render();
+      return;
+    }
+
+    if (accion === 'practica-nucleo') { VISTA.practica.nucleo = el.dataset.nucleo; VISTA.practica.tema = null; VISTA.practica.status = 'seleccion'; render(); return; }
+    if (accion === 'practica-iniciar') { iniciarPractica(); return; }
+    if (accion === 'practica-elegir-otro') { VISTA.practica.status = 'seleccion'; render(); return; }
+    if (accion === 'practica-terminar') { VISTA.practica.status = 'fin'; VISTA.practica.modoRepaso = false; render(); return; }
+    if (accion === 'practica-responder') {
+      VISTA.practica.revelado = true;
+      var pid = VISTA.practica.cola[VISTA.practica.indice];
+      var preg = DATA.preguntas.find(function (x) { return x.id === pid; });
+      var ok = esRespuestaCorrecta(preg, VISTA.practica.respuesta);
+      if (ok) VISTA.practica.aciertos++;
+      VISTA.practica.total = (VISTA.practica.total || 0) + 1;
+      registrarIntento(pid, ok);
+      render();
+      return;
+    }
+    if (accion === 'practica-siguiente') {
+      VISTA.practica.indice++;
+      VISTA.practica.respuesta = null;
+      VISTA.practica.revelado = false;
+      if (VISTA.practica.indice >= VISTA.practica.cola.length) {
+        VISTA.practica.status = 'fin';
+        VISTA.practica.modoRepaso = false;
+      }
+      render();
+      return;
+    }
+    if (accion === 'saber-practicar') { practicarTema(el.dataset.tema); return; }
+    if (accion === 'estudiar-tema') { VISTA.saber.fichaId = el.dataset.tema; VISTA.tab = 'saber'; render(); return; }
+    if (accion === 'saber-abrir') { VISTA.saber.fichaId = el.dataset.id; render(); return; }
+    if (accion === 'saber-volver') { VISTA.saber.fichaId = null; render(); return; }
+
+    if (accion === 'repasar-falladas') { practicarFalladas(); return; }
+    if (accion === 'borrar-progreso') {
+      mostrarConfirm('¿Borrar todo tu progreso guardado? Esto no se puede deshacer.', function () {
+        PROGRESO = progresoVacio();
+        guardarProgreso();
+        render();
+      });
+      return;
+    }
+
+    if (accion === 'modal-si') { var cb = confirmCallback; cerrarConfirm(); if (cb) cb(); return; }
+    if (accion === 'modal-no') { cerrarConfirm(); return; }
+
+    if (accion === 'cerrar-sesion') {
+      fetch('/api/salir', { method: 'POST' }).catch(function () {}).then(function () { location.reload(); });
+      return;
+    }
+
+    if (accion === 'auth-modo') {
+      var modo = el.dataset.modo;
+      document.querySelectorAll('.auth-tab').forEach(function (t) { t.classList.toggle('activo', t.dataset.modo === modo); });
+      document.getElementById('auth-campo-codigo').hidden = modo !== 'registro';
+      document.getElementById('auth-clave').autocomplete = modo === 'registro' ? 'new-password' : 'current-password';
+      document.getElementById('auth-enviar').textContent = modo === 'registro' ? 'Crear cuenta' : 'Entrar';
+      document.getElementById('auth-error').hidden = true;
+      document.getElementById('form-auth').dataset.modo = modo;
+      return;
+    }
+
+    if (accion === 'responder-opcion') {
+      var activa = VISTA.tab === 'simulacro' ? VISTA.simulacro : VISTA.practica;
+      if (VISTA.tab === 'simulacro') {
+        var id = VISTA.simulacro.ordenIds[VISTA.simulacro.indice];
+        VISTA.simulacro.respuestas[id] = el.dataset.valor;
+        guardarProgreso();
+      } else {
+        if (VISTA.practica.revelado) return;
+        VISTA.practica.respuesta = el.dataset.valor;
+      }
+      render();
+      return;
+    }
+  });
+
+  document.addEventListener('change', function (ev) {
+    if (ev.target.id === 'practica-tema-select') { VISTA.practica.tema = ev.target.value || null; render(); return; }
+    if (ev.target.id === 'filtro-moto') { PROGRESO.ajustes.soloMoto = ev.target.checked; guardarProgreso(); render(); return; }
+    if (ev.target.id === 'filtro-destacada') { PROGRESO.ajustes.soloDestacada = ev.target.checked; guardarProgreso(); render(); return; }
+    if (ev.target.id === 'filtro-borrador') { PROGRESO.ajustes.modoBorrador = ev.target.checked; guardarProgreso(); render(); return; }
+  });
+
+  document.getElementById('form-auth').addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var form = ev.target;
+    var modo = form.dataset.modo || 'entrar';
+    var usuario = document.getElementById('auth-usuario').value.trim();
+    var clave = document.getElementById('auth-clave').value;
+    var codigo = document.getElementById('auth-codigo').value.trim();
+    var boton = document.getElementById('auth-enviar');
+    var errorEl = document.getElementById('auth-error');
+    errorEl.hidden = true;
+    boton.disabled = true;
+    var cuerpo = modo === 'registro' ? { usuario: usuario, clave: clave, codigo: codigo } : { usuario: usuario, clave: clave };
+    fetch(modo === 'registro' ? '/api/registro' : '/api/entrar', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(cuerpo)
+    }).then(function (resp) {
+      return resp.json().then(function (datos) { return { ok: resp.ok, datos: datos }; });
+    }).then(function (r) {
+      boton.disabled = false;
+      if (!r.ok) {
+        errorEl.textContent = r.datos.error || 'No se pudo completar la operación.';
+        errorEl.hidden = false;
+        return;
+      }
+      SESION = { usuario: r.datos.usuario };
+      entrarALaApp();
+    }).catch(function () {
+      boton.disabled = false;
+      errorEl.textContent = 'No se pudo conectar con el servidor. Intenta de nuevo.';
+      errorEl.hidden = false;
+    });
+  });
+
+  document.addEventListener('keydown', function (ev) {
+    if (!SESION) return;
+    var activo = document.activeElement;
+    var etiqueta = (activo && activo.tagName || '').toLowerCase();
+    if (etiqueta === 'input' || etiqueta === 'select' || etiqueta === 'textarea') return;
+    var letraPorTecla = { a: 'A', '1': 'A', b: 'B', '2': 'B', c: 'C', '3': 'C' };
+    var letra = letraPorTecla[ev.key.toLowerCase()];
+    if (letra) {
+      var opcion = document.querySelector('.opcion[data-valor="' + letra + '"]:not([disabled])');
+      if (opcion) { ev.preventDefault(); opcion.click(); }
+      return;
+    }
+    if (ev.key === 'Enter') {
+      var objetivo = null;
+      if (VISTA.tab === 'practica') {
+        objetivo = document.querySelector('[data-action="practica-responder"]:not([disabled])') ||
+          document.querySelector('[data-action="practica-siguiente"]');
+      } else if (VISTA.tab === 'simulacro' && VISTA.simulacro.status === 'en_curso') {
+        objetivo = document.querySelector('[data-action="sim-siguiente"]:not([disabled])');
+      }
+      if (objetivo) { ev.preventDefault(); objetivo.click(); }
+    }
+  });
+
+  // ---------- arranque ----------
+
+  async function arrancar() {
+    var resp = await fetch('data/datos.json');
+    DATA = await resp.json();
+    DATA.fichas.forEach(function (f) { FICHAS_POR_ID[f.id] = f; });
+
+    var yo = null;
+    try {
+      var respYo = await fetch('/api/yo');
+      if (respYo.ok) yo = await respYo.json();
+    } catch (e) { /* sin conexión: se queda en la pantalla de entrada */ }
+
+    if (!yo) return; // la pantalla de login ya está visible por defecto
+    SESION = yo;
+    await entrarALaApp();
+  }
+
+  async function entrarALaApp() {
+    document.getElementById('pantalla-login').hidden = true;
+    document.getElementById('raiz').hidden = false;
+
+    PROGRESO = await cargarProgresoInicial();
+    guardarProgreso();
+
+    if (PROGRESO.simulacroEnCurso) {
+      // Quedó un simulacro a medias (p. ej. el navegador cerró la pestaña en
+      // segundo plano): retomarlo o, si ya venció el tiempo, calificarlo de
+      // una vez con lo que se alcanzó a responder, como en el examen real.
+      var guardado = PROGRESO.simulacroEnCurso;
+      var restanteSeg = Math.max(0, Math.round((guardado.horaFin - Date.now()) / 1000));
+      VISTA.simulacro = {
+        status: 'en_curso',
+        ordenIds: guardado.ordenIds,
+        indice: 0,
+        respuestas: guardado.respuestas || {},
+        horaFin: guardado.horaFin,
+        segundos: restanteSeg,
+        faltantes: guardado.faltantes || {}
+      };
+      if (restanteSeg <= 0) finalizarSimulacro();
+      else VISTA.simulacro.status = 'retomar';
+    }
+
+    render();
+  }
+
+  arrancar();
+})();
+</script>
+</body>
+</html>

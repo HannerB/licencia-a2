@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 460" width="340" height="460" role="img" aria-label="Motociclista de pie con el equipo de protección: casco certificado, chaleco reflectivo, guantes, chaqueta, rodilleras y botas sin cordones">
+  <rect x="0" y="0" width="340" height="460" rx="16" fill="#ffffff"/>
+  <rect x="1" y="1" width="338" height="458" rx="15" fill="none" stroke="#e4e4e4" stroke-width="2"/>
+
+  <circle cx="170" cy="60" r="34" fill="#15171c"/>
+  <rect x="150" y="50" width="40" height="16" rx="6" fill="#ffffff" opacity="0.85"/>
+  <rect x="140" y="100" width="60" height="110" rx="16" fill="#2b2f38"/>
+  <rect x="140" y="100" width="60" height="110" rx="16" fill="none" stroke="#e2772e" stroke-width="5" stroke-dasharray="1 14"/>
+  <rect x="134" y="118" width="20" height="90" rx="10" fill="#2b2f38"/>
+  <rect x="186" y="118" width="20" height="90" rx="10" fill="#2b2f38"/>
+  <circle cx="144" cy="214" r="10" fill="#c9871f"/>
+  <circle cx="196" cy="214" r="10" fill="#c9871f"/>
+  <rect x="148" y="210" width="16" height="30" rx="7" fill="#c9871f"/>
+  <rect x="176" y="210" width="16" height="30" rx="7" fill="#c9871f"/>
+  <rect x="145" y="240" width="22" height="60" rx="8" fill="#15171c"/>
+  <rect x="173" y="240" width="22" height="60" rx="8" fill="#15171c"/>
+  <rect x="140" y="275" width="30" height="16" rx="6" fill="#5a5f6b"/>
+  <rect x="170" y="275" width="30" height="16" rx="6" fill="#5a5f6b"/>
+  <rect x="140" y="300" width="28" height="36" rx="8" fill="#2b2f38"/>
+  <rect x="172" y="300" width="28" height="36" rx="8" fill="#2b2f38"/>
+
+  <g font-family="IBM Plex Mono, monospace" font-size="13" fill="#15171c">
+    <line x1="204" y1="60" x2="240" y2="60" stroke="#9aa0ad"/><text x="245" y="64">Casco certificado (obligatorio)</text>
+    <line x1="204" y1="140" x2="240" y2="140" stroke="#9aa0ad"/><text x="245" y="144">Chaleco reflectivo</text>
+    <line x1="206" y1="214" x2="240" y2="214" stroke="#9aa0ad"/><text x="245" y="218">Guantes</text>
+    <line x1="198" y1="260" x2="240" y2="260" stroke="#9aa0ad"/><text x="245" y="264">Chaqueta</text>
+    <line x1="170" y1="283" x2="100" y2="283" stroke="#9aa0ad"/><text x="20" y="287">Rodilleras</text>
+    <line x1="170" y1="318" x2="100" y2="318" stroke="#9aa0ad"/><text x="20" y="322">Botas sin cordones,</text>
+    <text x="20" y="338">cubren el tobillo</text>
+  </g>
+  <text x="170" y="400" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#b65a19">Chaleco: obligatorio de 18:00 a 6:00 o con poca visibilidad</text>
+</svg>

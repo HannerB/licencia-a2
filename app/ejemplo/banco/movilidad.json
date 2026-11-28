@@ -1,0 +1,54 @@
+[
+  {
+    "id": "EJ-MOV-001",
+    "version": 1,
+    "nucleo": "movilidad",
+    "tema": "movilidad.vision-cero-y-siniestros",
+    "tipo": "conocimiento",
+    "situacion": "En una charla del CEA, el instructor dice que \"todas las muertes en el tránsito se pueden evitar, no son un precio que haya que pagar por la movilidad\".",
+    "enunciado": "¿Qué principio está explicando el instructor?",
+    "opciones": {
+      "A": "La Visión Cero.",
+      "B": "El principio de oportunidad.",
+      "C": "La movilidad sostenible."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "Visión Cero parte de que ninguna muerte ni lesión grave en el tránsito es aceptable ni inevitable.",
+      "explicacion": "A: correcto, es la idea central de la Visión Cero. B: es un concepto del derecho penal, no de seguridad vial. C: la movilidad sostenible habla de medios de transporte limpios, no de cero muertes.",
+      "fuentes": [{ "doc": "manual-ansv", "ref": "pág. 8" }]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "EJ-MOV-002",
+    "version": 1,
+    "nucleo": "movilidad",
+    "tema": "movilidad.conduccion-preventiva",
+    "tipo": "conocimiento",
+    "situacion": "Hanner va en su moto por una avenida de Barranquilla y ve que un bus se detiene adelante sin usar la direccional.",
+    "enunciado": "¿Qué debe hacer primero, siguiendo la conducción preventiva?",
+    "opciones": {
+      "A": "Acercarse más al bus para ver mejor por qué se detuvo.",
+      "B": "Aumentar la distancia de seguridad y estar listo para frenar o cambiar de carril.",
+      "C": "Pitar varias veces para que el bus arranque de nuevo."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "Conducir preventivo es anticipar el error ajeno, no reaccionar cuando ya es tarde.",
+      "explicacion": "A: lo contrario de lo que pide la prevención; reduce el espacio de reacción. B: correcto, amplía el margen para reaccionar ante una maniobra inesperada. C: no cambia el riesgo y distrae a otros conductores.",
+      "fuentes": [{ "doc": "manual-ansv", "ref": "págs. 24–26" }]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 2
+  }
+]

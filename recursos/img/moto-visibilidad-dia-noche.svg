@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" width="420" height="300" role="img" aria-label="De día, la moto con la luz delantera y trasera encendidas; de 18:00 a 6:00, el conductor y el acompañante con el chaleco reflectivo visible y las luces encendidas">
+  <rect x="0" y="0" width="420" height="300" rx="16" fill="#ffffff"/>
+  <rect x="1" y="1" width="418" height="298" rx="15" fill="none" stroke="#e4e4e4" stroke-width="2"/>
+  <rect x="10" y="10" width="195" height="280" rx="12" fill="#f4f5f7"/>
+  <rect x="215" y="10" width="195" height="280" rx="12" fill="#171a21"/>
+
+  <text x="107" y="34" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="14" fill="#15171c">De día</text>
+  <circle cx="60" cy="190" r="26" fill="none" stroke="#15171c" stroke-width="5"/>
+  <circle cx="150" cy="190" r="26" fill="none" stroke="#15171c" stroke-width="5"/>
+  <polyline points="60,190 60,165 90,155 120,155 150,190" fill="none" stroke="#15171c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="156" cy="168" r="9" fill="#f2c230" stroke="#c9871f" stroke-width="2"/>
+  <rect x="52" y="178" width="8" height="10" fill="#c81e2b"/>
+  <text x="107" y="235" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#5a5f6b">luz delantera y trasera encendidas</text>
+
+  <text x="312" y="34" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="14" fill="#ffffff">De 18:00 a 6:00</text>
+  <circle cx="340" cy="150" r="14" fill="#5a5f6b"/>
+  <rect x="330" y="164" width="20" height="30" rx="6" fill="#e2a82f"/>
+  <circle cx="380" cy="130" r="14" fill="#5a5f6b"/>
+  <rect x="370" y="144" width="20" height="30" rx="6" fill="#e2a82f"/>
+  <circle cx="300" cy="230" r="22" fill="none" stroke="#e7e9ee" stroke-width="5"/>
+  <circle cx="390" cy="230" r="22" fill="none" stroke="#e7e9ee" stroke-width="5"/>
+  <circle cx="306" cy="208" r="8" fill="#f2e6c8" stroke="#e7e9ee" stroke-width="2"/>
+  <text x="340" y="265" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#e7e9ee">chaleco visible, no tapado</text>
+  <text x="340" y="282" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#e7e9ee">por el morral</text>
+</svg>

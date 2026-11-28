@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420" width="400" height="420" role="img" aria-label="Los 9 elementos del equipo de prevención: gato, cruceta, dos triángulos reflectivos, botiquín, extintor, dos tacos, caja de herramientas, llanta de repuesto y linterna">
+  <rect x="0" y="0" width="400" height="420" rx="16" fill="#ffffff"/>
+  <rect x="1" y="1" width="398" height="418" rx="15" fill="none" stroke="#e4e4e4" stroke-width="2"/>
+
+  <g font-family="Arial, sans-serif" font-size="11" font-weight="700" text-anchor="middle" fill="#15171c">
+    <!-- 1 gato -->
+    <path d="M40 90 l25 -35 l25 35 l-25 -12 z" fill="none" stroke="#5a5f6b" stroke-width="4"/>
+    <text x="65" y="112">Gato</text>
+    <!-- 2 cruceta -->
+    <line x1="150" y1="40" x2="150" y2="90" stroke="#5a5f6b" stroke-width="6"/>
+    <line x1="125" y1="65" x2="175" y2="65" stroke="#5a5f6b" stroke-width="6"/>
+    <text x="150" y="112">Cruceta</text>
+    <!-- 3 triangulos -->
+    <polygon points="245,90 260,55 275,90" fill="#e2772e" stroke="#c81e2b" stroke-width="2"/>
+    <polygon points="275,90 290,55 305,90" fill="#e2772e" stroke="#c81e2b" stroke-width="2"/>
+    <text x="275" y="112">Triángulos (2)</text>
+    <!-- 4 botiquin -->
+    <rect x="340" y="50" width="40" height="34" rx="4" fill="#ffffff" stroke="#5a5f6b" stroke-width="3"/>
+    <line x1="360" y1="56" x2="360" y2="78" stroke="#c81e2b" stroke-width="5"/>
+    <line x1="349" y1="67" x2="371" y2="67" stroke="#c81e2b" stroke-width="5"/>
+    <text x="360" y="112">Botiquín</text>
+
+    <!-- 5 extintor -->
+    <rect x="48" y="155" width="26" height="46" rx="8" fill="#c81e2b"/>
+    <rect x="56" y="145" width="10" height="12" fill="#5a5f6b"/>
+    <text x="65" y="222">Extintor</text>
+    <!-- 6 tacos -->
+    <polygon points="130,201 160,201 160,180 140,180" fill="#9aa0ad"/>
+    <polygon points="175,201 205,201 205,180 185,180" fill="#9aa0ad"/>
+    <text x="167" y="222">Tacos (2)</text>
+    <!-- 7 caja herramientas -->
+    <rect x="245" y="170" width="60" height="34" rx="4" fill="#c9871f"/>
+    <path d="M258 170 v-12 h24 v12" fill="none" stroke="#c9871f" stroke-width="5"/>
+    <text x="275" y="222">Caja de herramientas</text>
+    <!-- 8 llanta -->
+    <circle cx="360" cy="185" r="24" fill="none" stroke="#15171c" stroke-width="7"/>
+    <circle cx="360" cy="185" r="7" fill="#15171c"/>
+    <text x="360" y="222">Llanta repuesto</text>
+
+    <!-- 9 linterna -->
+    <rect x="150" y="270" width="36" height="16" rx="4" fill="#5a5f6b"/>
+    <polygon points="186,270 210,255 210,301 186,286" fill="#faecd3" stroke="#c9871f" stroke-width="2"/>
+    <text x="180" y="315">Linterna</text>
+  </g>
+</svg>

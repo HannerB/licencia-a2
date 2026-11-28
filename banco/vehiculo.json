@@ -1,0 +1,4792 @@
+[
+  {
+    "id": "VEH-001",
+    "version": 2,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-saberes-esenciales",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "Según el artículo 2 de la Ley 769, ¿qué es una motocicleta?",
+    "opciones": {
+      "A": "Un vehículo automotor de dos ruedas en línea, con capacidad para el conductor y un acompañante.",
+      "B": "Cualquier vehículo de dos ruedas, sin importar si son en línea o no.",
+      "C": "Un vehículo automotor de tres ruedas con capacidad para dos acompañantes."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "La ley define la moto como un vehículo automotor de dos ruedas en línea, con capacidad para el conductor y un solo acompañante.",
+      "explicacion": "A: correcta, la ley exige dos ruedas en línea y capacidad para un acompañante, ni más ni menos. B: \"cualquier vehículo de dos ruedas\" incluiría bicicletas y triciclos, que no son motos para la ley. C: describe un vehículo de tres ruedas con dos acompañantes, que no cumple ni el número de ruedas ni el de acompañantes que exige la definición.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 2"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-002",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-saberes-esenciales",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Cuántos controles de freno tiene una moto, y cuántos un carro?",
+    "opciones": {
+      "A": "Tiene dos controles de freno: uno para cada rueda.",
+      "B": "Los dos tienen un solo control de freno.",
+      "C": "La moto tiene un solo control; el carro tiene dos."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "La moto tiene dos controles de freno independientes, uno para cada rueda; el carro tiene un solo control para ambas ruedas delanteras y traseras.",
+      "explicacion": "A: correcta, la moto tiene manigueta (delantero) y pedal (trasero) independientes. B: el carro tiene un solo pedal que frena las cuatro ruedas a la vez; no son iguales. C: invierte los papeles: es la moto la que tiene dos controles, no el carro.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 61"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-003",
+    "version": 2,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-saberes-esenciales",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Qué licencia se necesita para manejar una moto de más de 125 cc?",
+    "opciones": {
+      "A": "A1.",
+      "B": "A2.",
+      "C": "B1."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "La A2 es para motocicletas y motociclos de más de 125 cc; la A1, para las de hasta 125 cc.",
+      "explicacion": "B: correcta, la A2 habilita motos de más de 125 cc. A: la A1 solo llega hasta 125 cc, insuficiente para esta moto. C: la B1 es para automóviles y no habilita para manejar ninguna moto.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 14"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-004",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-saberes-esenciales",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Por qué la moto necesita cuidados especiales de visibilidad y protección, según el manual?",
+    "opciones": {
+      "A": "No tiene chasis protector y es un vehículo angosto.",
+      "B": "Porque es más pesada que un carro.",
+      "C": "Porque siempre va más rápido que los demás vehículos."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "La moto no tiene chasis que proteja al conductor, y es un vehículo angosto que cuesta ver; por eso el casco, las luces siempre encendidas y la prenda reflectiva.",
+      "explicacion": "A: correcta, el manual lo explica por la falta de chasis y por ser un vehículo angosto. B: el peso no es la razón que da el manual; muchas motos pesan menos que un carro. C: no todas las motos van más rápido que los demás vehículos, y la velocidad no es la razón citada.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "págs. 74, 92"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-005",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-saberes-esenciales",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Para qué sirve el testigo del ABS en el tablero de la moto?",
+    "opciones": {
+      "A": "Se enciende al prender el motor, como autochequeo.",
+      "B": "Avisa que el motor se está sobrecalentando.",
+      "C": "Indica que la moto necesita cambio de aceite."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "El testigo del ABS se enciende al prender el motor, como verificación del sistema.",
+      "explicacion": "A: correcta, es una verificación al prender el motor, como el testigo del ABS en un carro. B: el sobrecalentamiento del motor tiene su propio testigo (de temperatura), distinto al del ABS. C: el cambio de aceite no se avisa con un testigo de este tipo en la mayoría de motos.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 67"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-006",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-saberes-esenciales",
+    "tipo": "conocimiento",
+    "situacion": "Un motociclista confunde el \"kit de arrastre\" con el \"kit de carretera\".",
+    "enunciado": "¿Cuál es la diferencia?",
+    "opciones": {
+      "A": "Son el mismo conjunto de elementos, con dos nombres distintos.",
+      "B": "El kit de arrastre es cadena, piñón y corona; el de carretera es el equipo del artículo 30.",
+      "C": "El kit de arrastre es solo para carros; el kit de carretera, solo para motos."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "El kit de arrastre (cadena, piñón, corona) es parte de la moto; el kit de carretera es el equipo de prevención del artículo 30, para cualquier vehículo.",
+      "explicacion": "B: correcta, son dos conjuntos con funciones distintas: uno de transmisión (arrastre) y otro de prevención en la vía (carretera). A: no son el mismo conjunto, cada uno cumple una función distinta. C: invierte la realidad: el kit de arrastre es justamente de la moto, y el de carretera es para cualquier vehículo.",
+      "fuentes": [
+        {
+          "doc": "apuntes",
+          "ref": "Taller 2"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "apuntes",
+    "clase": "Taller 2",
+    "destacada": true,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-007",
+    "version": 2,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-saberes-esenciales",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Dónde y cómo lleva la moto su placa?",
+    "opciones": {
+      "A": "Una sola placa, reflectiva, en la parte trasera.",
+      "B": "Dos placas iguales, adelante y atrás.",
+      "C": "Una placa adelante y ninguna atrás."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "La moto lleva una sola placa, reflectiva, en la parte trasera.",
+      "explicacion": "A: correcta, una sola placa reflectiva atrás. B: así van las placas de un carro (dos, adelante y atrás), no las de una moto. C: a la moto le falta la placa trasera, que es la única y obligatoria.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 45"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-008",
+    "version": 2,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-saberes-esenciales",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Cuál es el freno principal de la moto, el que realmente la detiene?",
+    "opciones": {
+      "A": "El delantero.",
+      "B": "El trasero.",
+      "C": "Los dos por igual, sin que ninguno sea el principal."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "El freno delantero es el principal: el que realmente detiene la moto. El trasero complementa y estabiliza.",
+      "explicacion": "A: correcta, el manual lo llama así porque es el que más detiene. B: el trasero complementa y estabiliza, pero no es el que más frena. C: aunque lo ideal es usar los dos, el manual sí identifica uno como principal.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 98"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-009",
+    "version": 2,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-saberes-esenciales",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "Para la ley, ¿cuántos acompañantes puede llevar una moto?",
+    "opciones": {
+      "A": "Uno.",
+      "B": "Dos, si son de contextura pequeña.",
+      "C": "Tres, incluido un niño en brazos."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "La moto tiene capacidad para el conductor y un solo acompañante.",
+      "explicacion": "A: correcta, conductor y un solo acompañante. B: la ley no hace excepciones por el tamaño o contextura de las personas. C: tres personas (conductor y dos más) exceden la capacidad legal, incluso si una es un niño en brazos.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 2"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-010",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-saberes-esenciales",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Para qué sirve el testigo azul del tablero de la moto?",
+    "opciones": {
+      "A": "Para avisar que las luces altas están encendidas.",
+      "B": "Para avisar que el combustible está bajo.",
+      "C": "Para avisar una falla en los frenos."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "El testigo azul avisa que las luces altas están encendidas, para que el conductor no encandile a otros sin darse cuenta.",
+      "explicacion": "A: correcta, avisa las luces altas para no encandilar a nadie sin darse cuenta. B: el combustible bajo tiene su propio testigo (de gasolina), no el azul. C: una falla de frenos no se avisa con el testigo de las luces altas.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 71"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-011",
+    "version": 2,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.revision-preoperacional",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Con el vehículo encendido o apagado se hace la revisión preoperacional?",
+    "opciones": {
+      "A": "Apagado.",
+      "B": "Encendido, en ralentí.",
+      "C": "Da igual, no importa el estado del motor."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "La revisión preoperacional se hace con el vehículo apagado.",
+      "explicacion": "A: correcta, apagado para poder revisar con seguridad y ver fugas o fallas sin el riesgo de un motor en marcha. B: en ralentí no se detectan bien ciertas fallas y se agrega el riesgo de tener el motor prendido mientras se revisa. C: el estado del motor sí importa: apagado es la condición correcta para hacerla con seguridad.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 65"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-012",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.revision-preoperacional",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Cuánto tiempo toma, aproximadamente, hacer la revisión preoperacional?",
+    "opciones": {
+      "A": "Menos de 10 minutos.",
+      "B": "Una hora entera.",
+      "C": "Toda la mañana."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "La revisión preoperacional toma menos de 10 minutos: no es excusa para saltársela.",
+      "explicacion": "A: correcta, menos de 10 minutos es el tiempo real de la preoperacional, por eso no hay excusa para saltársela. B: una hora ya sería un mantenimiento completo, no la revisión preoperacional. C: toda la mañana es mucho más que una revisión rápida antes de salir.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 65"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-013",
+    "version": 2,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.revision-preoperacional",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Cuáles son los 5 componentes que se revisan en cualquier vehículo durante la revisión preoperacional?",
+    "opciones": {
+      "A": "Líquidos, frenos, sistema eléctrico, llantas y espejos.",
+      "B": "Motor, caja de cambios, carrocería, asientos y radio.",
+      "C": "SOAT, licencia, placa, revisión técnico-mecánica y seguro."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "En cualquier vehículo se revisan 5 componentes: líquidos, frenos, sistema eléctrico, llantas y espejos.",
+      "explicacion": "A: correcta, son los 5 componentes que define el manual. B: motor, caja de cambios, carrocería, asientos y radio no corresponden a esa lista oficial. C: esos son documentos obligatorios para circular, no componentes físicos que se revisan antes de salir.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 65"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-014",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.revision-preoperacional",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "Además de los 5 componentes generales, ¿qué revisa adicionalmente un motociclista en la revisión preoperacional?",
+    "opciones": {
+      "A": "La cadena, el piñón y la corona.",
+      "B": "La carrocería y las puertas.",
+      "C": "El perno rey y la quinta rueda."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "En la moto, además de los 5 componentes generales, se revisa el kit de arrastre.",
+      "explicacion": "A: correcta, el kit de arrastre es el componente extra de la moto. B: la carrocería y las puertas se revisan en vehículos de pasajeros (buses), no en moto. C: el perno rey y la quinta rueda son para vehículos de carga con remolque, no para moto.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 65"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-015",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.revision-preoperacional",
+    "tipo": "conocimiento",
+    "situacion": "Durante la revisión preoperacional, un motociclista nota que el líquido de frenos está por debajo de la marca MAX.",
+    "enunciado": "¿Qué debe hacer?",
+    "opciones": {
+      "A": "Completar el nivel y seguir usando la moto con normalidad.",
+      "B": "Completarlo, y si vuelve a bajar, ir de inmediato a un taller.",
+      "C": "Ignorarlo, porque el líquido de frenos siempre baja un poco con el uso."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "El líquido de frenos debe estar en la marca MAX; si baja aunque se complete, hay que ir de inmediato a un taller.",
+      "explicacion": "B: correcta, completar sin más no basta si el líquido sigue bajando; eso avisa una fuga u otro problema que hay que revisar en taller. A: ignora que una pérdida recurrente es señal de alerta, no algo normal. C: en un sistema sano el líquido de frenos no debería perderse con el uso; que baje es anómalo.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 68"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-016",
+    "version": 2,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.revision-preoperacional",
+    "tipo": "conocimiento",
+    "situacion": "Un motociclista encuentra una falla al hacer la revisión preoperacional.",
+    "enunciado": "¿Qué debe hacer antes de salir?",
+    "opciones": {
+      "A": "No usar el vehículo hasta arreglar la falla.",
+      "B": "Usarlo igual, pero manejando con más cuidado.",
+      "C": "Usarlo solo para trayectos cortos."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "Si la revisión preoperacional encuentra una falla, no se debe usar el vehículo hasta arreglarla.",
+      "explicacion": "A: correcta, no usarlo hasta corregir la falla detectada. B: manejar con más cuidado no corrige la falla ni elimina el riesgo que ya se identificó. C: limitar a trayectos cortos no reduce el riesgo real, que puede materializarse en cualquier momento.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 65"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-017",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.revision-preoperacional",
+    "tipo": "conocimiento",
+    "situacion": "Una moto con la revisión técnico-mecánica vigente tiene las pastillas de freno completamente desgastadas.",
+    "enunciado": "¿Está en regla para circular?",
+    "opciones": {
+      "A": "Sí, el certificado vigente basta para circular sin problema.",
+      "B": "No: es la infracción C.35 e inmovilización, aunque tenga el certificado.",
+      "C": "Sí, mientras no haya un accidente de por medio."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "Tener la revisión técnico-mecánica vigente no basta: si el vehículo está en mal estado, es la infracción C.35 con inmovilización.",
+      "explicacion": "B: correcta, el certificado dice que el vehículo pasó la revisión en una fecha, no que siga en buen estado después. A: el certificado vigente no exime de la sanción si el vehículo se deterioró después de la revisión. C: la sanción no depende de que ocurra un accidente; se aplica por circular en mal estado, haya o no choque.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 131, literal C.35"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-018",
+    "version": 2,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.revision-preoperacional",
+    "tipo": "conocimiento",
+    "situacion": "⚠️ Según lo explicado en clase (no está en el manual de la ANSV).",
+    "enunciado": "¿De dónde viene la revisión preoperacional, según lo que enseñó el profesor?",
+    "opciones": {
+      "A": "Del PESV (Plan Estratégico de Seguridad Vial).",
+      "B": "De una norma internacional de la ONU.",
+      "C": "De un reglamento exclusivo de los CDA."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "En clase se explicó que la revisión preoperacional viene del PESV; el manual de la ANSV no menciona esta relación.",
+      "explicacion": "A: correcta, es lo que enseñó el profesor en clase; es un dato \"de clase\" que no aparece en el manual de la ANSV. B: no hay ninguna norma de la ONU citada ni en los apuntes ni en el manual sobre este origen. C: los CDA hacen la revisión técnico-mecánica, pero no son la fuente de la revisión preoperacional según lo explicado en clase.",
+      "fuentes": [
+        {
+          "doc": "apuntes",
+          "ref": "Normas 1"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "apuntes",
+    "clase": "Normas 1",
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-019",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.revision-preoperacional",
+    "tipo": "conocimiento",
+    "situacion": "Una moto lleva más de 6 meses sin moverse en un garaje.",
+    "enunciado": "¿Qué se recomienda antes de volver a usarla?",
+    "opciones": {
+      "A": "Revisar el sistema de frenos antes de usarla.",
+      "B": "Nada especial, puede usarse de inmediato.",
+      "C": "Solo revisar que tenga gasolina."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "Si la moto lleva más de 6 meses quieta, hay que hacer revisar todo el sistema de frenos antes de usarla.",
+      "explicacion": "A: correcta, por el riesgo de que los frenos se hayan deteriorado con la inactividad. B: usarla de inmediato sin revisión ignora ese riesgo concreto en el sistema de frenos. C: revisar solo la gasolina no detecta el riesgo real, que está en los frenos tras la inactividad.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 68"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-020",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.revision-preoperacional",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "Según el artículo 28, ¿qué debe tener en buen estado un vehículo para poder circular, además de los frenos y la dirección?",
+    "opciones": {
+      "A": "Luces, llantas y espejos en buen estado.",
+      "B": "Solo el tanque de combustible lleno.",
+      "C": "Un sistema de sonido funcionando."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "Para circular, el vehículo debe tener frenos, dirección, suspensión, luces y escape funcionando, y llantas, vidrios y espejos en buen estado.",
+      "explicacion": "A: correcta, son los sistemas que exige el artículo 28 además de frenos y dirección. B: el tanque lleno no es una condición mecánica ni de seguridad exigida por la ley. C: un sistema de sonido no forma parte de los sistemas de seguridad que exige el Código.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 28"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-021",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.revision-preoperacional",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Por qué el manual recomienda mantener el vehículo limpio como parte del mantenimiento preventivo?",
+    "opciones": {
+      "A": "Porque así también se ven bien los espejos.",
+      "B": "Porque un vehículo sucio consume más combustible.",
+      "C": "Porque es un requisito legal para circular."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "Mantener el vehículo limpio ayuda a tener los espejos limpios y ver bien, parte del mantenimiento preventivo.",
+      "explicacion": "A: correcta, es la razón que da el manual (ver bien por los espejos limpios). B: un vehículo sucio no necesariamente consume más combustible; esa no es la razón del manual. C: la limpieza en sí no es, por ley, un requisito para poder circular, a diferencia de tener luces o frenos en buen estado.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 65"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-022",
+    "version": 2,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.revision-preoperacional",
+    "tipo": "conocimiento",
+    "situacion": "⚠️ Explicado en clase (Taller 2): el kit de arrastre no se detalla en el manual de la ANSV.",
+    "enunciado": "¿Qué piezas componen el kit de arrastre de la moto?",
+    "opciones": {
+      "A": "La cadena, el piñón y la corona.",
+      "B": "El tanque, el escape y los estribos.",
+      "C": "El faro, el stop y las direccionales."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "El kit de arrastre es la cadena, el piñón y la corona: las piezas que llevan la fuerza del motor a la rueda trasera.",
+      "explicacion": "A: correcta, llevan la fuerza del motor a la rueda trasera. B: el tanque, el escape y los estribos son otras partes de la moto, sin función de transmisión. C: el faro, el stop y las direccionales son del sistema eléctrico, no del de arrastre.",
+      "fuentes": [
+        {
+          "doc": "apuntes",
+          "ref": "Taller 2"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "apuntes",
+    "clase": "Taller 2",
+    "destacada": true,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-023",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.seguridad-activa-y-pasiva",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Qué roza contra qué en un freno de disco?",
+    "opciones": {
+      "A": "Las pastillas contra el disco.",
+      "B": "Las bandas contra la campana.",
+      "C": "Los discos contra las campanas."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "En los frenos de disco, las pastillas rozan contra el disco; en los de tambor, las bandas rozan contra la campana.",
+      "explicacion": "A: correcta, el roce de las pastillas contra el disco es lo que genera la fricción que frena. B: bandas contra campana es el mecanismo del freno de tambor, no del de disco. C: el disco no roza contra una campana; la campana es parte del sistema de tambor.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 66"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-024",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.seguridad-activa-y-pasiva",
+    "tipo": "conocimiento",
+    "situacion": "A un conductor se le mojaron los frenos al pasar por un charco hondo.",
+    "enunciado": "¿Qué debe hacer?",
+    "opciones": {
+      "A": "Frenar varias veces con fuerza, mirando que nadie venga detrás.",
+      "B": "Seguir manejando normal, el agua se seca sola sin ningún riesgo.",
+      "C": "Detenerse y esperar media hora sin tocar los frenos."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "Si se mojan los frenos, hay que frenar varias veces con fuerza, verificando que nadie venga detrás, en un tramo plano.",
+      "explicacion": "A: correcta, frenar genera el roce que seca el sistema. B: el agua entre las piezas de freno sí es un riesgo real mientras no se seque con el roce de frenar; seguir sin frenar primero es peligroso. C: esperar sin frenar no seca ni prueba el estado de los frenos; lo correcto es frenar varias veces para generar ese roce.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 68"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-025",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.seguridad-activa-y-pasiva",
+    "tipo": "conocimiento",
+    "situacion": "Un conductor cubre sus luces traseras con una película oscura para que se vean más deportivas.",
+    "enunciado": "¿Qué riesgo tiene eso?",
+    "opciones": {
+      "A": "Ninguno, es solo estética.",
+      "B": "Que no vean cuándo frena o gira.",
+      "C": "Que las luces duren más tiempo."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "No se deben cubrir ni ahumar las luces: los demás no verían bien que el vehículo frena o señaliza.",
+      "explicacion": "B: correcta, el riesgo real es que los demás no entiendan a tiempo lo que va a hacer el vehículo. A: no es solo estética, afecta la seguridad de quienes circulan cerca. C: la duración de las luces no es el riesgo que señala el manual sobre esta costumbre.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 71"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-026",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.seguridad-activa-y-pasiva",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Qué son los catadióptricos de un vehículo?",
+    "opciones": {
+      "A": "Reflejan la luz de otros, sin luz propia.",
+      "B": "Las luces altas del faro.",
+      "C": "Un tipo de llanta especial para lluvia."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "Los catadióptricos son reflectores sin luz propia que reflejan la luz de otros vehículos, por lo que ayudan a ser visto aunque las luces se apaguen.",
+      "explicacion": "A: correcta, no emiten luz propia, reflejan la de otros vehículos. B: las luces altas tienen su propia fuente de luz; los catadióptricos no emiten luz, solo reflejan. C: no son un tipo de llanta; son reflectores colocados en distintas partes del vehículo.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 73"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-027",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.seguridad-activa-y-pasiva",
+    "tipo": "conocimiento",
+    "situacion": "Un conductor enciende las luces intermitentes de emergencia para estacionarse en doble fila mientras hace una compra rápida.",
+    "enunciado": "¿Es un uso correcto de esas luces?",
+    "opciones": {
+      "A": "Sí, las intermitentes autorizan a estacionar donde sea.",
+      "B": "No: son para avisar una falla, no para estacionar mal.",
+      "C": "Sí, siempre que sea menos de 5 minutos."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "Las luces intermitentes de emergencia son para cuando el vehículo está detenido por una falla, no para justificar un mal estacionamiento.",
+      "explicacion": "B: correcta, las intermitentes son para avisar una falla, no para justificar un mal estacionamiento. A: no autorizan a estacionar en cualquier lugar, ese no es su uso. C: el tiempo no cambia la regla; usarlas para estacionar mal sigue sin ser su función.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "págs. 70, 72"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-028",
+    "version": 2,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.seguridad-activa-y-pasiva",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿De qué sistema hacen parte las llantas, según el manual?",
+    "opciones": {
+      "A": "Del sistema de dirección.",
+      "B": "Del sistema eléctrico.",
+      "C": "Del sistema de escape."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "Las llantas hacen parte del sistema de dirección y son el único punto de apoyo con la vía.",
+      "explicacion": "A: correcta, son el único punto de apoyo con la vía y transmiten la dirección al pavimento. B: el sistema eléctrico incluye luces y batería, no las llantas. C: el sistema de escape no tiene relación mecánica directa con las llantas.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 75"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-029",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.seguridad-activa-y-pasiva",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Cuál de estas señales indica que los amortiguadores de la suspensión están en mal estado?",
+    "opciones": {
+      "A": "Pierde estabilidad en curvas y frena peor.",
+      "B": "El tanque de combustible se vacía más rápido.",
+      "C": "Las luces se encienden más tenues."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "Amortiguadores en mal estado hacen perder estabilidad, sobre todo en curvas, y aumentan la distancia de frenado.",
+      "explicacion": "A: correcta, pérdida de estabilidad en curvas y más distancia de frenado son señales típicas de amortiguadores gastados. B: el consumo de combustible se relaciona con otros factores, como la presión de las llantas, no con los amortiguadores. C: las luces tenues indican un problema eléctrico (batería o alternador), no de suspensión.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "págs. 78–79"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-030",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.seguridad-activa-y-pasiva",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Cómo se hace una prueba rápida del estado de los amortiguadores?",
+    "opciones": {
+      "A": "Empujarlo y soltarlo: si rebota, cambiarlos.",
+      "B": "Medir la presión de las llantas.",
+      "C": "Revisar el nivel de aceite del motor."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "Para probar los amortiguadores se empuja el vehículo hacia abajo y se suelta; si rebota mucho o chirría, hay que cambiarlos.",
+      "explicacion": "A: correcta, si rebota de más o chirría, hay que cambiarlos. B: medir la presión de las llantas evalúa otro sistema, no los amortiguadores. C: el nivel de aceite del motor no tiene relación con la suspensión.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 79"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-031",
+    "version": 2,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.seguridad-activa-y-pasiva",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Para qué sirve el apoyacabezas?",
+    "opciones": {
+      "A": "Para evitar el latigazo cervical cuando golpean el vehículo por detrás.",
+      "B": "Para apoyar la cabeza mientras se duerme en viajes largos, como pasajero.",
+      "C": "Para mejorar la postura en curvas."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "El apoyacabezas evita el latigazo cervical en un golpe por detrás; debe quedar a la altura de la cabeza.",
+      "explicacion": "A: correcta, evita que el cuello se lance hacia atrás en un golpe por detrás. B: aunque algún pasajero se apoye en él para dormir, esa no es la función de seguridad por la que es obligatorio. C: la postura en curvas depende de otros elementos (asiento, manubrio), no del apoyacabezas.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 80"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-032",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.seguridad-activa-y-pasiva",
+    "tipo": "conocimiento",
+    "situacion": "Un pasajero piensa que, como el carro tiene airbag, no necesita usar el cinturón.",
+    "enunciado": "¿Es correcto ese razonamiento?",
+    "opciones": {
+      "A": "Sí, el airbag reemplaza completamente al cinturón.",
+      "B": "No: sin cinturón, el airbag puede lastimar al inflarse.",
+      "C": "Sí, siempre que el pasajero vaya atrás."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "El airbag se infla a gran velocidad (unos 300 km/h) y, sin cinturón, puede causar lesiones; los dos sistemas trabajan juntos.",
+      "explicacion": "B: correcta, el airbag se infla a gran velocidad y, sin cinturón, puede golpear en vez de proteger; los dos trabajan juntos. A: el airbag no reemplaza al cinturón, ninguno sustituye al otro. C: la posición del pasajero no cambia que ambos deban usarse juntos.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 81"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-033",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.seguridad-activa-y-pasiva",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Cuánto reducen juntos el cinturón y el airbag la posibilidad de morir en un choque, según estudios citados por el manual?",
+    "opciones": {
+      "A": "68 %.",
+      "B": "10 %.",
+      "C": "100 %."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "El cinturón y el airbag juntos reducen en un 68 % la posibilidad de morir.",
+      "explicacion": "A: correcta, 68 % es la cifra que cita el manual para el uso conjunto de cinturón y airbag. B: el 10 % subestima mucho esa cifra real. C: el 100 % exagera; ningún sistema de seguridad da una garantía total.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 81"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-034",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.seguridad-activa-y-pasiva",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Qué es el habitáculo indeformable (célula de supervivencia)?",
+    "opciones": {
+      "A": "La estructura rígida de los ocupantes.",
+      "B": "El baúl reforzado del vehículo.",
+      "C": "El motor blindado contra impactos."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "El habitáculo indeformable es la estructura rígida que protege a los ocupantes, aunque el resto del vehículo se deforme.",
+      "explicacion": "A: correcta, la \"caja\" rígida que protege a los ocupantes. B: el baúl no es una estructura de seguridad para los ocupantes, es espacio de carga. C: el motor no está diseñado como una estructura que protege a los ocupantes; esa función es del habitáculo.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 82"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-035",
+    "version": 2,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.seguridad-activa-y-pasiva",
+    "tipo": "conocimiento",
+    "situacion": "El manual de la ANSV pregunta si el cinturón de seguridad es seguridad activa o pasiva.",
+    "enunciado": "¿Cuál es la respuesta correcta?",
+    "opciones": {
+      "A": "Activa, porque evita que el conductor pierda el control.",
+      "B": "Pasiva, porque reduce las lesiones cuando el choque ya ocurrió.",
+      "C": "Ninguna de las dos, el cinturón no se clasifica."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "El cinturón es seguridad pasiva: no evita el choque, reduce sus efectos.",
+      "explicacion": "B: correcta, actúa reduciendo las lesiones durante el choque, no antes. A: evitar perder el control es función de sistemas de seguridad activa, no del cinturón. C: el cinturón sí tiene una clasificación definida dentro de la seguridad vial.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 82"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-036",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.seguridad-activa-y-pasiva",
+    "tipo": "conocimiento",
+    "situacion": "⚠️ Explicado en clase: el manual de la ANSV solo define la seguridad activa y la pasiva.",
+    "enunciado": "¿Qué dos tipos de seguridad adicionales se explicaron en clase?",
+    "opciones": {
+      "A": "Preventiva y paliativa.",
+      "B": "Mecánica y eléctrica.",
+      "C": "Urbana y rural."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "En clase se agregaron la seguridad preventiva (antes de conducir) y la paliativa (después del siniestro), que no están en el manual.",
+      "explicacion": "A: correcta, preventiva y paliativa son las dos categorías adicionales que se explicaron en clase. B: mecánica y eléctrica no son categorías de seguridad vial mencionadas en clase ni en el manual. C: urbana y rural tampoco corresponden a esa clasificación de seguridad.",
+      "fuentes": [
+        {
+          "doc": "apuntes",
+          "ref": "Movilidad 2"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "apuntes",
+    "clase": "Movilidad 2",
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-037",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.llantas",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Cuál es el labrado mínimo de una llanta de moto, según la NTC 5375?",
+    "opciones": {
+      "A": "1 mm.",
+      "B": "1,6 mm.",
+      "C": "2 mm."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "El labrado mínimo de una llanta de moto es de 1 mm.",
+      "explicacion": "A: correcta, 1 mm es el mínimo legal para la llanta de una moto. B: 1,6 mm es el mínimo de un carro (vehículo liviano), más exigente porque pesa más y tiene mayor superficie de contacto. C: 2 mm es el mínimo de vehículos de 3.500 kg o más, que necesitan todavía más agarre.",
+      "fuentes": [
+        {
+          "doc": "otra",
+          "ref": "NTC 5375:2012"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-038",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.llantas",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Cuál es el labrado mínimo de una llanta de carro (vehículo liviano)?",
+    "opciones": {
+      "A": "1 mm (el de la moto).",
+      "B": "1,6 mm.",
+      "C": "2 mm."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "El labrado mínimo de un carro es de 1,6 mm.",
+      "explicacion": "A: 1 mm es el mínimo de la moto, menos exigente que el de un carro. B: correcta, 1,6 mm es el mínimo para vehículos livianos como el carro. C: 2 mm es un valor inventado, superior al que exige realmente la norma para carro.",
+      "fuentes": [
+        {
+          "doc": "otra",
+          "ref": "NTC 5375:2012"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-039",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.llantas",
+    "tipo": "conocimiento",
+    "situacion": "Alguien confunde el labrado mínimo legal de las llantas con lo que recomienda el manual de la ANSV.",
+    "enunciado": "¿Cuánto labrado recomienda tener el manual, por encima del mínimo legal?",
+    "opciones": {
+      "A": "Más de 3 mm.",
+      "B": "Exactamente 1 mm en cualquier vehículo.",
+      "C": "No hay ninguna recomendación, solo el mínimo legal."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "El manual aconseja más de 3 mm de labrado, por encima del mínimo legal que exige la NTC 5375.",
+      "explicacion": "A: correcta, más de 3 mm es la recomendación del manual, por encima del mínimo legal. B: confunde la recomendación con el mínimo legal exacto de la moto, que es 1 mm, pero ese es el límite, no lo recomendado. C: ignora que el manual sí da una recomendación explícita, además del mínimo legal.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 76"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-040",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.llantas",
+    "tipo": "conocimiento",
+    "situacion": "En la revisión técnico-mecánica de una moto, el labrado mide menos de 1 mm.",
+    "enunciado": "¿Qué pasa con la moto?",
+    "opciones": {
+      "A": "Es un defecto tipo A: con uno solo, la moto queda rechazada.",
+      "B": "Es un defecto menor, pasa la revisión con una observación.",
+      "C": "No afecta el resultado de la revisión."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "Un labrado menor a 1 mm en moto es un defecto tipo A (grave): con uno solo, el vehículo queda rechazado.",
+      "explicacion": "A: correcta, un defecto tipo A rechaza el vehículo con solo uno, sin necesidad de más fallas. B: subestima la gravedad; un defecto tipo A no pasa la revisión con una simple observación. C: ignora que el labrado insuficiente sí afecta directamente el resultado de la revisión.",
+      "fuentes": [
+        {
+          "doc": "otra",
+          "ref": "NTC 5375:2012, num. 7.9"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-041",
+    "version": 2,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.llantas",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿En qué condición de la llanta se debe medir la presión?",
+    "opciones": {
+      "A": "Con la llanta fría.",
+      "B": "Con la llanta caliente, justo después de manejar.",
+      "C": "No importa la temperatura."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "La presión de la llanta se mide en frío, porque caliente la lectura sale mal.",
+      "explicacion": "A: correcta, en frío la lectura es exacta. B: la llanta caliente se expande y da una lectura de presión más alta que la real, por eso no sirve para medir. C: la temperatura sí importa, justamente por ese efecto de expansión del aire.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "págs. 76–77"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-042",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.llantas",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Qué significa PSI, la unidad de presión de las llantas?",
+    "opciones": {
+      "A": "Libras por pulgada cuadrada.",
+      "B": "Pulgadas por segundo.",
+      "C": "Presión de seguridad interna."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "PSI significa libras por pulgada cuadrada (pounds per square inch).",
+      "explicacion": "A: correcta, PSI significa libras por pulgada cuadrada, la unidad de presión de las llantas. B: confunde el nombre con una unidad de velocidad, no de presión. C: es una frase inventada que no corresponde a la sigla real PSI.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 30"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-043",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.llantas",
+    "tipo": "conocimiento",
+    "situacion": "Una llanta se está gastando más en el centro de la banda que en los bordes.",
+    "enunciado": "¿Qué indica ese desgaste?",
+    "opciones": {
+      "A": "Exceso de aire en la llanta.",
+      "B": "Falta de aire en la llanta.",
+      "C": "Un problema en la dirección, sin relación con el aire."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "El desgaste en el centro de la banda indica exceso de aire; el desgaste en los bordes indica falta de aire.",
+      "explicacion": "A: correcta, el exceso de aire hace que la llanta toque más por el centro, desgastándolo. B: describe el efecto contrario; la falta de aire desgasta los bordes de la llanta, no el centro. C: ignora que ese patrón de desgaste delata un problema de presión, no de la dirección.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 76"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-044",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.llantas",
+    "tipo": "conocimiento",
+    "situacion": "Una llanta se está gastando más en los bordes que en el centro de la banda.",
+    "enunciado": "¿Qué indica ese desgaste?",
+    "opciones": {
+      "A": "Exceso de aire en la llanta.",
+      "B": "Falta de aire en la llanta.",
+      "C": "Que la llanta ya cumplió su vida útil, sin importar la presión."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "El desgaste en los bordes indica falta de aire en la llanta.",
+      "explicacion": "A: describe el efecto contrario; el exceso de aire desgasta el centro de la llanta, no los bordes. B: correcta, la falta de aire hace que la llanta toque más por los bordes. C: una llanta vieja se agrieta o degrada en general, no produce específicamente ese patrón de bordes.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 76"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-045",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.llantas",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Cada cuánto se recomienda revisar la presión de las llantas, como mínimo?",
+    "opciones": {
+      "A": "Cada 7 a 10 días.",
+      "B": "Una vez al año.",
+      "C": "Solo cuando se nota la llanta visiblemente baja."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "La presión de las llantas se revisa al menos cada 7 a 10 días (en otra parte el manual dice cada dos semanas; se toma la más frecuente).",
+      "explicacion": "A: correcta, cada 7 a 10 días es la frecuencia mínima que recomienda el manual para revisar la presión. B: una vez al año es un intervalo demasiado largo para una revisión preventiva. C: esperar a que se vea visiblemente baja contradice que la recomendación es preventiva.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 76"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-046",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.llantas",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Cada cuántos kilómetros recomienda el manual rotar las llantas?",
+    "opciones": {
+      "A": "Cada 10.000 km.",
+      "B": "Cada 1.000 km.",
+      "C": "Cada 100.000 km."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "El manual recomienda rotar las llantas cada 10.000 km.",
+      "explicacion": "A: correcta, cada 10.000 km es la recomendación del manual para este mantenimiento. B: cada 1.000 km es un intervalo demasiado corto para ser práctico. C: cada 100.000 km es demasiado largo y dejaría la pieza desgastarse de forma desigual sin corregirlo.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 76"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-047",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.llantas",
+    "tipo": "conocimiento",
+    "situacion": "Una llanta tiene buen labrado, pero ya tiene unos 5 años de uso.",
+    "enunciado": "¿Qué recomienda el manual?",
+    "opciones": {
+      "A": "Cambiarla por la edad, aunque el labrado se vea bien.",
+      "B": "Seguir usándola indefinidamente mientras tenga labrado.",
+      "C": "Cambiarla solo si se revienta."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "A los 5 años, aproximadamente, se recomienda cambiar la llanta aunque tenga buen labrado, porque el material envejece.",
+      "explicacion": "A: correcta, el caucho envejece con el tiempo, no solo con el uso, por eso se cambia aunque el labrado se vea bien. B: ignora que el labrado bueno no garantiza que el material siga siendo seguro con los años. C: espera a que ya sea tarde, cuando la recomendación es preventiva.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 77"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-048",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.llantas",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "En la medida de llanta \"205/55 R16\", ¿qué significa el \"R\"?",
+    "opciones": {
+      "A": "Radial.",
+      "B": "Resistente.",
+      "C": "Rin, en referencia al ancho de la llanta."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "En la medida de una llanta, la \"R\" significa radial (el tipo de construcción); el número final es el rin en pulgadas.",
+      "explicacion": "A: correcta, la letra R indica el tipo de construcción radial de la llanta. B: resistente es una palabra inventada que no corresponde a ningún código real de llantas. C: confunde la R con el número de rin, que en realidad es el número final de la medida, no una letra.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 77"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-049",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.llantas",
+    "tipo": "conocimiento",
+    "situacion": "A un carro se le estalla una llanta trasera en movimiento.",
+    "enunciado": "¿Qué debe hacer el conductor?",
+    "opciones": {
+      "A": "Girar el volante hacia donde se va la cola.",
+      "B": "Frenar de golpe con todo el peso del cuerpo.",
+      "C": "Acelerar para ganar estabilidad."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "Si estalla una llanta trasera, se gira el volante hacia el lado al que se va la cola del vehículo.",
+      "explicacion": "A: correcta, así se corrige la trayectoria sin perder más el control. B: frenar de golpe con una llanta reventada puede hacer perder más el control, en vez de corregirlo. C: acelerar en esa situación empeora la inestabilidad, no la mejora.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 78"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-050",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.llantas",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "Andar con el vehículo en malas condiciones de llantas (sin cumplir el labrado mínimo) es la infracción...",
+    "opciones": {
+      "A": "C.35, con inmovilización.",
+      "B": "D.2, por no tener el SOAT.",
+      "C": "B.1, por no tener la licencia."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "Andar con las llantas en malas condiciones (por debajo del labrado mínimo) es la infracción C.35, con inmovilización, aunque el certificado esté vigente.",
+      "explicacion": "A: correcta, la C.35 trae inmovilización del vehículo aunque haya certificado de revisión técnico-mecánica. B: la D.2 es por no tener el SOAT, una infracción de otro tipo, sin relación con el estado de las llantas. C: la B.1 es por no tener la licencia, también de otro tipo.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 131, literal C.35"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-051",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.motor-aceite-y-combustible",
+    "tipo": "conocimiento",
+    "situacion": "⚠️ Explicado en clase (Taller 2), pregunta marcada por el profesor como de examen.",
+    "enunciado": "¿Cuáles son las funciones del aceite del motor?",
+    "opciones": {
+      "A": "Lubricar, sellar, refrigerar y antioxidar.",
+      "B": "Dar potencia al motor y limpiar la gasolina.",
+      "C": "Enfriar los frenos y lubricar la cadena de transmisión."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "El aceite del motor lubrica, sella, refrigera y antioxida; también ayuda a limpiar el motor.",
+      "explicacion": "A: correcta, lubricar, sellar, refrigerar y antioxidar son las cuatro funciones que marcó el profesor. B: el aceite no da potencia al motor ni limpia la gasolina; esas no son sus funciones. C: enfriar los frenos y lubricar la cadena no son funciones del aceite del motor; son tareas de otros sistemas y otros lubricantes.",
+      "fuentes": [
+        {
+          "doc": "apuntes",
+          "ref": "Taller 2"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "apuntes",
+    "clase": "Taller 2",
+    "destacada": true,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-052",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.motor-aceite-y-combustible",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿A cuántos litros equivale aproximadamente un cuarto de galón de aceite?",
+    "opciones": {
+      "A": "0,95 litros.",
+      "B": "4 litros.",
+      "C": "2 litros."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "Un cuarto de galón equivale a unos 0,95 litros, no a un litro exacto.",
+      "explicacion": "A: correcta, un cuarto de galón equivale a 0,95 litros, casi un litro pero no exacto. B: 4 litros es casi un galón completo, mucho más que un cuarto. C: 2 litros es el doble de un cuarto de galón, también muy por encima.",
+      "fuentes": [
+        {
+          "doc": "apuntes",
+          "ref": "Taller 2"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "apuntes",
+    "clase": "Taller 2",
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-053",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.motor-aceite-y-combustible",
+    "tipo": "conocimiento",
+    "situacion": "Un motociclista anda seguido con el tanque casi vacío, en reserva.",
+    "enunciado": "¿Qué riesgo tiene esa costumbre?",
+    "opciones": {
+      "A": "Ninguno, la reserva está hecha exactamente para eso.",
+      "B": "Se succionan sedimentos del fondo, que dañan filtros e inyectores.",
+      "C": "Solo hace que el motor suene distinto, sin ningún daño real."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "Andar mucho en reserva succiona los sedimentos del tanque, que tapan filtros y dañan inyectores, y puede recalentar la bomba de combustible.",
+      "explicacion": "B: correcta, el fondo del tanque junta sedimentos que dañan filtros, inyectores y la bomba de combustible. A: la reserva no está pensada para apurar siempre hasta el fondo; por eso existe el riesgo descrito. C: el daño es real y mecánico, no solo un cambio de sonido del motor.",
+      "fuentes": [
+        {
+          "doc": "apuntes",
+          "ref": "Taller 2"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "apuntes",
+    "clase": "Taller 2",
+    "destacada": true,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-054",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.motor-aceite-y-combustible",
+    "tipo": "conocimiento",
+    "situacion": "Un conductor le echa gasolina a su moto sin apagar el motor.",
+    "enunciado": "¿Qué infracción comete?",
+    "opciones": {
+      "A": "C.12, tanquear con el motor prendido.",
+      "B": "C.35, por el estado del vehículo.",
+      "C": "D.2, por no tener el SOAT."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "Proveer de combustible a un vehículo con el motor encendido es la infracción C.12.",
+      "explicacion": "A: correcta, C.12 por tanquear con el motor encendido. B: la C.35 es por el estado técnico-mecánico del vehículo, no por esto. C: la D.2 es por no portar el SOAT, otra conducta distinta.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 131, literal C.12"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-055",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.motor-aceite-y-combustible",
+    "tipo": "conocimiento",
+    "situacion": "Una moto tiene una pérdida de aceite con goteo continuo.",
+    "enunciado": "¿Cómo se clasifica esa falla en la revisión técnico-mecánica?",
+    "opciones": {
+      "A": "Defecto tipo A: la moto queda rechazada.",
+      "B": "Defecto tipo B: la moto pasa con una observación.",
+      "C": "No se considera una falla relevante."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "Una pérdida de aceite con goteo continuo es un defecto tipo A: la moto queda rechazada. Sin goteo continuo es tipo B, menos grave.",
+      "explicacion": "A: correcta, un defecto tipo A rechaza la moto en la revisión técnico-mecánica. B: subestima la gravedad; un defecto tipo A no pasa la revisión con una simple observación. C: ignora que sí es una falla relevante, clasificada precisamente como defecto tipo A.",
+      "fuentes": [
+        {
+          "doc": "otra",
+          "ref": "NTC 5375:2012, num. 7.11"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-056",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.motor-aceite-y-combustible",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Qué efecto tiene un filtro de aire sucio sobre el rendimiento del motor?",
+    "opciones": {
+      "A": "Baja el rendimiento, porque el combustible no se quema completo.",
+      "B": "Ningún efecto, el filtro de aire no influye en el consumo.",
+      "C": "Mejora el rendimiento, porque filtra más partículas."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "Un filtro de aire sucio puede bajar el rendimiento hasta un 1,5 %, porque el combustible no se quema completo.",
+      "explicacion": "A: correcta, el combustible no se quema completo y baja el rendimiento. B: el filtro de aire sí influye en el consumo, al contrario de lo que dice esta opción. C: un filtro sucio nunca mejora el rendimiento; filtrar mal el aire perjudica la combustión.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 30"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-057",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.motor-aceite-y-combustible",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Qué está prohibido en el sistema de escape de un vehículo?",
+    "opciones": {
+      "A": "Usar resonadores o circular sin silenciador.",
+      "B": "Llevar el silenciador de fábrica.",
+      "C": "Cambiar el silenciador por uno homologado del mismo nivel de ruido."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "Está prohibido usar resonadores en el escape y circular sin el silenciador en buen estado.",
+      "explicacion": "A: correcta, prohibido usar resonadores y circular sin silenciador en buen estado. B: llevar el silenciador de fábrica es lo normal y permitido, no está prohibido. C: cambiar el silenciador por uno homologado del mismo nivel de ruido tampoco está prohibido, a diferencia de usar un resonador.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 104"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-058",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.motor-aceite-y-combustible",
+    "tipo": "conocimiento",
+    "situacion": "Un conductor va a encender el motor de su moto.",
+    "enunciado": "¿Debe acelerar al encenderlo?",
+    "opciones": {
+      "A": "No: acelerar al encender solo gasta más combustible.",
+      "B": "Sí, así el motor calienta más rápido.",
+      "C": "Sí, es necesario para que arranque bien en frío."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "Encender el motor acelerando solo gasta más combustible, sin ningún beneficio real.",
+      "explicacion": "A: correcta, acelerar al encender solo gasta combustible sin ningún beneficio. B: acelerar no calienta el motor más rápido de forma útil; el calentamiento se da con el motor en marcha normal. C: un motor moderno no necesita que se acelere para arrancar bien en frío.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 31"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-059",
+    "version": 2,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.motor-aceite-y-combustible",
+    "tipo": "conocimiento",
+    "situacion": "Un conductor se detiene por una obra que va a durar más de un minuto.",
+    "enunciado": "¿Qué conviene hacer con el motor?",
+    "opciones": {
+      "A": "Apagarlo, porque en paradas de más de un minuto sale más económico.",
+      "B": "Dejarlo encendido siempre, sin importar cuánto dure la parada.",
+      "C": "Acelerarlo varias veces mientras se espera."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "En paradas de más de un minuto, conviene apagar el motor; en un semáforo, que suele durar menos, no.",
+      "explicacion": "A: correcta, en paradas de más de un minuto conviene apagar. B: dejarlo encendido siempre ignora el ahorro real en paradas largas. C: acelerar mientras se espera no tiene ningún beneficio y gasta más combustible.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 32"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-060",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.motor-aceite-y-combustible",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "Según el artículo 50, ¿qué obligación tiene el propietario de un vehículo respecto a su motor y escape?",
+    "opciones": {
+      "A": "Mantenerlo en buenas condiciones mecánicas y de seguridad.",
+      "B": "Cambiarlo por uno nuevo cada 10 años, sin excepción.",
+      "C": "Ninguna, eso solo le compete al fabricante."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "El propietario debe mantener el vehículo en óptimas condiciones mecánicas, ambientales y de seguridad.",
+      "explicacion": "A: correcta, mantenerlo en óptimas condiciones mecánicas, ambientales y de seguridad. B: la ley no fija un plazo fijo de 10 años para cambiar el vehículo. C: la obligación de mantenimiento es del propietario, no solo del fabricante.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 50"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-061",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.equipo-de-prevencion",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Cuántos elementos mínimos exige el artículo 30 en el equipo de prevención y seguridad (kit de carretera)?",
+    "opciones": {
+      "A": "9.",
+      "B": "5.",
+      "C": "12."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "El artículo 30 exige 9 elementos mínimos en el kit de carretera.",
+      "explicacion": "A: correcta, 9 es el número mínimo de elementos que exige el artículo 30. B: confunde esta cifra con los 5 componentes de la revisión preoperacional, un tema distinto. C: 12 es un número inventado, más alto del que realmente exige la ley.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 30"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-062",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.equipo-de-prevencion",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Cuáles de estos elementos son parte del kit de carretera?",
+    "opciones": {
+      "A": "Gato, triángulos, botiquín, extintor y herramientas, entre otros.",
+      "B": "Cadena, piñón y corona (kit de arrastre).",
+      "C": "Casco, guantes, chaqueta y botas (protección personal)."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "El kit de carretera del artículo 30 incluye gato, cruceta, dos triángulos reflectivos, botiquín, extintor, dos tacos, caja de herramientas, llanta de repuesto y linterna.",
+      "explicacion": "A: correcta, son los 9 elementos que exige el artículo 30, el kit de carretera. B: es el kit de arrastre de la moto (cadena, piñón, corona), no el de carretera. C: son elementos de protección personal, no el kit de carretera.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 30"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-063",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.equipo-de-prevencion",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Cuántos triángulos reflectivos exige el kit de carretera?",
+    "opciones": {
+      "A": "Uno.",
+      "B": "Dos.",
+      "C": "Tres."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "El kit de carretera exige dos triángulos reflectivos con soporte (o lámparas amarillas intermitentes).",
+      "explicacion": "B: correcta, dos triángulos con soporte (o lámparas amarillas intermitentes). A: uno solo no cumple el mínimo que exige el artículo 30. C: tres es más de lo que exige la ley, aunque llevar más no esté prohibido.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 30"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-064",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.equipo-de-prevencion",
+    "tipo": "conocimiento",
+    "situacion": "A un conductor lo paran sin el kit de carretera completo.",
+    "enunciado": "¿Qué sanción recibe?",
+    "opciones": {
+      "A": "D.2, 30 SMDLV e inmovilización.",
+      "B": "La C.11, de 15 SMDLV, sin inmovilización.",
+      "C": "No hay ninguna sanción, es solo una recomendación."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "No portar el kit de carretera es la infracción C.11, de 15 SMDLV; el Código no ordena inmovilizar por esto.",
+      "explicacion": "B: correcta, C.11 de 15 SMDLV, sin inmovilización. A: la D.2 (30 SMDLV e inmovilización) es por no portar el SOAT, no por el kit de carretera. C: sí hay una sanción concreta en la ley, no es solo una recomendación.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 131, literal C.11"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-065",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.equipo-de-prevencion",
+    "tipo": "conocimiento",
+    "situacion": "Un motociclista no lleva el kit de carretera completo, porque dice que en una moto no cabe todo eso.",
+    "enunciado": "¿Qué dice la ley sobre esto?",
+    "opciones": {
+      "A": "La ley exceptúa expresamente a las motos del kit de carretera.",
+      "B": "No: la flexibiliza un concepto del Ministerio, que no es ley.",
+      "C": "Las motos deben llevar el doble de elementos que los carros."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "El artículo 30 no exceptúa a la moto; un concepto del Ministerio de Transporte (no vinculante) dice que no es razonable exigirle el kit completo, pero no es ley.",
+      "explicacion": "B: correcta, el concepto del Ministerio flexibiliza la exigencia, pero no es ley. A: la ley no exceptúa expresamente a las motos en el artículo 30. C: no existe esa regla de \"el doble de elementos\"; al contrario, para la moto se flexibiliza.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 30"
+        },
+        {
+          "doc": "otra",
+          "ref": "Concepto MinTransporte 20241340890081 (2024)"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 3
+  },
+  {
+    "id": "VEH-066",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.equipo-de-prevencion",
+    "tipo": "conocimiento",
+    "situacion": "Un conductor pone un triángulo reflectivo detrás de su vehículo varado, pero en el carril contrario, con la cara reflectiva hacia su propio vehículo.",
+    "enunciado": "¿Está bien puesto?",
+    "opciones": {
+      "A": "Sí, cualquier carril funciona igual.",
+      "B": "No: va en el mismo carril y hacia los que vienen.",
+      "C": "Sí, siempre que la cara reflectiva apunte hacia el propio vehículo."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "Los triángulos van en el mismo carril del vehículo detenido, con la cara reflectiva hacia los que vienen.",
+      "explicacion": "B: correcta, mismo carril y cara reflectiva hacia los que vienen. A: el carril contrario no cumple la regla, porque no avisa a quienes van en el mismo sentido que el vehículo detenido. C: la cara reflectiva debe mirar hacia los que se acercan, no hacia el propio vehículo.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 84"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-067",
+    "version": 5,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.equipo-de-prevencion",
+    "tipo": "conocimiento",
+    "situacion": "A un conductor se le vara el vehículo en una zona rural y debe repararlo en la vía, por emergencia.",
+    "enunciado": "¿A qué distancia debe poner las señales de peligro, adelante y atrás, según la ley?",
+    "opciones": {
+      "A": "Entre 44 y 50 metros.",
+      "B": "Entre 50 y 100 metros.",
+      "C": "Entre 12 y 24 metros."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "En zona rural, la ley exige señales de peligro entre 50 y 100 metros adelante y atrás del vehículo; es el ejemplo oficial del manual de la ANSV.",
+      "explicacion": "A: 44 a 50 metros es un cálculo del manual para otra velocidad en carretera, no la regla legal para zona rural. B: correcta, 50 a 100 metros es la regla legal para zona rural según el artículo 79. C: 12 a 24 metros corresponde a otro cálculo del manual.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 79"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-068",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.equipo-de-prevencion",
+    "tipo": "conocimiento",
+    "situacion": "Un conductor instala en su carro particular una luz roja intermitente de alta intensidad, para verse mejor de noche.",
+    "enunciado": "¿Está permitido?",
+    "opciones": {
+      "A": "Sí, cualquier conductor puede instalar luces de ese tipo.",
+      "B": "No: esas luces son solo para vehículos de emergencia.",
+      "C": "Sí, siempre que las use solo de noche."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "Las luces rojas o azules de emergencia y las sirenas son exclusivas de los vehículos de emergencia (bomberos, ambulancias, policía, etc.).",
+      "explicacion": "B: correcta, esas luces son exclusivas de vehículos de emergencia. A: ningún conductor particular puede instalar luces de emergencia. C: usarlas solo de noche no cambia que estén reservadas para vehículos de emergencia.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 85"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-069",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.equipo-de-prevencion",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Qué está prohibido llevar en la parte de atrás del vehículo, según el manual?",
+    "opciones": {
+      "A": "Un extintor.",
+      "B": "Luces exploradoras.",
+      "C": "Una llanta de repuesto."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "Está prohibido llevar luces exploradoras en la parte de atrás del vehículo.",
+      "explicacion": "A: el extintor es parte del kit de carretera permitido, no algo prohibido llevar. B: correcta, está prohibido llevar luces exploradoras en la parte de atrás del vehículo. C: la llanta de repuesto también es parte del kit de carretera, sin ninguna prohibición.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 85"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-070",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.equipo-de-prevencion",
+    "tipo": "conocimiento",
+    "situacion": "A un conductor se le pincha una llanta en plena vía.",
+    "enunciado": "¿Qué debe hacer antes de cambiarla?",
+    "opciones": {
+      "A": "Cambiarla de inmediato donde se pinchó, sin moverse.",
+      "B": "Salir de la vía con prudencia y cambiarla sin quedar expuesto.",
+      "C": "Esperar a que un agente llegue a hacer el cambio."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "Ante un pinchazo, hay que salir de la vía con prudencia y cambiar la llanta donde no se quede expuesto al tráfico.",
+      "explicacion": "B: correcta, salir de la vía con prudencia antes de cambiarla. A: cambiarla donde se pinchó, sin moverse, puede dejar al conductor expuesto al tráfico. C: esperar a un agente no es necesario ni práctico para un simple pinchazo.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 83"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-071",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.equipo-de-prevencion",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Para qué se usa la linterna del kit de carretera?",
+    "opciones": {
+      "A": "Para revisar el nivel de aceite en la noche.",
+      "B": "Avisar mientras se ponen los triángulos.",
+      "C": "Para iluminar la placa del vehículo."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "La linterna se usa para avisar a los demás mientras se colocan los triángulos, y después entre los triángulos y el vehículo.",
+      "explicacion": "B: correcta, avisar mientras se ponen los triángulos y luego entre ellos y el vehículo. A: el nivel de aceite se revisa con el motor apagado y la moto en plano, no con la linterna del kit de carretera. C: la placa ya lleva su propia luz; no se ilumina con la linterna del kit.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 84"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-072",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.equipo-de-prevencion",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Qué son los triángulos del kit de carretera, en términos técnicos?",
+    "opciones": {
+      "A": "Luces LED con batería propia.",
+      "B": "Catadióptricos: reflejan la luz, sin fuente propia.",
+      "C": "Lámparas que solo funcionan conectadas al motor."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "Los triángulos son catadióptricos: reflejan la luz de los vehículos que se acercan, sin tener luz propia.",
+      "explicacion": "B: correcta, catadióptricos, sin luz propia. A: no tienen batería ni luz propia; reflejan la luz de otros vehículos. C: no necesitan estar conectados al motor, por eso funcionan con el vehículo apagado.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 84"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-073",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.equipo-de-prevencion",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "Además de las sirenas, ¿qué otra cosa está prohibida llevar en los vidrios del vehículo, salvo las señales reglamentarias?",
+    "opciones": {
+      "A": "El espejo retrovisor interno.",
+      "B": "Calcomanías, carteles o avisos.",
+      "C": "El limpiabrisas."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "Está prohibido llevar calcomanías, carteles o avisos en los vidrios, salvo las señales reglamentarias.",
+      "explicacion": "A: el espejo retrovisor interno es un elemento obligatorio del vehículo, no algo prohibido. B: correcta, están prohibidas las calcomanías, carteles o avisos, salvo los reglamentarios. C: el limpiabrisas también es un elemento obligatorio, sin relación con esta prohibición.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 85"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-074",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.equipo-de-prevencion",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Cuál es la diferencia entre el \"kit de carretera\" y el \"kit de arrastre\"?",
+    "opciones": {
+      "A": "Son el mismo conjunto de elementos.",
+      "B": "El kit de carretera es el del artículo 30, no el de arrastre.",
+      "C": "El kit de arrastre es para remolcar vehículos averiados."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "El kit de carretera (artículo 30) es el equipo de prevención de cualquier vehículo; el kit de arrastre es la cadena, el piñón y la corona de la moto.",
+      "explicacion": "B: correcta, dos conjuntos distintos con fines distintos. A: no son el mismo conjunto, tienen funciones diferentes. C: el kit de arrastre no es para remolcar, es la cadena, el piñón y la corona de la transmisión.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 30"
+        },
+        {
+          "doc": "apuntes",
+          "ref": "Taller 2"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-075",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.puesta-en-marcha",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "En la postura correcta de manejo en moto, ¿contra qué van las rodillas?",
+    "opciones": {
+      "A": "Contra el manubrio.",
+      "B": "Contra el tanque de gasolina.",
+      "C": "Separadas del cuerpo de la moto."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "Las rodillas van contra el tanque de gasolina, para ayudar a mantener el equilibrio en los giros.",
+      "explicacion": "B: correcta, contra el tanque, para el equilibrio en los giros. A: el manubrio se sujeta con las manos, no con las rodillas. C: ir separado del tanque dificulta el equilibrio en curvas.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 97"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-076",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.puesta-en-marcha",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Cómo se debe sujetar el manubrio de la moto?",
+    "opciones": {
+      "A": "Con una sola mano, para tener la otra libre.",
+      "B": "Con las dos manos, siempre.",
+      "C": "Con las manos lo más separadas posible del cuerpo."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "El manubrio se sujeta con las dos manos, para girar bien en una emergencia y no soltarse en un bache.",
+      "explicacion": "B: correcta, siempre con las dos manos. A: con una sola mano se pierde control para girar bien en una emergencia. C: separarlas del cuerpo no mejora el control, al contrario, lo dificulta.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 96"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-077",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.puesta-en-marcha",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "Al empezar a manejar, ¿cómo debe estar la muñeca derecha del motociclista?",
+    "opciones": {
+      "A": "Doblada hacia arriba al máximo.",
+      "B": "Plana, para no acelerar sin querer.",
+      "C": "Apretando el acelerador a fondo."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "La muñeca derecha empieza plana, para no acelerar sin querer.",
+      "explicacion": "B: correcta, plana para evitar acelerar por accidente. A: doblada hacia arriba al máximo ya implicaría estar acelerando. C: apretar el acelerador a fondo al empezar es justo lo que se quiere evitar.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "págs. 96–97"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-078",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.puesta-en-marcha",
+    "tipo": "conocimiento",
+    "situacion": "Un conductor de carro ajusta su asiento y sus espejos antes de salir.",
+    "enunciado": "¿Qué otra cosa, obligatoria, debe hacer antes de arrancar?",
+    "opciones": {
+      "A": "Ajustar los espejos retrovisores.",
+      "B": "Ajustarse el cinturón.",
+      "C": "Encender las luces direccionales."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "Parte de la postura correcta en el carro es ajustarse el cinturón de seguridad antes de arrancar.",
+      "explicacion": "B: correcta, el cinturón es obligatorio por ley antes de arrancar. A: ajustar los espejos es una buena práctica, pero la ley no la exige como paso obligatorio para arrancar. C: encender las direccionales no es un paso obligatorio antes de arrancar; se usan para señalizar maniobras.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 86"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-079",
+    "version": 6,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.puesta-en-marcha",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "Según la OMS, ¿cuánto reduce el cinturón de seguridad el riesgo de morir en un siniestro?",
+    "opciones": {
+      "A": "Hasta en un 10 %.",
+      "B": "Hasta en un 50 %.",
+      "C": "Hasta en un 90 %."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "El cinturón reduce hasta en un 50 % el riesgo de morir en un siniestro, según la OMS.",
+      "explicacion": "A: 10 % subestima mucho la cifra real que calcula la OMS para el cinturón de seguridad. B: correcta, la OMS calcula que usar bien el cinturón reduce hasta en un 50 % el riesgo de morir en un siniestro. C: 90 % exagera muy por encima de lo que respalda la OMS.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 87"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-080",
+    "version": 5,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.puesta-en-marcha",
+    "tipo": "conocimiento",
+    "situacion": "Alguien piensa que es más seguro salir volando del vehículo que quedar atrapado con el cinturón puesto.",
+    "enunciado": "¿Qué dice el manual sobre esto?",
+    "opciones": {
+      "A": "Que es verdad, salir expulsado siempre es más seguro.",
+      "B": "Falso: aumenta mucho el riesgo de lesión y muerte.",
+      "C": "Que depende de la velocidad del vehículo."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "Salir expulsado del vehículo aumenta un 1.300 % la probabilidad de lesión en la columna y un 300 % la de morir.",
+      "explicacion": "A: es justo lo contrario de lo que dicen las cifras del manual sobre salir expulsado. B: correcta, salir expulsado aumenta mucho el riesgo de lesión y muerte, según el manual. C: el riesgo de salir expulsado no depende solo de la velocidad; existe en cualquier choque significativo.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 87"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-081",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.puesta-en-marcha",
+    "tipo": "conocimiento",
+    "situacion": "Una pasajera embarazada se pregunta si debe usar el cinturón de seguridad.",
+    "enunciado": "¿Qué recomienda el manual?",
+    "opciones": {
+      "A": "No debe usarlo, por el riesgo para el embarazo.",
+      "B": "Sí debe usarlo, con la cinta horizontal por debajo del abdomen.",
+      "C": "Solo debe usar la cinta diagonal, nunca la horizontal."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "Las embarazadas también deben usar el cinturón, con la cinta horizontal por debajo del abdomen.",
+      "explicacion": "B: correcta, cinturón sí, con la cinta horizontal bajo el abdomen. A: no usarlo aumenta el riesgo para la madre y el bebé en un choque. C: la cinta diagonal sola no sujeta bien sin la horizontal bien puesta.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 88"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-082",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.puesta-en-marcha",
+    "tipo": "conocimiento",
+    "situacion": "Un conductor se acerca a una bajada larga.",
+    "enunciado": "¿Qué debe hacer antes de empezar a bajar?",
+    "opciones": {
+      "A": "Pasar a neutro para que el vehículo ruede sin esfuerzo.",
+      "B": "Reducir la velocidad y bajar un cambio antes de bajar.",
+      "C": "Acelerar un poco para tomar impulso."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "Antes de una bajada, se reduce la velocidad y se pone un cambio bajo desde el inicio, para que el motor ayude a frenar.",
+      "explicacion": "B: correcta, cambio bajo desde el inicio del descenso. A: el neutro hace que el vehículo tome impulso sin el freno del motor, recalentando los frenos. C: acelerar antes de bajar aumenta el riesgo en vez de prepararse para la bajada.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 90"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-083",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.puesta-en-marcha",
+    "tipo": "conocimiento",
+    "situacion": "Un conductor deja rodar el vehículo en neutro por una bajada larga, solo usando los frenos.",
+    "enunciado": "¿Qué riesgo tiene esa práctica?",
+    "opciones": {
+      "A": "Ninguno, siempre que se vaya despacio.",
+      "B": "Que tome impulso y los frenos no alcancen a controlarlo.",
+      "C": "Que el motor se apague por falta de combustible."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "Bajar en neutro hace que el vehículo tome mucho impulso, y los frenos pueden no alcanzar.",
+      "explicacion": "B: correcta, el vehículo toma impulso y los frenos pueden no controlarlo. A: bajar en neutro no es más seguro aunque se sienta más suave; el riesgo real es perder el control de la velocidad. C: el motor no se apaga por falta de combustible al ir en neutro; el riesgo es de frenado, no de combustible.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 90"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-084",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.puesta-en-marcha",
+    "tipo": "conocimiento",
+    "situacion": "Un conductor se acerca a una curva cerrada.",
+    "enunciado": "¿Cuándo debe bajar el cambio?",
+    "opciones": {
+      "A": "Justo en la mitad de la curva.",
+      "B": "Antes de entrar a la curva, no dentro de ella.",
+      "C": "No hace falta bajar el cambio en ninguna curva."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "El cambio se baja antes de entrar a la curva, para tener las manos libres para girar y algo de fuerza del motor.",
+      "explicacion": "B: correcta, antes de entrar, no dentro de la curva. A: cambiar en la mitad de la curva puede desestabilizar la rueda trasera. C: no bajar el cambio deja sin la ayuda del motor para controlar la velocidad en la curva.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 90"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-085",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.puesta-en-marcha",
+    "tipo": "conocimiento",
+    "situacion": "Un conductor arranca desde un estacionamiento sin fijarse en los demás vehículos.",
+    "enunciado": "¿Qué infracción comete si causa un choque por esto?",
+    "opciones": {
+      "A": "C.6, no usar cinturón.",
+      "B": "C.33, arrancar sin precaución.",
+      "C": "D.1, conducir sin licencia."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "Poner en marcha un vehículo sin las precauciones para evitar choques es la infracción C.33.",
+      "explicacion": "B: correcta, C.33 por no tomar precauciones al arrancar. A: la C.6 es por no usar el cinturón, otra conducta distinta. C: la D.1 es por conducir sin haber sacado la licencia, no por esto.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 131, literal C.33"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-086",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.puesta-en-marcha",
+    "tipo": "conocimiento",
+    "situacion": "Un motociclista está detenido en un semáforo, esperando a que cambie a verde.",
+    "enunciado": "¿En qué cambio conviene quedarse mientras espera?",
+    "opciones": {
+      "A": "En neutro, para ahorrar combustible.",
+      "B": "En primera, lista para arrancar.",
+      "C": "En el cambio más alto posible."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "Mientras está detenido, el motociclista se queda en primera, para poder arrancar rápido si hace falta.",
+      "explicacion": "B: correcta, en primera para poder arrancar rápido. A: el neutro no permite arrancar de inmediato si hace falta reaccionar. C: un cambio alto exige más esfuerzo del motor para arrancar desde quieto.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 97"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-087",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.puesta-en-marcha",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "Para frenar a tiempo, ¿qué tan lejos se recomienda mirar en carretera?",
+    "opciones": {
+      "A": "Unos 50 metros.",
+      "B": "Unos 400 metros.",
+      "C": "Solo hasta donde alcance a ver el conductor de adelante."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "En carretera se recomienda mirar al menos 400 metros adelante, para alcanzar a frenar a tiempo.",
+      "explicacion": "A: 50 metros es una distancia demasiado corta para la velocidad de una carretera. B: correcta, 400 metros es la distancia de visibilidad recomendada en carretera. C: depender de lo que vea el de adelante no es una distancia fija recomendada por el manual.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 91"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-088",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.puesta-en-marcha",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "En la ciudad, ¿qué tan lejos se recomienda mirar para frenar a tiempo?",
+    "opciones": {
+      "A": "Solo unos pocos metros adelante.",
+      "B": "Al menos una cuadra.",
+      "C": "400 metros, igual que en carretera."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "En la ciudad se recomienda mirar al menos una cuadra adelante para frenar a tiempo.",
+      "explicacion": "A: unos pocos metros adelante es muy poca distancia para frenar a tiempo en el tráfico urbano. B: correcta, al menos una cuadra es la distancia recomendada en la ciudad. C: 400 metros es la distancia de carretera, mayor a la necesaria en ciudad por la menor velocidad.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 91"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-089",
+    "version": 5,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-proteccion-personal",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Cuál elemento de protección personal es obligatorio para el motociclista en todo momento, de día y de noche?",
+    "opciones": {
+      "A": "Los guantes.",
+      "B": "El casco.",
+      "C": "Las rodilleras."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "El casco es obligatorio siempre; la prenda reflectiva también es obligatoria, pero solo de 18:00 a 6:00 y con poca visibilidad. Guantes, chaqueta, rodilleras y botas son recomendados, no obligatorios.",
+      "explicacion": "A: los guantes son recomendados, pero no obligatorios como el casco. B: correcta, el casco es obligatorio sin importar la hora, a diferencia de la prenda reflectiva que solo es obligatoria de noche o con poca visibilidad. C: las rodilleras también son recomendadas, no obligatorias.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "arts. 94, 96"
+        },
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 92"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-090",
+    "version": 6,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-proteccion-personal",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Qué norma técnica debe cumplir un casco de moto para venderse en Colombia, según la ley?",
+    "opciones": {
+      "A": "NTC 5375.",
+      "B": "NTC 4533.",
+      "C": "ISO 9001."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "El artículo 2 define el casco como la pieza que protege la cabeza y cumple la norma técnica NTC 4533; la Resolución 1080 de 2019 regula que solo se puedan vender cascos con esa certificación.",
+      "explicacion": "A: la NTC 5375 es la norma de la revisión técnico-mecánica, no la del casco. B: correcta, la NTC 4533 es la norma técnica que debe cumplir el casco para venderse en Colombia. C: ISO 9001 es una norma de gestión de calidad genérica, no específica de cascos.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 2"
+        },
+        {
+          "doc": "otra",
+          "ref": "Resolución 1080 de 2019"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-091",
+    "version": 5,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-proteccion-personal",
+    "tipo": "conocimiento",
+    "situacion": "Un motociclista puede quitarse el casco sin desabrochar la correa.",
+    "enunciado": "¿Qué indica eso?",
+    "opciones": {
+      "A": "Que el casco está perfectamente ajustado.",
+      "B": "Ajustar más las correas, dejando 1 cm libre.",
+      "C": "Que el casco es de buena calidad."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "Si el casco se puede quitar sin desabrochar, hay que ajustar más las correas; el espacio correcto es de 1 cm entre el cuello y la correa.",
+      "explicacion": "A: decir solo que esté perfectamente ajustado no explica qué significa eso en la práctica. B: correcta, hay que ajustar más las correas, dejando solo 1 cm entre el cuello y la correa. C: la buena calidad del casco no sirve de nada si no está bien ajustado.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 93"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-092",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-proteccion-personal",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Cómo debe quedar la correa del casco?",
+    "opciones": {
+      "A": "Sobre el mentón, sin apretar.",
+      "B": "Asegurada por debajo de la mandíbula.",
+      "C": "No es necesario abrocharla si el casco queda firme."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "La correa del casco va asegurada por debajo de la mandíbula, nunca sobre el mentón ni suelta.",
+      "explicacion": "B: correcta, por debajo de la mandíbula y asegurada. A: sobre el mentón sin apretar no sujeta bien el casco en un golpe. C: un casco sin abrochar no protege igual, aunque se sienta firme en reposo.",
+      "fuentes": [
+        {
+          "doc": "res-45295",
+          "ref": "art. 7.4.4"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-093",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-proteccion-personal",
+    "tipo": "conocimiento",
+    "situacion": "Un motociclista lleva el celular entre la cabeza y el casco mientras conduce, sin ningún accesorio especial.",
+    "enunciado": "¿Está permitido?",
+    "opciones": {
+      "A": "Sí, es una práctica común y permitida.",
+      "B": "No, salvo que use un accesorio de manos libres.",
+      "C": "Sí, siempre que el casco sea integral."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "No se puede llevar el celular entre la cabeza y el casco, salvo con accesorio de manos libres.",
+      "explicacion": "B: correcta, prohibido salvo con manos libres. A: no es una práctica permitida, puede distraer e incomodar dentro del casco. C: el tipo de casco (integral u otro) no cambia la prohibición.",
+      "fuentes": [
+        {
+          "doc": "res-45295",
+          "ref": "art. 7.4.4"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-094",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-proteccion-personal",
+    "tipo": "conocimiento",
+    "situacion": "El casco de un motociclista es abatible (se abre por delante).",
+    "enunciado": "¿Cómo debe ir la parte de abajo (mentonera) mientras conduce?",
+    "opciones": {
+      "A": "Abierta, para que entre más aire.",
+      "B": "Siempre cerrada y asegurada.",
+      "C": "Abierta solo en vías de baja velocidad."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "En un casco abatible, la mentonera va siempre cerrada y asegurada mientras se conduce.",
+      "explicacion": "B: correcta, siempre cerrada mientras se conduce. A: abrirla para que entre aire deja la cara expuesta a golpes y al viento con objetos. C: la velocidad de la vía no cambia la obligación de llevarla cerrada.",
+      "fuentes": [
+        {
+          "doc": "res-45295",
+          "ref": "art. 7.4.4"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-095",
+    "version": 5,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-proteccion-personal",
+    "tipo": "conocimiento",
+    "situacion": "Un agente le exige a un motociclista que su casco tenga el número de la placa, citando el manual de la ANSV.",
+    "enunciado": "¿Es correcta esa exigencia?",
+    "opciones": {
+      "A": "Sí, es un requisito vigente y obligatorio.",
+      "B": "No: la Ley 2251 de 2022 eliminó esa exigencia.",
+      "C": "Sí, pero solo en motos de más de 125 cc."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "La Ley 2251 de 2022 cambió el artículo 96: no se puede exigir que el casco contenga el número de placa, aunque el manual de la ANSV siga con el texto viejo.",
+      "explicacion": "A: sigue el texto desactualizado del manual, que ya no corresponde a la ley vigente. B: correcta, la Ley 2251 de 2022 eliminó esa exigencia de la placa en el casco. C: la excepción no existe solo para motos de más de 125 cc; se eliminó para todas.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 96, numeral 5 (Ley 2251 de 2022, art. 9)"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-096",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-proteccion-personal",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Qué pasa con la moto si el conductor circula sin casco?",
+    "opciones": {
+      "A": "No pasa nada con el vehículo, solo la multa.",
+      "B": "Se inmoviliza, además de la multa correspondiente.",
+      "C": "Se suspende la licencia del conductor por un año."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "No usar el casco lleva, además de la multa, a la inmovilización de la moto.",
+      "explicacion": "B: correcta, inmovilización además de la multa. A: sí pasa algo con el vehículo, no solo la multa. C: la sanción no es una suspensión de la licencia por un año; es la inmovilización de la moto.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 94"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-097",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-proteccion-personal",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Qué estándares de calidad de casco nombra el manual de la ANSV?",
+    "opciones": {
+      "A": "ISO 14001 y NTC 5375.",
+      "B": "DOT, ECE y NTC 4533.",
+      "C": "CE y FDA."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "El manual nombra los estándares DOT, ECE 22.05 (que escribe ECE 2205R) y NTC 4533 para los cascos.",
+      "explicacion": "B: correcta, DOT (EE. UU.), ECE 22.05 (Europa) y NTC 4533 (Colombia) son los estándares de calidad de casco que cita el manual. A: la ISO 14001 es de gestión ambiental, y la NTC 5375 es la norma de la revisión técnico-mecánica, no del casco. C: el CE es un marcado europeo general de cumplimiento, y la FDA es la agencia de alimentos y medicamentos de Estados Unidos; ninguna certifica cascos.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 93"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-098",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-proteccion-personal",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "Además del casco, ¿qué elementos recomienda el manual para proteger al motociclista?",
+    "opciones": {
+      "A": "Chaleco reflectivo, protector de pecho y espinilleras.",
+      "B": "Guantes, chaqueta, rodilleras y botas.",
+      "C": "Gafas de sol polarizadas, obligatorias en cualquier condición."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "El manual recomienda, además del casco, usar guantes, chaqueta, rodilleras y botas.",
+      "explicacion": "B: correcta, guantes, chaqueta, rodilleras y botas son los elementos que recomienda el manual. A: protector de pecho y espinilleras no están en esa lista del manual, aunque se usen en otros deportes con motor. C: las gafas de sol no son obligatorias en cualquier condición; de noche no ayudan y pueden ser contraproducentes.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 92"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-099",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-proteccion-personal",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Qué recomienda el manual sobre el calzado para manejar moto?",
+    "opciones": {
+      "A": "Usar sandalias, para sentir mejor los controles.",
+      "B": "Que se afirme a los reposapiés y cubra el tobillo.",
+      "C": "No hay ninguna recomendación sobre el calzado."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "El calzado debe afirmarse bien a los reposapiés; lo ideal es que cubra el tobillo y no tenga cordones, para no enredarse con la palanca de cambios.",
+      "explicacion": "B: correcta, que se afirme a los reposapiés, cubra el tobillo y no tenga cordones. A: las sandalias dejan el pie sin protección y pueden resbalar de los reposapiés. C: el manual sí da una recomendación concreta sobre el calzado.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 102"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-100",
+    "version": 5,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-proteccion-personal",
+    "tipo": "conocimiento",
+    "situacion": "De noche, el conductor de una moto lleva casco, chaqueta y chaleco reflectivo, pero su acompañante solo lleva casco.",
+    "enunciado": "¿Está completa la protección del acompañante?",
+    "opciones": {
+      "A": "Sí, el acompañante no necesita ningún elemento de protección.",
+      "B": "No: de noche también necesita la prenda reflectiva.",
+      "C": "No, porque el acompañante tampoco necesita casco."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "El acompañante está igual de expuesto que el conductor: de noche debe llevar también la prenda reflectiva (obligatoria para los dos), y lo ideal es que use el mismo equipo recomendado que el conductor.",
+      "explicacion": "B: correcta, de noche también el acompañante necesita la prenda reflectiva, igual que el conductor. A: el acompañante sí necesita protección, empezando por el casco y, de noche, la prenda reflectiva. C: el casco es obligatorio también para el acompañante, no solo para el conductor.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 101"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-101",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-frenos-abs-cbs",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Cuál es el freno principal de la moto?",
+    "opciones": {
+      "A": "El trasero.",
+      "B": "El delantero.",
+      "C": "No hay un freno principal, los dos son iguales."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "El freno delantero es el principal: el que realmente detiene la moto.",
+      "explicacion": "B: correcta, el delantero es el que más detiene la moto. A: el trasero complementa, pero no es el principal. C: el manual sí distingue uno como principal, aunque lo ideal sea usar los dos juntos.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 98"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-102",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-frenos-abs-cbs",
+    "tipo": "conocimiento",
+    "situacion": "Un motociclista frena usando solo el freno delantero, con fuerza.",
+    "enunciado": "¿Qué riesgo tiene eso?",
+    "opciones": {
+      "A": "Ninguno, el delantero es siempre seguro usarlo solo.",
+      "B": "El peso va hacia adelante: puede bloquear la llanta o lanzarlo.",
+      "C": "Permite frenar más rápido que usando los dos frenos a la vez."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "Usar solo el freno delantero con fuerza puede hacer que el peso se vaya hacia adelante y la llanta se bloquee.",
+      "explicacion": "B: correcta, el peso se va hacia adelante y puede bloquear la rueda o lanzar al conductor. A: usar solo el delantero con fuerza sí tiene un riesgo real, no es siempre seguro. C: esa opción no describe ningún riesgo real del frenado; el peligro verdadero es el que describe la opción B.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 98"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-103",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-frenos-abs-cbs",
+    "tipo": "conocimiento",
+    "situacion": "Un motociclista frena usando solo el freno trasero.",
+    "enunciado": "¿Qué riesgo tiene eso?",
+    "opciones": {
+      "A": "El motor se apaga de inmediato.",
+      "B": "Ninguno, el trasero es el más seguro de usar solo.",
+      "C": "Necesita más distancia y puede derrapar."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "Usar solo el freno trasero exige mucha más distancia, y en casos extremos la moto puede derrapar.",
+      "explicacion": "C: correcta, más distancia y riesgo de derrape. A: el motor no se apaga por usar solo el freno trasero. B: usar solo el trasero sí tiene riesgos, no es el más seguro para usar solo.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 98"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-104",
+    "version": 5,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-frenos-abs-cbs",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Cuál es la forma ideal de frenar en moto, en toda situación?",
+    "opciones": {
+      "A": "Usando solo el trasero, siempre.",
+      "B": "Usando solo el delantero, siempre.",
+      "C": "Con los dos frenos a la vez."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "Lo ideal, en toda situación, es usar los dos frenos al mismo tiempo.",
+      "explicacion": "A: usar solo el freno trasero no da la máxima capacidad de frenado que exige una parada segura. B: usar solo el freno delantero deja sin el apoyo del trasero y puede desestabilizar la moto. C: correcta, lo recomendado es usar los dos frenos, delantero y trasero, al mismo tiempo.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 98"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-105",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-frenos-abs-cbs",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "Si una pregunta pide el orden correcto para accionar los frenos de la moto, ¿cuál es, según el manual?",
+    "opciones": {
+      "A": "Los dos exactamente al mismo instante, sin ningún orden.",
+      "B": "Primero el trasero, y luego el delantero.",
+      "C": "Primero el delantero, y luego el trasero, de forma progresiva."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "El manual precisa que lo más aconsejable es frenar progresivamente con el trasero luego de accionar el delantero.",
+      "explicacion": "C: correcta, primero el delantero y luego el trasero, de forma progresiva, según precisa el manual. A: no usarlos al mismo instante evita que el peso se desequilibre de golpe. B: invertir el orden (trasero primero) no es lo que recomienda el manual.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 98"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 3
+  },
+  {
+    "id": "VEH-106",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-frenos-abs-cbs",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Qué hace el ABS en la moto?",
+    "opciones": {
+      "A": "Calienta los discos de freno para que respondan mejor.",
+      "B": "Reparte el frenado entre las dos ruedas con un solo control.",
+      "C": "Evita que las ruedas se bloqueen al frenar fuerte."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "El ABS evita que las ruedas se bloqueen al frenar fuerte, permitiendo seguir guiando la moto.",
+      "explicacion": "C: correcta, evita el bloqueo de las ruedas. A: el ABS no calienta los discos, actúa sobre el bloqueo de las ruedas al frenar fuerte. B: repartir el frenado entre las dos ruedas con un control es la función del CBS, no del ABS.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 67"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-107",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-frenos-abs-cbs",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Qué hace el CBS en la moto?",
+    "opciones": {
+      "A": "Enfría los frenos cuando se sobrecalientan.",
+      "B": "Evita que las ruedas se bloqueen al frenar fuerte.",
+      "C": "Reparte el frenado con un solo control."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "El CBS reparte el frenado entre las dos ruedas aunque solo se accione un control.",
+      "explicacion": "C: correcta, reparte el frenado con un solo control. A: el CBS no enfría los frenos, reparte la fuerza de frenado. B: evitar que las ruedas se bloqueen es la función del ABS, no del CBS.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 94"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-108",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-frenos-abs-cbs",
+    "tipo": "conocimiento",
+    "situacion": "Alguien dice que, con ABS, una moto necesita más distancia para frenar que sin ABS.",
+    "enunciado": "¿Es correcto?",
+    "opciones": {
+      "A": "Depende del tipo de freno, de disco o de tambor.",
+      "B": "Sí, el ABS siempre alarga la distancia de frenado.",
+      "C": "No: con ABS la distancia es siempre menor."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "Con ABS la distancia de frenado siempre es menor que sin él.",
+      "explicacion": "C: correcta, con ABS la distancia de frenado siempre es menor que sin él. A: el tipo de freno (disco o tambor) influye en la frenada, pero no es lo que determina el efecto del ABS. B: es justo lo contrario de lo que dice el manual sobre el ABS.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 94"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-109",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-frenos-abs-cbs",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Qué tipo de freno es más recomendable, el de disco o el de tambor?",
+    "opciones": {
+      "A": "Son igual de recomendables.",
+      "B": "El de tambor.",
+      "C": "El de disco."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "Los frenos de disco son más recomendables que los de tambor, por su efectividad.",
+      "explicacion": "C: correcta, el disco es más efectivo que el tambor. A: no son igual de recomendables, el manual prefiere el de disco. B: el tambor es menos efectivo, por eso no es el más recomendable.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 94"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-110",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-frenos-abs-cbs",
+    "tipo": "conocimiento",
+    "situacion": "Un motociclista está entrando a una curva cerrada.",
+    "enunciado": "¿Debe frenar dentro de la curva?",
+    "opciones": {
+      "A": "Solo con el freno trasero, nunca el delantero.",
+      "B": "Sí, siempre se frena con fuerza dentro de la curva.",
+      "C": "No: hay que entrar a la curva sin frenar."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "No se entra frenando a una curva; se llega con menos velocidad, habiendo frenado antes.",
+      "explicacion": "C: correcta, reducir antes y entrar sin frenar dentro de la curva. A: frenar solo con el trasero dentro de una curva no es la recomendación; lo correcto es no entrar frenando. B: frenar con fuerza dentro de la curva puede hacer perder adherencia a la rueda delantera.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 99"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-111",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-frenos-abs-cbs",
+    "tipo": "conocimiento",
+    "situacion": "Un motociclista lleva acompañante y su moto no tiene ABS.",
+    "enunciado": "¿Qué debe tener en cuenta al frenar?",
+    "opciones": {
+      "A": "No hay ninguna diferencia respecto a manejar sin acompañante.",
+      "B": "Frenar solo con el delantero, ignorando el trasero.",
+      "C": "Más anticipación y más presión en el freno trasero."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "Con acompañante y sin ABS, hay que frenar con más anticipación y aplicar más presión en el trasero, por el peso extra sobre esa rueda.",
+      "explicacion": "C: correcta, más anticipación y más presión en el trasero por el peso extra. A: sí hay diferencias importantes al llevar acompañante, empezando por la distancia de frenado. B: ignorar el freno trasero deja sin aprovechar el reparto de peso que ayuda a frenar con acompañante.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 103"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-112",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-frenos-abs-cbs",
+    "tipo": "conocimiento",
+    "situacion": "Al frenar con fuerza, un motociclista se inclina hacia adelante, encima del tanque.",
+    "enunciado": "¿Es la postura correcta?",
+    "opciones": {
+      "A": "Es indiferente, no afecta el frenado.",
+      "B": "Sí, es la postura ideal para frenar rápido.",
+      "C": "No: manubrio firme e inclinarse un poco hacia atrás."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "Al frenar, se mantiene firme el manubrio y se inclina un poco el cuerpo hacia atrás, no hacia adelante.",
+      "explicacion": "C: correcta, manubrio firme e inclinarse un poco hacia atrás. A: la postura al frenar sí afecta el resultado, no es indiferente. B: inclinarse hacia adelante encima del tanque no es la postura recomendada para frenar fuerte.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 98"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-113",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-frenos-abs-cbs",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿De qué tipo de seguridad es el ABS?",
+    "opciones": {
+      "A": "No se clasifica en ningún tipo de seguridad.",
+      "B": "Pasiva: reduce las lesiones cuando ya hay un choque.",
+      "C": "Activa: ayuda a evitar el choque."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "El ABS es seguridad activa: ayuda a evitar el choque.",
+      "explicacion": "C: correcta, activa porque ayuda a evitar el choque. A: el ABS sí se clasifica, como seguridad activa. B: reducir lesiones durante el choque es la definición de seguridad pasiva, no la función del ABS.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 66"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-114",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-frenos-abs-cbs",
+    "tipo": "conocimiento",
+    "situacion": "Una moto se moja los frenos al pasar por una calle inundada.",
+    "enunciado": "¿Qué debe hacer el conductor?",
+    "opciones": {
+      "A": "Apagar la moto y esperar a que se seque solo.",
+      "B": "Seguir manejando normal, el agua no afecta el freno.",
+      "C": "Frenar varias veces en un tramo plano."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "Si se mojan los frenos, hay que frenar varias veces con fuerza, en un tramo plano, verificando que nadie venga detrás.",
+      "explicacion": "C: correcta, frenar varias veces en un tramo plano para secar el sistema. A: apagar y esperar no seca los frenos, que necesitan el roce de frenar. B: el agua entre las piezas de freno sí reduce su eficacia mientras no se seque.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 68"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-115",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-luces-y-visibilidad",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Cuándo debe la moto tener las luces delanteras y traseras encendidas?",
+    "opciones": {
+      "A": "Solo cuando llueve.",
+      "B": "Solo de 18:00 a 6:00, como los demás vehículos.",
+      "C": "Todo el tiempo, de día y de noche."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "La moto debe tener las luces encendidas todo el tiempo que circule por vías públicas, de día y de noche.",
+      "explicacion": "C: correcta, todo el tiempo, de día y de noche. A: no es solo cuando llueve, es siempre. B: ese horario es para los demás vehículos, no para la moto, que las lleva siempre encendidas.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 96, numeral 4"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-116",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-luces-y-visibilidad",
+    "tipo": "conocimiento",
+    "situacion": "Un motociclista circula dentro del perímetro urbano, de noche.",
+    "enunciado": "¿Qué luz debe usar?",
+    "opciones": {
+      "A": "Las dos luces, alta y media, al mismo tiempo.",
+      "B": "La luz alta siempre.",
+      "C": "La luz media (baja)."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "Dentro del perímetro urbano se usa la luz media (baja); la alta solo se usa fuera de la ciudad, con ciertas excepciones.",
+      "explicacion": "C: correcta, luz media dentro del perímetro urbano. A: usar las dos luces a la vez no es la regla, y la alta en ciudad puede encandilar a otros. B: la luz alta siempre en la ciudad encandilaría a los demás conductores.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 86"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-117",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-luces-y-visibilidad",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿De qué color se recomienda que sean las direccionales de un vehículo?",
+    "opciones": {
+      "A": "Azul, para que resalten más de noche.",
+      "B": "Rojo, igual que las luces de freno.",
+      "C": "Amarillo o ámbar, no rojo."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "Las direccionales deben ser amarillas o ámbar, para no confundirse con las luces de freno (rojas).",
+      "explicacion": "C: correcta, amarillo o ámbar, distinto del rojo de freno. A: el azul no es el color recomendado para direccionales. B: el rojo se confundiría con la luz de freno, que es justamente el problema que se evita con el ámbar.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 70"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-118",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-luces-y-visibilidad",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Para qué está permitido usar el pito (la bocina) del vehículo?",
+    "opciones": {
+      "A": "Para saludar a un conocido en la calle.",
+      "B": "Para expresar molestia con otro conductor.",
+      "C": "Para prevenir accidentes y en emergencias."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "El pito solo se usa para prevenir accidentes y en emergencias.",
+      "explicacion": "C: correcta, prevenir accidentes y emergencias. A: saludar no es un uso correcto del pito. B: expresar molestia tampoco es un uso permitido; puede generar más conflicto en la vía.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 104"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-119",
+    "version": 5,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-luces-y-visibilidad",
+    "tipo": "conocimiento",
+    "situacion": "Un motociclista circula de día con las luces apagadas, aunque funcionan bien, y por eso le hacen un comparendo.",
+    "enunciado": "¿Cuál es el código específico que suele usar el agente para la moto sin las luces encendidas?",
+    "opciones": {
+      "A": "B.1, no llevar la licencia.",
+      "B": "D.8, por una luz dañada.",
+      "C": "C.24, literal específico de moto."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "La resolución compilatoria desglosa la C.24 en literales, y hay uno exacto para la moto que no lleva las luces ENCENDIDAS, como en este caso; la D.8 es otra cosa: es para cuando alguna luz está DAÑADA (con inmovilización si fallan dos o más).",
+      "explicacion": "C: correcta, es el literal específico para la moto sin las luces encendidas. A: la B.1 es por no llevar la licencia consigo, otra conducta distinta. B: la D.8 aplica cuando alguna luz está dañada, no cuando simplemente está apagada estando buena.",
+      "fuentes": [
+        {
+          "doc": "res-45295",
+          "ref": "art. 8.5.1, C.24 literal d"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 3
+  },
+  {
+    "id": "VEH-120",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-luces-y-visibilidad",
+    "tipo": "conocimiento",
+    "situacion": "Un motociclista no lleva la prenda reflectiva a las 19:00.",
+    "enunciado": "¿Qué consecuencia tiene, respecto al vehículo?",
+    "opciones": {
+      "A": "No hay ninguna sanción por esto.",
+      "B": "La moto se inmoviliza igual que por no llevar casco.",
+      "C": "Hay multa, pero no inmovilización por esto."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "No llevar la prenda reflectiva tiene multa, pero no inmoviliza la moto; la inmovilización es por no llevar casco.",
+      "explicacion": "C: correcta, hay multa pero no inmovilización por falta de prenda reflectiva. A: sí hay una sanción, no queda sin consecuencia. B: la inmovilización es específicamente por no llevar casco, no por la prenda reflectiva.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 94"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-121",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-luces-y-visibilidad",
+    "tipo": "conocimiento",
+    "situacion": "De noche, un motociclista va detrás de otro vehículo con las luces altas encendidas.",
+    "enunciado": "¿A qué distancia aproximada debe cambiar a luces medias?",
+    "opciones": {
+      "A": "No es necesario cambiar si va detrás, solo si viene de frente.",
+      "B": "A 500 metros.",
+      "C": "Entre 70 y 90 metros, más o menos una cuadra."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "Si se va detrás de otro vehículo, se cambia a luz media a unos 70 a 90 metros (una cuadra, más o menos).",
+      "explicacion": "C: correcta, 70 a 90 metros, una cuadra más o menos. A: si va detrás de otro vehículo sí debe cambiar a media para no encandilarlo por el espejo. B: 500 metros es mucho más de la distancia que recomienda el manual.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 25"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-122",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-luces-y-visibilidad",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Qué dice el artículo 96 sobre el uso de los espejos en la moto?",
+    "opciones": {
+      "A": "Son opcionales si la moto tiene buena visibilidad trasera.",
+      "B": "Solo son obligatorios en carretera.",
+      "C": "Se usan en todo momento, no solo al cambiar de carril."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "Los espejos retrovisores de la moto se usan en todo momento.",
+      "explicacion": "C: correcta, en todo momento, no solo al cambiar de carril. A: no son opcionales, el artículo 96 los hace obligatorios siempre. B: la obligación no se limita a la carretera, aplica también en ciudad.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 96, numeral 3"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-123",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-luces-y-visibilidad",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Por qué la moto necesita luces siempre encendidas, según el manual?",
+    "opciones": {
+      "A": "Porque lo exige el fabricante, no la ley.",
+      "B": "Porque así ahorra batería.",
+      "C": "Porque es angosta y le cuesta ser vista."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "La moto es un vehículo lineal (angosto) y necesita aumentar su visibilidad; por eso las luces van siempre encendidas.",
+      "explicacion": "C: correcta, por ser angosta y costarle ser vista. A: la exigencia viene de la ley (art. 96), no solo del fabricante. B: ahorrar batería no es la razón que da el manual; la razón es la visibilidad.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 74"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-124",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-luces-y-visibilidad",
+    "tipo": "conocimiento",
+    "situacion": "Un motociclista no lleva objetos que estorben, pero sí lleva luces delanteras limpias, funcionando y alineadas.",
+    "enunciado": "¿Qué debe revisar también antes de salir, según el manual, para una buena visibilidad?",
+    "opciones": {
+      "A": "Que el escape tenga resonador.",
+      "B": "Que el tanque esté lleno al máximo.",
+      "C": "Que el stop y las direccionales funcionen."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "Antes de salir se revisa que el faro, el stop y las direccionales funcionen y estén limpios.",
+      "explicacion": "C: correcta, revisar que el stop y las direccionales funcionen y estén limpios. A: el resonador en el escape está prohibido, no es algo que se deba revisar como positivo. B: el nivel de combustible no es parte de la revisión de visibilidad con las luces.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 74"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-125",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-tecnicas-y-maniobras",
+    "tipo": "conocimiento",
+    "situacion": "Un motociclista va a adelantar a un carro en una vía de dos carriles.",
+    "enunciado": "¿Por dónde debe hacerlo?",
+    "opciones": {
+      "A": "Por cualquier lado, según el espacio disponible.",
+      "B": "Por la derecha, aprovechando el espacio libre.",
+      "C": "Por la izquierda, usando el carril libre."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "La moto adelanta siempre por la izquierda, usando el carril libre.",
+      "explicacion": "C: correcta, por la izquierda, en el carril libre. A: no es cualquier lado; la ley exige adelantar por la izquierda. B: adelantar por la derecha está prohibido, puede sorprender a quien no lo espera por ese lado.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 96"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-126",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-tecnicas-y-maniobras",
+    "tipo": "conocimiento",
+    "situacion": "Un carro va a adelantar a un motociclista.",
+    "enunciado": "¿Qué debe hacer el motociclista?",
+    "opciones": {
+      "A": "Cambiar de carril bruscamente para estorbar el adelantamiento.",
+      "B": "Acelerar para que no lo adelanten.",
+      "C": "Colaborar y no aumentar la velocidad."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "Si a un motociclista lo van a adelantar, debe colaborar y no aumentar la velocidad.",
+      "explicacion": "A: cambiar de carril bruscamente puede causar un choque con quien adelanta. B: acelerar para no ser adelantado aumenta el riesgo en vez de facilitar la maniobra. C: correcta, lo recomendado es colaborar con quien adelanta y no aumentar la velocidad para facilitarle la maniobra.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 96"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-127",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-tecnicas-y-maniobras",
+    "tipo": "conocimiento",
+    "situacion": "Un motociclista necesita bajar de cambio para reducir la velocidad.",
+    "enunciado": "¿Qué pasa si lo hace muy rápido?",
+    "opciones": {
+      "A": "No pasa nada distinto a bajar el cambio despacio.",
+      "B": "El motor se apaga de inmediato, sin ningún otro efecto.",
+      "C": "La moto se sacude y la rueda trasera puede patinar."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "Bajar de cambio muy rápido hace que la moto se sacude y la rueda trasera pueda patinar.",
+      "explicacion": "C: correcta, la moto se sacude y puede patinar. A: sí pasa algo distinto, el riesgo de patinar es real al bajar muy rápido. B: el motor no se apaga de inmediato solo por bajar rápido de cambio.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 97"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-128",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-tecnicas-y-maniobras",
+    "tipo": "conocimiento",
+    "situacion": "Un motociclista va en medio de un giro y quiere cambiar de velocidad de forma brusca.",
+    "enunciado": "¿Es correcto hacerlo así?",
+    "opciones": {
+      "A": "Sí, es la única forma de cambiar en una curva.",
+      "B": "Sí, cambiar en medio del giro siempre es seguro si se hace rápido.",
+      "C": "No: puede trabar la rueda trasera; se cambia antes de la curva."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "No se debe cambiar en medio de un giro de forma brusca; el cambio se hace antes de la curva.",
+      "explicacion": "C: correcta, un cambio brusco en el giro puede trabar o patinar la rueda trasera. A: no es la única forma; lo correcto es cambiar antes de la curva, no en medio del giro. B: cambiar rápido en medio del giro no elimina el riesgo de desestabilizar la rueda trasera.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 97"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-129",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-tecnicas-y-maniobras",
+    "tipo": "conocimiento",
+    "situacion": "Un motociclista va a arrancar en una subida.",
+    "enunciado": "¿Con qué freno sostiene la moto mientras enciende el motor y mete primera?",
+    "opciones": {
+      "A": "Sin ningún freno, solo con el pie en el suelo.",
+      "B": "Con el freno trasero.",
+      "C": "Con el freno delantero."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "Para arrancar en una subida, primero se sostiene la moto con el freno delantero mientras se enciende el motor y se mete primera.",
+      "explicacion": "C: correcta, el delantero sostiene la moto en ese primer paso. A: sin ningún freno la moto puede irse hacia atrás en la subida. B: el trasero se usa después, cuando ya se suelta el delantero para manejar el acelerador.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 97"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-130",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-tecnicas-y-maniobras",
+    "tipo": "conocimiento",
+    "situacion": "Al arrancar en una subida, un motociclista suelta el embrague de golpe.",
+    "enunciado": "¿Qué puede pasar?",
+    "opciones": {
+      "A": "La moto avanza más rápido y de forma más segura.",
+      "B": "Nada, soltar de golpe siempre es más eficiente.",
+      "C": "La rueda delantera se puede levantar y el motor se puede apagar."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "Soltar el embrague de golpe puede levantar la rueda delantera o apagar el motor; se suelta poco a poco.",
+      "explicacion": "C: correcta, puede levantar la rueda delantera o apagar el motor. A: soltar de golpe no da más velocidad ni seguridad, al contrario, puede descontrolar la moto. B: soltar de golpe no es más eficiente, es justo lo que causa el problema descrito.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 98"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-131",
+    "version": 5,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-tecnicas-y-maniobras",
+    "tipo": "conocimiento",
+    "situacion": "Un motociclista se acerca a una curva y no sabe qué tan cerrada es.",
+    "enunciado": "¿Qué punto de referencia le ayuda a calcular la forma de la curva?",
+    "opciones": {
+      "A": "La señal preventiva que anuncia la curva.",
+      "B": "El color del pavimento.",
+      "C": "El punto de fuga de la vía."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "El punto de fuga, donde se juntan las líneas de la vía, indica la forma de la curva y a qué velocidad entrar.",
+      "explicacion": "C: correcta, el punto de fuga indica la forma de la curva. A: la señal preventiva avisa que viene una curva, pero no dice qué tan cerrada es. B: el color del pavimento no da información sobre qué tan cerrada es la curva.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 99"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-132",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-tecnicas-y-maniobras",
+    "tipo": "conocimiento",
+    "situacion": "Una moto entra a una curva. La fuerza centrífuga la empuja hacia afuera de la curva.",
+    "enunciado": "¿Cómo se contrarresta esa fuerza?",
+    "opciones": {
+      "A": "Soltando el manubrio para que la moto se estabilice sola.",
+      "B": "Acelerando al máximo dentro de la curva.",
+      "C": "Reduciendo la velocidad antes e inclinando la moto."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "La fuerza centrífuga se contrarresta reduciendo antes de la curva e inclinando la moto.",
+      "explicacion": "C: correcta, reducir antes e inclinar la moto. A: soltar el manubrio no estabiliza la moto, la deja sin control de dirección. B: acelerar al máximo dentro de la curva aumenta la fuerza que empuja hacia afuera, el efecto contrario al que se busca.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 99"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-133",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-tecnicas-y-maniobras",
+    "tipo": "conocimiento",
+    "situacion": "Un viento fuerte de lado empieza a mover la moto fuera de su carril.",
+    "enunciado": "¿Qué debe hacer el motociclista?",
+    "opciones": {
+      "A": "Soltar una mano del manubrio para protegerse la cara del viento.",
+      "B": "Acelerar para que el viento no lo afecte.",
+      "C": "Reducir la velocidad y sujetar el manubrio con firmeza."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "Ante viento fuerte de lado, se reduce la velocidad, se sujeta el manubrio con firmeza y se corrige con giros suaves.",
+      "explicacion": "C: correcta, reducir velocidad y sujetar con firmeza. A: soltar una mano reduce el control justo cuando más se necesita, por el viento. B: acelerar no contrarresta el viento lateral, aumenta el riesgo de perder el control.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 26"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-134",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-tecnicas-y-maniobras",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Qué es el \"carreteo\", una de las maniobras que debe dominar un conductor A1 o A2?",
+    "opciones": {
+      "A": "Cargar objetos pesados en el baúl de la moto.",
+      "B": "Conducir en carretera a velocidad máxima.",
+      "C": "Llevar la moto apagada, caminando a su lado."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "El carreteo es llevar la moto apagada, caminando a su lado (sin ir montado), sin dejarla caer.",
+      "explicacion": "C: correcta, llevar la moto apagada caminando a su lado. A: cargar objetos en el baúl no es una maniobra de evaluación para la licencia. B: conducir a velocidad máxima en carretera no es la maniobra llamada \"carreteo\".",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 104"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-135",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-tecnicas-y-maniobras",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "En la maniobra de \"franja angosta\", ¿cuáles son el ancho máximo y el largo mínimo que debe recorrer el conductor sin salirse?",
+    "opciones": {
+      "A": "Máximo 50 cm de ancho y mínimo 2 metros de largo.",
+      "B": "Máximo 1 metro de ancho y mínimo 10 metros de largo.",
+      "C": "Máximo 25 cm de ancho y mínimo 4 metros de largo."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "La franja angosta mide máximo 25 cm de ancho y mínimo 4 m de largo.",
+      "explicacion": "A: 50 cm de ancho y 2 m de largo son medidas mayores a las que exige esta maniobra específica de equilibrio. B: 1 metro de ancho y 10 metros de largo también son medidas mayores a las reales de esta prueba. C: correcta, la maniobra exige máximo 25 cm de ancho y mínimo 4 metros de largo.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 104"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-136",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-tecnicas-y-maniobras",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "En el eslalon lento, ¿a qué velocidad máxima se hace y cada cuánto están los obstáculos?",
+    "opciones": {
+      "A": "Máximo 60 km/h, obstáculos cada 10 metros.",
+      "B": "Mínimo 30 km/h, obstáculos cada 7 metros.",
+      "C": "Máximo 30 km/h, obstáculos cada 3,75 metros."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "El eslalon lento se hace a máximo 30 km/h, con obstáculos cada 3,75 m, sin poner los pies en el suelo ni apagarse.",
+      "explicacion": "A: 60 km/h y obstáculos cada 10 metros no corresponden a ninguna de las dos maniobras de eslalon. B: describe el eslalon rápido (mínimo 30 km/h, obstáculos cada 7 metros), no el lento. C: correcta, el eslalon lento exige máximo 30 km/h y obstáculos cada 3,75 metros.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 104"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-137",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-tecnicas-y-maniobras",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "En el eslalon rápido, ¿a qué velocidad mínima se hace y cada cuánto están los obstáculos?",
+    "opciones": {
+      "A": "Mínimo 60 km/h, obstáculos cada 15 metros.",
+      "B": "Máximo 30 km/h, obstáculos cada 3,75 metros.",
+      "C": "Mínimo 30 km/h, obstáculos cada 7 metros."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "El eslalon rápido se hace a mínimo 30 km/h, con obstáculos cada 7 m, sin poner los pies en el suelo ni apagarse.",
+      "explicacion": "A: 60 km/h y obstáculos cada 15 metros no corresponden a ninguna de las dos maniobras de eslalon. B: describe el eslalon lento (máximo 30 km/h, obstáculos cada 3,75 metros), no el rápido. C: correcta, el eslalon rápido exige mínimo 30 km/h y obstáculos cada 7 metros.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 104"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-138",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-tecnicas-y-maniobras",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "En la maniobra de \"esquivar y frenar\", ¿cómo debe ser el frenado de emergencia después de sortear el obstáculo?",
+    "opciones": {
+      "A": "Solo con el freno trasero.",
+      "B": "Solo con el freno delantero.",
+      "C": "Con los dos frenos."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "En la maniobra de esquivar y frenar, el frenado de emergencia se hace con los dos frenos.",
+      "explicacion": "A: solo el trasero no da la máxima capacidad de frenado que exige una emergencia. B: solo el delantero deja sin el apoyo del trasero en un frenado de emergencia. C: correcta, con los dos frenos a la vez se logra la máxima capacidad de frenado para una parada de emergencia.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 104"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-139",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-tecnicas-y-maniobras",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "Entre las maniobras que debe dominar un conductor A1 o A2, ¿cuál evalúa la respuesta del motociclista ante el PARE, el semáforo y el cruce peatonal?",
+    "opciones": {
+      "A": "Los ochos.",
+      "B": "El carreteo.",
+      "C": "La de señales."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "La maniobra de señales evalúa la respuesta del motociclista a las señales verticales y horizontales, sobre todo el PARE, el semáforo y el cruce peatonal.",
+      "explicacion": "C: correcta, la maniobra de señales evalúa PARE, semáforo y cruce peatonal. A: los ochos evalúan el equilibrio en giros, no la respuesta a señales. B: el carreteo evalúa llevar la moto apagada, no la respuesta a señales.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 104"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-140",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-tecnicas-y-maniobras",
+    "tipo": "conocimiento",
+    "situacion": "Ante un obstáculo repentino en la vía, un motociclista se queda mirándolo fijamente, sin dejar de verlo.",
+    "enunciado": "¿Qué consecuencia puede tener esto?",
+    "opciones": {
+      "A": "Que la moto se detenga sola de forma automática.",
+      "B": "Ninguna, mirar el obstáculo ayuda a esquivarlo mejor.",
+      "C": "Que termine chocando, porque va hacia donde mira."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "\"La moto va hacia donde mira el motociclista\": mirar fijamente el obstáculo puede hacer que termine chocando contra él; hay que mirar la escapatoria.",
+      "explicacion": "C: correcta, la moto va hacia donde mira el motociclista, por eso mirar el obstáculo puede llevar a chocarlo. A: la moto no se detiene sola, sigue su curso si no se actúa sobre los controles. B: mirar fijamente el obstáculo no ayuda a esquivarlo, aumenta el riesgo de ir hacia él.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 100"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-141",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-acompanante",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Por qué lado de la moto se sube y se baja el acompañante?",
+    "opciones": {
+      "A": "Por cualquier lado, no hay una regla fija.",
+      "B": "Por el lado derecho, donde está el acelerador.",
+      "C": "Por el lado izquierdo, para no quemarse con el escape."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "El acompañante sube y baja por el lado izquierdo, para no quemarse con el escape.",
+      "explicacion": "C: correcta, por la izquierda, lejos del escape caliente. A: no es cualquier lado; hay una razón concreta (el escape) para usar la izquierda. B: el lado derecho es justo donde está el escape, con riesgo de quemadura.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 101"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-142",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-acompanante",
+    "tipo": "conocimiento",
+    "situacion": "Un acompañante va a subir a la moto.",
+    "enunciado": "¿Qué debe hacer el conductor mientras tanto?",
+    "opciones": {
+      "A": "Bajarse él también de la moto.",
+      "B": "Acelerar un poco para ayudar a subir.",
+      "C": "Motor encendido y freno delantero puesto."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "Mientras el acompañante sube, el conductor mantiene el motor encendido, los dos pies en el suelo y el freno delantero apretado.",
+      "explicacion": "C: correcta, motor encendido, pies en el suelo y freno delantero apretado. A: si el conductor también se bajara, la moto quedaría sin ningún control mientras sube el acompañante. B: acelerar mientras sube el acompañante puede desestabilizar la moto en ese momento.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 101"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-143",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-acompanante",
+    "tipo": "conocimiento",
+    "situacion": "Un acompañante va en marcha, sujetándose de los hombros del conductor.",
+    "enunciado": "¿Es la forma correcta de sujetarse?",
+    "opciones": {
+      "A": "Sí, siempre que también se agarre del asiento.",
+      "B": "Sí, de los hombros es la forma más estable.",
+      "C": "No: abrazado a la cintura, nunca de los hombros."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "El acompañante se sujeta de la cintura del conductor; nunca de los hombros ni de los brazos, porque le estorba para maniobrar.",
+      "explicacion": "C: correcta, abrazado a la cintura, nunca de los hombros ni los brazos. A: agarrarse del asiento no reemplaza una sujeción segura a la cintura del conductor. B: sujetarse de los hombros le estorba al conductor para maniobrar, no es más estable.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 102"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-144",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-acompanante",
+    "tipo": "conocimiento",
+    "situacion": "Un conductor lleva un morral puesto entre él y su acompañante.",
+    "enunciado": "¿Es correcto llevarlo así?",
+    "opciones": {
+      "A": "Sí, siempre que el morral sea pequeño.",
+      "B": "Sí, es la forma más práctica de llevar equipaje.",
+      "C": "No: el morral lo lleva el acompañante, nunca entre los dos."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "El morral nunca va entre los dos: cambia la posición de ambos y puede dejar al acompañante casi por fuera del asiento.",
+      "explicacion": "C: correcta, el morral lo lleva el acompañante, nunca va entre los dos. A: incluso un morral pequeño entre los dos cambia la posición de ambos. B: no es la forma más práctica; cambia la posición y puede dejar al acompañante casi fuera del asiento.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 102"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-145",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-acompanante",
+    "tipo": "conocimiento",
+    "situacion": "El acompañante se recuesta sobre el baúl de la moto mientras va en marcha.",
+    "enunciado": "¿Es correcto?",
+    "opciones": {
+      "A": "Sí, siempre que el baúl sea resistente.",
+      "B": "Sí, el baúl está hecho para apoyarse.",
+      "C": "No: dificulta el manejo y es riesgoso."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "No se debe recostar en el baúl: dificulta el manejo y puede causar un siniestro.",
+      "explicacion": "C: correcta, dificulta el manejo y puede causar un siniestro. A: la resistencia del baúl no cambia que recostarse ahí afecte el manejo. B: el baúl no está hecho para apoyarse mientras se circula, es espacio de carga.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 102"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-146",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-acompanante",
+    "tipo": "conocimiento",
+    "situacion": "El acompañante de una moto va a cruzar un bache que no se puede esquivar.",
+    "enunciado": "¿Qué debe hacer?",
+    "opciones": {
+      "A": "Agarrarse del manubrio para ayudar a esquivarlo.",
+      "B": "Quedarse completamente rígido, sin moverse.",
+      "C": "Levantarse un poco para que la suspensión amortigüe."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "Ante un bache que no se puede esquivar, el acompañante se levanta un poco del asiento (5 a 10 cm) para que la suspensión amortigüe mejor.",
+      "explicacion": "C: correcta, levantarse 5 a 10 cm para que la suspensión amortigüe mejor. A: agarrarse del manubrio es tarea del conductor, no del acompañante, y lo estorbaría. B: quedarse rígido transmite todo el golpe del bache al cuerpo, en vez de amortiguarlo.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 103"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-147",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-acompanante",
+    "tipo": "conocimiento",
+    "situacion": "Un conductor lleva acompañante por primera vez en una vía con curvas y baches.",
+    "enunciado": "¿Qué debe cambiar en su manejo?",
+    "opciones": {
+      "A": "Ir más rápido para compensar el peso extra.",
+      "B": "Manejar exactamente igual que sin acompañante.",
+      "C": "Ir más despacio y dejar más distancia de seguridad."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "Con acompañante, la moto se vuelve más lenta: hay que ir más despacio, dejar más distancia y frenar con más anticipación.",
+      "explicacion": "C: correcta, más despacio, más distancia y frenar antes. A: ir más rápido no compensa el peso extra, lo empeora. B: manejar igual ignora que el peso adicional cambia la distancia de frenado y el equilibrio.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "págs. 102–103"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-148",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-acompanante",
+    "tipo": "conocimiento",
+    "situacion": "Un conductor y su acompañante quieren comunicarse mientras van en marcha.",
+    "enunciado": "¿Qué recomienda el manual?",
+    "opciones": {
+      "A": "Usar siempre audífonos con intercomunicador.",
+      "B": "Hablar en voz alta sin ningún límite, como si estuvieran en un carro.",
+      "C": "Acordar señas simples, sin conversar en marcha."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "Se recomienda acordar señas simples para comunicarse, pero no conversar mientras se maneja.",
+      "explicacion": "C: correcta, señas simples, sin conversar en marcha. A: los audífonos con intercomunicador no son la recomendación del manual para esto. B: hablar en voz alta sin límite distrae tanto como una conversación normal, algo que el manual no recomienda.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 103"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-149",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-acompanante",
+    "tipo": "conocimiento",
+    "situacion": "Durante un viaje largo en moto, el acompañante empieza a sentir mucho sueño.",
+    "enunciado": "¿Qué debe hacer la pareja conductor-acompañante?",
+    "opciones": {
+      "A": "Aumentar la velocidad para llegar más rápido.",
+      "B": "Seguir el viaje, porque solo el conductor necesita estar despierto.",
+      "C": "Detenerse: un microsueño de cualquiera de los dos puede ser catastrófico."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "Si cualquiera de los dos siente fatiga, deben detenerse: un microsueño de cualquiera puede ser catastrófico.",
+      "explicacion": "C: correcta, un microsueño de cualquiera puede ser catastrófico. A: aumentar la velocidad no resuelve la fatiga, aumenta el riesgo. B: la fatiga del acompañante también afecta la seguridad del viaje, no solo la del conductor.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 103"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-150",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-acompanante",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Cómo debe ir sentado el acompañante en la moto?",
+    "opciones": {
+      "A": "De lado, con las dos piernas hacia el mismo costado.",
+      "B": "Lo más atrás posible, con los pies colgando.",
+      "C": "Adelante, a horcajadas, con los pies en los reposapiés."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "El acompañante va lo más adelante posible sin invadir al conductor, a horcajadas, con los pies en los reposapiés.",
+      "explicacion": "C: correcta, adelante, sin invadir, a horcajadas, pies en los reposapiés. A: ir de lado con las dos piernas al mismo costado es inestable y peligroso. B: ir muy atrás con los pies colgando no da sujeción ni control.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "págs. 101–102"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-151",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-acompanante",
+    "tipo": "conocimiento",
+    "situacion": "Un acompañante quiere llevar una bufanda larga mientras va en la moto.",
+    "enunciado": "¿Qué riesgo tiene esto?",
+    "opciones": {
+      "A": "Solo que se ensucie con el viento.",
+      "B": "Ninguno, mientras no estorbe la visión del conductor.",
+      "C": "Que la bufanda se enrede en alguna pieza móvil de la moto."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "Hay que tener cuidado con que prendas sueltas como una bufanda no se enreden en las piezas móviles de la moto.",
+      "explicacion": "C: correcta, riesgo de enredarse en una pieza móvil de la moto. A: el riesgo no es solo que se ensucie, es que se enrede en una pieza en movimiento. B: sí hay un riesgo real, más allá de estorbar la visión del conductor.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 102"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-152",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-acompanante",
+    "tipo": "conocimiento",
+    "situacion": "Un acompañante va a bajar de la moto.",
+    "enunciado": "¿Qué debe hacer el conductor primero?",
+    "opciones": {
+      "A": "Soltar el manubrio para ayudar al acompañante a bajar.",
+      "B": "Acelerar un poco para estabilizar la moto.",
+      "C": "Desengranar la moto y apretar el freno delantero."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "Antes de que el acompañante baje, el conductor desengrana la moto y aprieta el freno delantero.",
+      "explicacion": "C: correcta, desengranar y apretar el freno delantero antes de que baje. A: soltar el manubrio para ayudar deja la moto sin control en ese momento. B: acelerar mientras alguien se baja puede desestabilizar la moto justo en ese momento.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 101"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "VEH-153",
+    "version": 4,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-acompanante",
+    "tipo": "conocimiento",
+    "situacion": "Un conductor va a arrancar bruscamente con su acompañante a bordo.",
+    "enunciado": "¿Qué debe hacer el acompañante en ese momento?",
+    "opciones": {
+      "A": "Pararse sobre los reposapiés.",
+      "B": "Soltarse del conductor para no estorbarlo.",
+      "C": "Agarrarse fuerte y apoyar firme los pies."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "Al arrancar o en terrenos difíciles, el acompañante se agarra fuerte y apoya firme los pies, porque una acelerada brusca lo puede tirar hacia atrás.",
+      "explicacion": "C: correcta, agarrarse fuerte y apoyar los pies ante una acelerada brusca. A: pararse sobre los reposapiés en ese momento es inestable y peligroso. B: soltarse del conductor justo al arrancar aumenta el riesgo de caerse hacia atrás.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 103"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "VEH-154",
+    "version": 3,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-acompanante",
+    "tipo": "conocimiento",
+    "situacion": "Al acompañante se le resbala el celular mientras va en marcha, y trata de atraparlo en el aire.",
+    "enunciado": "¿Qué riesgo tiene esa reacción?",
+    "opciones": {
+      "A": "Solo el riesgo de dañar el celular, nada relacionado con la moto.",
+      "B": "Ninguno, es un movimiento natural y seguro.",
+      "C": "Puede desequilibrar la moto."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "Si al acompañante se le resbala algo y trata de atraparlo, ese movimiento puede desequilibrar la moto.",
+      "explicacion": "C: correcta, el movimiento de atrapar algo puede desequilibrar la moto. A: el riesgo no es solo para el celular, es para la estabilidad de la moto. B: no es un movimiento seguro; cualquier movimiento brusco del acompañante puede afectar el equilibrio.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 102"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 2
+  }
+]

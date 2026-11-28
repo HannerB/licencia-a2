@@ -1,0 +1,2032 @@
+[
+  {
+    "id": "ACT-001",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "senalizacion.semaforos",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Si el semáforo está en amarillo y todavía me da tiempo, acelero para pasar antes de que se ponga en rojo.",
+    "conducta": "riesgosa",
+    "fundamento": {
+      "regla": "El amarillo es para atención, no para apurarse: no se debe acelerar ni iniciar la marcha, solo terminar de cruzar si ya se está en la intersección.",
+      "explicacion": "Es una conducta riesgosa: el artículo 118 dice que en amarillo no debe incrementarse la velocidad. Acelerar para \"ganarle\" al rojo aumenta el riesgo de choque en el cruce.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 118"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-002",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "senalizacion.prelacion-de-senales",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Si un agente de tránsito me hace señas para detenerme, pero el semáforo de mi carril está en verde, sigo de frente porque el semáforo manda.",
+    "conducta": "riesgosa",
+    "fundamento": {
+      "regla": "Las órdenes del agente de tránsito van antes que el semáforo: si se contradicen, obedece al agente.",
+      "explicacion": "Es riesgosa porque contradice el orden de prelación del artículo 111: el agente tiene prioridad sobre el semáforo. Ignorarlo puede causar un choque o una infracción.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 111"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-003",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "senalizacion.agentes-y-senales-manuales",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Antes de girar, uso la direccional con suficiente anticipación para que los demás sepan lo que voy a hacer.",
+    "conducta": "segura",
+    "fundamento": {
+      "regla": "Usar las direccionales con anticipación (30 metros en zona urbana, 60 en carretera) es obligatorio y evita que otros conductores se sorprendan.",
+      "explicacion": "Es una conducta segura: cumple el artículo 67 y reduce el riesgo de choques por maniobras inesperadas.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 67"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "ACT-004",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "normas.alcohol-y-sustancias",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Si me piden soplar el alcohosensor en un retén, lo hago sin problema porque no he bebido.",
+    "conducta": "segura",
+    "fundamento": {
+      "regla": "Colaborar con la prueba de alcoholemia cuando no se ha bebido no tiene ningún costo, y negarse trae la sanción más alta de la ley.",
+      "explicacion": "Es una conducta segura: evita la sanción del parágrafo 3 del artículo 152 (cancelación de la licencia, 1.440 SMDLV e inmovilización por 20 días hábiles) y demuestra responsabilidad.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 152, parágrafo 3"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "ACT-005",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "senalizacion.semaforos",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Me paso el semáforo en rojo si no veo ningún carro acercándose.",
+    "conducta": "riesgosa",
+    "fundamento": {
+      "regla": "El rojo siempre obliga a detenerse, sin importar si hay o no otros vehículos cerca: no es una decisión que dependa de \"parece que no viene nadie\".",
+      "explicacion": "Es una conducta riesgosa: pasarse el rojo porque \"no se ve nadie\" es causa frecuente de choques graves en cruces, y además es la infracción D.4 (30 SMDLV).",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 118"
+        },
+        {
+          "doc": "ley-769",
+          "ref": "art. 131, literal D.4"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "ACT-006",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "normas.alcohol-y-sustancias",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Antes de salir a una fiesta donde voy a beber, ya tengo claro quién maneja la moto de regreso: alguien que no toma.",
+    "conducta": "segura",
+    "fundamento": {
+      "regla": "Planear quién maneja de regreso antes de empezar a beber evita la tentación de manejar tomado al final de la noche.",
+      "explicacion": "Es una conducta segura: es justo la recomendación frente al alcohol, elegir un conductor que no bebe, en lugar de decidirlo ya con copas encima.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 38"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "ACT-007",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "senalizacion.semaforos",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Si el semáforo cambia a amarillo cuando ya estoy atravesando la intersección, freno en seco ahí mismo.",
+    "conducta": "riesgosa",
+    "fundamento": {
+      "regla": "Si ya estás dentro de la intersección cuando el semáforo cambia a amarillo, lo correcto es terminar de cruzar, no frenar de golpe en la mitad del cruce.",
+      "explicacion": "Es una conducta riesgosa: frenar en seco dentro de la intersección puede causar un choque por atrás o dejarte atravesado estorbando otros carriles.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 118"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-008",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "senalizacion.agentes-y-senales-manuales",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Si un agente me pide detenerme para una requisa de rutina, le hago caso aunque tenga prisa.",
+    "conducta": "segura",
+    "fundamento": {
+      "regla": "Las órdenes del agente de tránsito se obedecen siempre, incluso si interrumpen un plan o hacen perder tiempo.",
+      "explicacion": "Es una conducta segura: el agente tiene la máxima prelación entre las señales de tránsito; ignorarlo es una infracción (C.31) y puede ser peligroso.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 111"
+        },
+        {
+          "doc": "ley-769",
+          "ref": "art. 131, literal C.31"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "ACT-009",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "senalizacion.agentes-y-senales-manuales",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Activo la direccional justo en el instante en que ya estoy girando, no antes.",
+    "conducta": "riesgosa",
+    "fundamento": {
+      "regla": "La direccional avisa a los demás con anticipación (30 metros en ciudad, 60 en carretera), no en el mismo instante del giro.",
+      "explicacion": "Es una conducta riesgosa: activarla cuando ya se está girando no le da tiempo a los demás conductores de reaccionar, que es justo para lo que sirve la anticipación.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 67, parágrafo 1"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-010",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "normas.alcohol-y-sustancias",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Si he tomado un par de cervezas y veo un retén adelante, trato de esquivarlo para no tener que soplar el alcohosensor.",
+    "conducta": "riesgosa",
+    "fundamento": {
+      "regla": "Esquivar un retén para no soplar el alcohosensor no evita la sanción: puede terminar tratándose como darse a la fuga.",
+      "explicacion": "Es una conducta riesgosa: además del peligro de manejar con alcohol en el cuerpo, evadir el control puede equipararse a fuga, con cancelación de la licencia, 1.440 SMDLV e inmovilización del vehículo por 20 días hábiles.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 152, parágrafo 3"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-011",
+    "version": 2,
+    "nucleo": "actitudes",
+    "tema": "normas.comparendo-y-procedimiento",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Si no estoy de acuerdo con un comparendo, pido la audiencia y presento mis pruebas, en vez de discutir a los gritos con el agente.",
+    "conducta": "segura",
+    "fundamento": {
+      "regla": "Ante un comparendo con el que no se está de acuerdo, el camino es pedir la audiencia y presentar pruebas, dentro de los 5 días hábiles siguientes.",
+      "explicacion": "Es una conducta segura: es el procedimiento que da la ley para defenderse, sin necesidad de discutir con el agente en la vía.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 135"
+        },
+        {
+          "doc": "ley-769",
+          "ref": "art. 136"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-012",
+    "version": 2,
+    "nucleo": "actitudes",
+    "tema": "normas.comparendo-y-procedimiento",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Si un agente me pone un comparendo que me parece injusto, lo insulto ahí mismo para que lo borre.",
+    "conducta": "riesgosa",
+    "fundamento": {
+      "regla": "Insultar o agredir al agente no hace que el comparendo se borre; al contrario, puede traer más problemas.",
+      "explicacion": "Es una conducta riesgosa: la forma de cuestionar una infracción es la audiencia con pruebas, no la confrontación en el sitio.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 135"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "ACT-013",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "senalizacion.agentes-y-senales-manuales",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Cuando un peatón está cruzando por la cebra, me detengo y le hago una seña con la mano para que pase tranquilo.",
+    "conducta": "segura",
+    "fundamento": {
+      "regla": "Cuando un peatón cruza por una zona demarcada, el conductor debe detenerse y hacerle una señal con la mano para indicarle que puede pasar.",
+      "explicacion": "Es una conducta segura: respeta la prioridad del peatón y evita un atropello.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 67, parágrafo 2"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "ACT-014",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "senalizacion.agentes-y-senales-manuales",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Si un peatón va cruzando despacio por la cebra, acelero un poco para pasar antes de que termine.",
+    "conducta": "riesgosa",
+    "fundamento": {
+      "regla": "El peatón que ya está cruzando por la cebra tiene la prioridad; acelerar para \"ganarle\" el paso es justo lo contrario de lo que exige la ley.",
+      "explicacion": "Es una conducta riesgosa: puede causar un atropello, y además irrespeta la prelación del peatón sobre el vehículo.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 67, parágrafo 2"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "ACT-015",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "normas.alcohol-y-sustancias",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Si ya quedamos en que un amigo que no bebió me lleva en la moto, pero al final de la noche me siento bien, mejor manejo yo.",
+    "conducta": "riesgosa",
+    "fundamento": {
+      "regla": "Una vez se decide quién maneja porque no ha bebido, cambiar de opinión al final de la noche \"porque uno se siente bien\" es justo la trampa mental del alcohol.",
+      "explicacion": "Es una conducta riesgosa: sentirse bien no es lo mismo que estar en condiciones de manejar; el plan del conductor elegido sirve justamente para no decidirlo ya tomado.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 38"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-016",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "senalizacion.semaforos",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Aunque tenga prisa, siempre me detengo por completo cuando el semáforo está en rojo.",
+    "conducta": "segura",
+    "fundamento": {
+      "regla": "El rojo se obedece siempre, sin importar la prisa: no hay una excepción por tener afán.",
+      "explicacion": "Es una conducta segura: detenerse por completo en rojo, sin excepciones, es lo que exige la ley y evita un choque en el cruce.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 118"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "ACT-017",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "senalizacion.agentes-y-senales-manuales",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Cuando un agente está dirigiendo el tránsito a mano porque el semáforo no funciona, sigo sus señas en vez de guiarme por lo que hacían los carros antes.",
+    "conducta": "segura",
+    "fundamento": {
+      "regla": "Cuando un agente dirige el tránsito manualmente, sus señas reemplazan cualquier otra señal, incluido un semáforo dañado.",
+      "explicacion": "Es una conducta segura: el agente es la máxima autoridad entre las señales de tránsito, por encima incluso del semáforo.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 111"
+        },
+        {
+          "doc": "ley-769",
+          "ref": "art. 116"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "ACT-018",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "senalizacion.agentes-y-senales-manuales",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Si no estoy seguro de qué significa una seña del agente, sigo de frente en lugar de detenerme a confirmar.",
+    "conducta": "riesgosa",
+    "fundamento": {
+      "regla": "Ante la duda sobre una seña del agente, lo seguro es detenerse, no asumir y seguir.",
+      "explicacion": "Es una conducta riesgosa: exponerse a desobedecer sin querer una orden de pare, además de ser la infracción C.31.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 116"
+        },
+        {
+          "doc": "ley-769",
+          "ref": "art. 131, literal C.31"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "ACT-019",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "senalizacion.agentes-y-senales-manuales",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Cambio de carril sin mirar el espejo ni usar la direccional, porque conozco bien esa vía.",
+    "conducta": "riesgosa",
+    "fundamento": {
+      "regla": "Conocer la vía no reemplaza avisar la maniobra: los demás conductores no saben lo que vas a hacer.",
+      "explicacion": "Es una conducta riesgosa: es la infracción C.7 y aumenta el riesgo de un choque, sin importar qué tan bien se conozca la vía.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 67"
+        },
+        {
+          "doc": "ley-769",
+          "ref": "art. 131, literal C.7"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "ACT-020",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "senalizacion.agentes-y-senales-manuales",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Reviso el espejo y uso la direccional antes de cambiar de carril, aunque la vía esté casi vacía.",
+    "conducta": "segura",
+    "fundamento": {
+      "regla": "La anticipación con la direccional se usa siempre, no solo cuando hay mucho tráfico.",
+      "explicacion": "Es una conducta segura: cumple el artículo 67 y reduce el riesgo de un choque imprevisto.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 67"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "ACT-021",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "normas.velocidad",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Si no veo niños en una zona escolar, mantengo la velocidad normal de la vía en vez de bajar a 30 km/h.",
+    "conducta": "riesgosa",
+    "fundamento": {
+      "regla": "En zona escolar se baja a 30 km/h siempre, no solo cuando se ven niños en ese momento.",
+      "explicacion": "Es una conducta riesgosa: un niño puede salir de repente a la calzada; la reducción es preventiva, no depende de verlo primero.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 74"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-022",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "normas.velocidad",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Reduzco a 30 km/h en una zona escolar, aunque no vea ningún niño cruzando en ese momento.",
+    "conducta": "segura",
+    "fundamento": {
+      "regla": "En zona escolar se baja a 30 km/h siempre, sin esperar a ver si hay niños.",
+      "explicacion": "Es una conducta segura: cumple el artículo 74 y deja margen de reacción ante un niño que aparezca de repente.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 74"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-023",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "normas.velocidad",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Si la vía está vacía y no hay nadie vigilando, acelero por encima del límite porque de todas formas no me multan.",
+    "conducta": "riesgosa",
+    "fundamento": {
+      "regla": "El límite de velocidad se respeta siempre, no solo cuando hay riesgo de multa.",
+      "explicacion": "Es una conducta riesgosa: una vía vacía puede tener un cruce, un hueco o un animal que aparezca sin aviso; el límite no depende de que alguien vigile.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 106"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-024",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "normas.velocidad",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Respeto el límite de velocidad de cada vía, incluso cuando no hay ningún agente ni cámara cerca.",
+    "conducta": "segura",
+    "fundamento": {
+      "regla": "El límite de velocidad se cumple por seguridad, no por miedo a la multa.",
+      "explicacion": "Es una conducta segura: respetar el límite sin que haya vigilancia demuestra que la motivación es la seguridad, no evitar una sanción.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 106"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-025",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "normas.fatiga-y-distraccion",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Si el mensaje es corto, lo leo mientras maneja mi moto sosteniendo el celular con la mano.",
+    "conducta": "riesgosa",
+    "fundamento": {
+      "regla": "Usar el celular sostenido con la mano al conducir está prohibido, sin importar qué tan corto sea el mensaje.",
+      "explicacion": "Es una conducta riesgosa: cualquier distracción con el celular, aunque sea breve, es la infracción C.38 y recorre metros a ciegas.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 131, literal C.38"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-026",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "normas.fatiga-y-distraccion",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Dejo el celular guardado mientras conduzco, y solo lo uso con manos libres si es indispensable.",
+    "conducta": "segura",
+    "fundamento": {
+      "regla": "El celular solo se usa al conducir con un accesorio de manos libres.",
+      "explicacion": "Es una conducta segura: evita la distracción visual y manual que causa la mayoría de los choques por celular.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 131, literal C.38"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-027",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "normas.fatiga-y-distraccion",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Uso audífonos en los dos oídos mientras manejo la moto, para escuchar música con mejor calidad.",
+    "conducta": "riesgosa",
+    "fundamento": {
+      "regla": "El manual recomienda evitar los audífonos al conducir, sobre todo a los motociclistas.",
+      "explicacion": "Es una conducta riesgosa: los audífonos en los dos oídos bloquean el sonido del entorno, como sirenas o pitos, y disminuyen la atención.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 34"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-028",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "normas.fatiga-y-distraccion",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Evito los audífonos al manejar la moto, porque reducen mi atención al tráfico.",
+    "conducta": "segura",
+    "fundamento": {
+      "regla": "El manual recomienda evitar los audífonos al conducir, sobre todo a los motociclistas.",
+      "explicacion": "Es una conducta segura: mantiene la atención al entorno sonoro de la vía, clave para reaccionar a tiempo.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 34"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-029",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "normas.motociclistas",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Si el trayecto es de solo una cuadra, salgo sin el casco para no perder tiempo buscándolo.",
+    "conducta": "riesgosa",
+    "fundamento": {
+      "regla": "El casco es obligatorio en todo trayecto, sin importar qué tan corto sea.",
+      "explicacion": "Es una conducta riesgosa: la distancia no cambia el riesgo de una caída; no usar casco es la infracción C.24 e inmovilización de la moto.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 94, numeral 9"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-030",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "normas.motociclistas",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Me pongo el casco y lo abrocho bien incluso para un trayecto corto dentro del barrio.",
+    "conducta": "segura",
+    "fundamento": {
+      "regla": "El casco es obligatorio y debe ir bien abrochado en todo trayecto.",
+      "explicacion": "Es una conducta segura: protege la cabeza sin importar la distancia, que es justo donde muchos bajan la guardia.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 94, numeral 9"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-031",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "normas.motociclistas",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Uso el casco sin abrochar la correa, porque me queda más cómodo así.",
+    "conducta": "riesgosa",
+    "fundamento": {
+      "regla": "El casco se usa con la correa asegurada por debajo de la mandíbula, no suelta.",
+      "explicacion": "Es una conducta riesgosa: un casco sin abrochar se puede salir de la cabeza justo en el momento de una caída, cuando más se necesita.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 94, numeral 9"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-032",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "normas.motociclistas",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Reviso que la correa del casco quede ajustada antes de arrancar la moto.",
+    "conducta": "segura",
+    "fundamento": {
+      "regla": "El casco se usa con la correa asegurada por debajo de la mandíbula.",
+      "explicacion": "Es una conducta segura: un casco bien ajustado protege de verdad en un golpe, a diferencia de uno que se quita solo.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 94, numeral 9"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-033",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "normas.motociclistas",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Apago las luces de mi moto durante el día porque hay buena visibilidad y así ahorro batería.",
+    "conducta": "riesgosa",
+    "fundamento": {
+      "regla": "La moto lleva las luces encendidas todo el tiempo que circula, de día y de noche.",
+      "explicacion": "Es una conducta riesgosa: ser angosta hace que la moto sea más difícil de ver aunque haya sol; apagar las luces reduce esa visibilidad.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 96, numeral 4"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-034",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "normas.motociclistas",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Mantengo las luces de mi moto encendidas todo el tiempo que circulo, de día y de noche.",
+    "conducta": "segura",
+    "fundamento": {
+      "regla": "La moto lleva las luces encendidas todo el tiempo que circula.",
+      "explicacion": "Es una conducta segura: ayuda a que los demás conductores detecten la moto a tiempo, incluso con buena luz.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 96, numeral 4"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-035",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "normas.motociclistas",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "No llevo la prenda reflectiva de noche porque mi ropa ya es de colores claros.",
+    "conducta": "riesgosa",
+    "fundamento": {
+      "regla": "La prenda reflectiva es obligatoria de 18:00 a 6:00 y con poca visibilidad, sin excepción por el color de la ropa.",
+      "explicacion": "Es una conducta riesgosa: la ropa clara no refleja la luz de los faros como lo hace la prenda reflectiva; la ley no hace esa excepción.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 94, numeral 2"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-036",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "normas.motociclistas",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Uso la prenda reflectiva después de las 6 de la tarde, aunque mi ropa sea de colores claros.",
+    "conducta": "segura",
+    "fundamento": {
+      "regla": "La prenda reflectiva es obligatoria de 18:00 a 6:00 y con poca visibilidad.",
+      "explicacion": "Es una conducta segura: cumple la obligación sin depender del color de la ropa, que no reemplaza el material reflectivo.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 94, numeral 2"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-037",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "normas.alcohol-y-sustancias",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Si tomé un medicamento para la alergia que da sueño, igual manejo porque \"es solo una pastilla\".",
+    "conducta": "riesgosa",
+    "fundamento": {
+      "regla": "Algunos antihistamínicos convencionales pueden afectar la conducción como una tasa de alcohol de 0,5 a 0,8 g/l.",
+      "explicacion": "Es una conducta riesgosa: minimizar el efecto de una pastilla ignora que algunos medicamentos comunes afectan tanto los reflejos como el alcohol.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 41"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-038",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "normas.alcohol-y-sustancias",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Si un medicamento me puede dar sueño, evito manejar la moto mientras lo estoy tomando.",
+    "conducta": "segura",
+    "fundamento": {
+      "regla": "Algunos medicamentos convencionales afectan la conducción tanto como el alcohol.",
+      "explicacion": "Es una conducta segura: reconoce el riesgo real de ciertos medicamentos, en vez de subestimarlo por ser de venta libre.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 41"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-039",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "normas.alcohol-y-sustancias",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Si solo me tomé una cerveza acompañando la comida, manejo normal porque \"no me siento mal\".",
+    "conducta": "riesgosa",
+    "fundamento": {
+      "regla": "Con menos de 4 cervezas ya hay un deterioro importante de los reflejos, aunque la persona se sienta bien.",
+      "explicacion": "Es una conducta riesgosa: sentirse bien no significa estar en condiciones de manejar; es la trampa mental que menciona el manual.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 38"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-040",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "normas.alcohol-y-sustancias",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Nunca tomo alcohol si sé que voy a manejar la moto esa noche, ni siquiera un poco.",
+    "conducta": "segura",
+    "fundamento": {
+      "regla": "No hay un margen de alcohol permitido para conducir en Colombia; desde 20 mg ya hay sanción.",
+      "explicacion": "Es una conducta segura: elimina el riesgo desde la raíz, sin depender de calcular cuánto es \"poco\".",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 152, numeral 1"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-041",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "normas.fatiga-y-distraccion",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Si siento mucho sueño en un viaje largo, sigo manejando porque ya falta poco para llegar.",
+    "conducta": "riesgosa",
+    "fundamento": {
+      "regla": "Ante la fatiga, lo correcto es detenerse y descansar, no aguantar hasta llegar.",
+      "explicacion": "Es una conducta riesgosa: un microsueño puede durar pocos segundos y ser suficiente para salirse de la vía, sin importar cuánto falte.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 37"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-042",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "normas.fatiga-y-distraccion",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Si siento sueño en un viaje largo, me detengo en un lugar seguro a descansar antes de seguir.",
+    "conducta": "segura",
+    "fundamento": {
+      "regla": "Ante la fatiga, lo correcto es detenerse en un lugar seguro y descansar.",
+      "explicacion": "Es una conducta segura: prevenir el microsueño deteniéndose a tiempo es justo lo que recomienda el manual.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 37"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-043",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "normas.fatiga-y-distraccion",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "En un viaje de más de 2 horas, no paro en ningún momento para no perder tiempo.",
+    "conducta": "riesgosa",
+    "fundamento": {
+      "regla": "En trayectos de más de 2 horas o 200 km se recomiendan pausas activas de al menos 15 minutos.",
+      "explicacion": "Es una conducta riesgosa: no hacer ninguna pausa en un trayecto largo aumenta la fatiga acumulada y el riesgo de un microsueño.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 37"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-044",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "normas.fatiga-y-distraccion",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "En un viaje largo, hago una pausa de al menos 15 minutos cada par de horas.",
+    "conducta": "segura",
+    "fundamento": {
+      "regla": "En trayectos de más de 2 horas o 200 km se recomiendan pausas activas de al menos 15 minutos.",
+      "explicacion": "Es una conducta segura: sigue la recomendación del manual para prevenir la fatiga antes de que aparezca.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 37"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-045",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "movilidad.actores-vulnerables",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Si un adulto mayor cruza despacio por la cebra, le pito para que apure el paso.",
+    "conducta": "riesgosa",
+    "fundamento": {
+      "regla": "Los adultos mayores tardan más en cruzar y hay que darles ese tiempo, sin presionarlos.",
+      "explicacion": "Es una conducta riesgosa: pitarle a alguien que cruza despacio puede asustarlo y hacerlo tropezar, justo lo que se debe evitar con un actor vulnerable.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 49"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-046",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "movilidad.actores-vulnerables",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Si un adulto mayor cruza despacio por la cebra, espero con paciencia a que termine de cruzar.",
+    "conducta": "segura",
+    "fundamento": {
+      "regla": "Los adultos mayores son el grupo de peatones más afectado y necesitan más tiempo para cruzar.",
+      "explicacion": "Es una conducta segura: respeta el tiempo que necesita un actor vulnerable, sin presionarlo ni arriesgarlo.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 49"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-047",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "movilidad.actores-vulnerables",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Si un ciclista va despacio adelante, lo adelanto pegado a él para no perder tiempo.",
+    "conducta": "riesgosa",
+    "fundamento": {
+      "regla": "Al adelantar a un ciclista hay que dejar mínimo 1,5 metros de distancia lateral.",
+      "explicacion": "Es una conducta riesgosa: pasar pegado a un ciclista puede tumbarlo con cualquier movimiento inesperado de la moto o del ciclista.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 60, parágrafo 3"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-048",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "movilidad.actores-vulnerables",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Al adelantar a un ciclista, le dejo al menos 1,5 metros de distancia lateral.",
+    "conducta": "segura",
+    "fundamento": {
+      "regla": "Al adelantar a un ciclista hay que dejar mínimo 1,5 metros de distancia lateral.",
+      "explicacion": "Es una conducta segura: cumple la distancia que exige la ley y reduce el riesgo de golpear al ciclista.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 60, parágrafo 3"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-049",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "normas.motociclistas",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "En un trancón, zigzagueo entre los carros porque mi moto cabe por los espacios.",
+    "conducta": "riesgosa",
+    "fundamento": {
+      "regla": "La moto debe ocupar un carril como cualquier vehículo, sin zigzaguear entre los carros.",
+      "explicacion": "Es una conducta riesgosa: un carro puede cambiar de carril sin ver a la moto en ese espacio estrecho y causar un choque.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 96, numeral 1"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-050",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "normas.motociclistas",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "En un trancón, ocupo mi carril como cualquier vehículo, sin zigzaguear entre los carros.",
+    "conducta": "segura",
+    "fundamento": {
+      "regla": "La moto debe ocupar un carril como cualquier vehículo, sin zigzaguear entre los carros.",
+      "explicacion": "Es una conducta segura: mantiene a la moto visible y predecible para los demás conductores.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 96, numeral 1"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-051",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "normas.motociclistas",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Si el carro de adelante va lento, lo adelanto por la derecha porque ahí veo espacio libre.",
+    "conducta": "riesgosa",
+    "fundamento": {
+      "regla": "La moto debe adelantar por el carril libre a la izquierda, nunca por la derecha ni entre vehículos.",
+      "explicacion": "Es una conducta riesgosa: adelantar por la derecha sorprende a quien no espera que lo pasen por ese lado, sobre todo si va a girar.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 94"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-052",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "normas.motociclistas",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Para adelantar, uso siempre el carril de la izquierda, nunca paso por la derecha ni entre vehículos.",
+    "conducta": "segura",
+    "fundamento": {
+      "regla": "La moto debe adelantar por el carril libre a la izquierda, nunca por la derecha ni entre vehículos.",
+      "explicacion": "Es una conducta segura: cumple la forma correcta de adelantar que exige la ley para la moto.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 94"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-053",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "vehiculo.moto-acompanante",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Dejo que mi acompañante suba a la moto sin casco porque el trayecto es corto.",
+    "conducta": "riesgosa",
+    "fundamento": {
+      "regla": "El casco es obligatorio para el conductor y el acompañante, sin importar la distancia del trayecto.",
+      "explicacion": "Es una conducta riesgosa: un trayecto corto puede terminar en una caída igual que uno largo; la ley no hace esa excepción.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 94, numeral 9"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-054",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "vehiculo.moto-acompanante",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Exijo que mi acompañante lleve siempre su casco puesto, sin importar qué tan corto sea el trayecto.",
+    "conducta": "segura",
+    "fundamento": {
+      "regla": "El casco es obligatorio para el conductor y el acompañante en cualquier trayecto.",
+      "explicacion": "Es una conducta segura: protege a la otra persona que depende de las decisiones del conductor.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 94, numeral 9"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-055",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "vehiculo.moto-acompanante",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Llevo un morral pesado colgado entre mi acompañante y yo para que no se me resbale.",
+    "conducta": "riesgosa",
+    "fundamento": {
+      "regla": "El morral lo lleva puesto el acompañante; nunca debe ir entre los dos.",
+      "explicacion": "Es una conducta riesgosa: un objeto entre los dos cambia la posición de ambos y puede desequilibrar la moto en una maniobra.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "págs. 101–103"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-056",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "vehiculo.moto-acompanante",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Si llevo acompañante, el morral lo lleva puesto él, nunca entre los dos.",
+    "conducta": "segura",
+    "fundamento": {
+      "regla": "El morral lo lleva puesto el acompañante; nunca debe ir entre los dos.",
+      "explicacion": "Es una conducta segura: mantiene la postura correcta de ambos y no afecta el equilibrio de la moto.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "págs. 101–103"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-057",
+    "version": 2,
+    "nucleo": "actitudes",
+    "tema": "normas.estacionamiento-y-lugares-exclusivos",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Subo la moto al andén para estacionarla, porque así no estorbo el tráfico de la calle.",
+    "conducta": "riesgosa",
+    "fundamento": {
+      "regla": "Estacionar sobre el andén, invadiendo el espacio de los peatones, es la infracción C.2, de 15 SMDLV (art. 76, numeral 1).",
+      "explicacion": "Es una conducta riesgosa: invade el espacio de los peatones, a quienes el andén pertenece por completo, y es la infracción C.2, de 15 SMDLV.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 76, numeral 1"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-058",
+    "version": 2,
+    "nucleo": "actitudes",
+    "tema": "normas.estacionamiento-y-lugares-exclusivos",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Busco un lugar permitido en la calzada para estacionar la moto, sin subirla al andén.",
+    "conducta": "segura",
+    "fundamento": {
+      "regla": "El andén es exclusivo de los peatones; estacionar ahí es la infracción C.2, de 15 SMDLV (art. 76, numeral 1).",
+      "explicacion": "Es una conducta segura: respeta el espacio peatonal y evita la infracción C.2.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 76, numeral 1"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-059",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "normas.estacionamiento-y-lugares-exclusivos",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Me meto por la ciclorruta con la moto para evitar el tráfico, solo por un tramo corto.",
+    "conducta": "riesgosa",
+    "fundamento": {
+      "regla": "Las motos tienen prohibido circular por ciclorrutas y ciclovías; si lo hacen, la moto se inmoviliza.",
+      "explicacion": "Es una conducta riesgosa: aunque sea un tramo corto, invade un espacio exclusivo de los ciclistas y la moto queda inmovilizada.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 68, parágrafo 2"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-060",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "normas.comportamiento-y-prelacion",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Si una ambulancia viene detrás con la sirena encendida, sigo igual porque voy a mi ritmo.",
+    "conducta": "riesgosa",
+    "fundamento": {
+      "regla": "Ante un vehículo de emergencia hay que orillarse a la derecha y detenerse para dejarlo pasar.",
+      "explicacion": "Es una conducta riesgosa: no cederle el paso a una ambulancia es la infracción D.9 y puede costarle la vida a quien va dentro.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 64"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-061",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "normas.comportamiento-y-prelacion",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Si una ambulancia viene detrás con la sirena encendida, me orillo y me detengo para dejarla pasar.",
+    "conducta": "segura",
+    "fundamento": {
+      "regla": "Ante un vehículo de emergencia hay que orillarse a la derecha y detenerse.",
+      "explicacion": "Es una conducta segura: cumple la obligación legal y puede ayudar a salvar una vida al no retrasar la ambulancia.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 64"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-062",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "normas.comportamiento-y-prelacion",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Acelero para ganarle el paso a un vehículo de emergencia antes de orillarme.",
+    "conducta": "riesgosa",
+    "fundamento": {
+      "regla": "Ante un vehículo de emergencia hay que orillarse de inmediato, no acelerar antes de hacerlo.",
+      "explicacion": "Es una conducta riesgosa: acelerar justo antes de orillarse retrasa el paso de la ambulancia y aumenta el riesgo de un choque con ella.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 64"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-063",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "senalizacion.agentes-y-senales-manuales",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "No uso ninguna señal con el brazo cuando mi direccional está dañada, sigo manejando igual.",
+    "conducta": "riesgosa",
+    "fundamento": {
+      "regla": "Si la direccional falla, el conductor debe avisar sus maniobras con señales del brazo.",
+      "explicacion": "Es una conducta riesgosa: sin ninguna señal, los demás no pueden anticipar un giro o un cambio de carril.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 67"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-064",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "senalizacion.agentes-y-senales-manuales",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Si mi direccional está dañada, uso la señal con el brazo para avisar mis giros.",
+    "conducta": "segura",
+    "fundamento": {
+      "regla": "Si la direccional falla, el conductor debe avisar sus maniobras con señales del brazo.",
+      "explicacion": "Es una conducta segura: mantiene informados a los demás conductores aunque falle un sistema eléctrico.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 67"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-065",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "senalizacion.agentes-y-senales-manuales",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Giro sin avisar porque creo que los demás ya se dieron cuenta de mi intención.",
+    "conducta": "riesgosa",
+    "fundamento": {
+      "regla": "Las maniobras se avisan siempre con anticipación, sin asumir que los demás ya las notaron.",
+      "explicacion": "Es una conducta riesgosa: asumir que otros \"ya saben\" lo que se va a hacer es una de las causas más comunes de choques por giro.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 67"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-066",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "movilidad.conduccion-preventiva",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Si otro conductor me cierra feo, lo persigo para que entienda que no se hace eso.",
+    "conducta": "riesgosa",
+    "fundamento": {
+      "regla": "Una de las 12 reglas del manejo preventivo prohíbe agredir, por provocación o por venganza.",
+      "explicacion": "Es una conducta riesgosa: perseguir a alguien para \"darle una lección\" convierte un cierre en una persecución peligrosa para los dos.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 27"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-067",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "movilidad.conduccion-preventiva",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Si otro conductor me cierra feo, respiro y sigo mi camino sin responder a la provocación.",
+    "conducta": "segura",
+    "fundamento": {
+      "regla": "Una de las 12 reglas del manejo preventivo prohíbe agredir, por provocación o por venganza.",
+      "explicacion": "Es una conducta segura: evita escalar un incidente menor en un riesgo mayor para ambos conductores.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 27"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-068",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "movilidad.conduccion-preventiva",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Si alguien me insulta en la vía por un error mío, le respondo el insulto para no quedar mal.",
+    "conducta": "riesgosa",
+    "fundamento": {
+      "regla": "El manual pide calma y prudencia ante el error o el insulto de otro; ninguna prisa ni ofensa justifica un riesgo.",
+      "explicacion": "Es una conducta riesgosa: responder un insulto distrae del manejo y puede escalar la situación en la vía.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 35"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-069",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "vehiculo.revision-preoperacional",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Si tengo prisa en la mañana, salto la revisión preoperacional de mi moto porque \"ya la revisé ayer\".",
+    "conducta": "riesgosa",
+    "fundamento": {
+      "regla": "La revisión preoperacional se hace cada vez antes de salir, en menos de 10 minutos.",
+      "explicacion": "Es una conducta riesgosa: una falla (una fuga, una llanta baja) puede aparecer de un día para otro; revisar ayer no cubre hoy.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 65"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-070",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "vehiculo.revision-preoperacional",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Reviso frenos, luces y llantas de mi moto antes de salir, aunque tenga prisa.",
+    "conducta": "segura",
+    "fundamento": {
+      "regla": "La revisión preoperacional se hace cada vez antes de salir, en menos de 10 minutos.",
+      "explicacion": "Es una conducta segura: detecta a tiempo fallas que podrían causar un siniestro, y toma solo minutos.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 65"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-071",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "vehiculo.revision-preoperacional",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Si veo una falla pequeña en la moto, sigo usándola igual porque \"no es nada grave\".",
+    "conducta": "riesgosa",
+    "fundamento": {
+      "regla": "Si se detecta una falla en la revisión, no se debe usar el vehículo hasta corregirla.",
+      "explicacion": "Es una conducta riesgosa: una falla que parece pequeña (como una luz floja o un ruido raro) puede empeorar justo cuando más se necesita el sistema.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 65"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-072",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "normas.comparendo-y-procedimiento",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Si no estoy de acuerdo con una multa, me niego a firmar el comparendo y me voy del sitio.",
+    "conducta": "riesgosa",
+    "fundamento": {
+      "regla": "El comparendo se recibe y se firma; no estar de acuerdo se resuelve pidiendo audiencia después, no negándose en el sitio.",
+      "explicacion": "Es una conducta riesgosa: irse del sitio sin recibir el comparendo puede agravar la situación y no borra la infracción.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 135"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-073",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "normas.comparendo-y-procedimiento",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Aunque no esté de acuerdo con una multa, firmo el comparendo y después pido la audiencia.",
+    "conducta": "segura",
+    "fundamento": {
+      "regla": "El comparendo se recibe; si no se está de acuerdo, se pide audiencia y se presentan pruebas dentro de los 5 días hábiles.",
+      "explicacion": "Es una conducta segura: usa el camino legal para defenderse, sin confrontar al agente en la vía.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 135"
+        },
+        {
+          "doc": "ley-769",
+          "ref": "art. 136"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-074",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "normas.comparendo-y-procedimiento",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Si cometo una infracción clara, trato de convencer al agente de que no me la ponga.",
+    "conducta": "riesgosa",
+    "fundamento": {
+      "regla": "El comparendo se discute en audiencia, con pruebas, no negociando con el agente en el sitio.",
+      "explicacion": "Es una conducta riesgosa: insistir para evitar el comparendo distrae de la vía y no es el procedimiento que da la ley para cuestionar una infracción.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 135"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-075",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "normas.comportamiento-y-prelacion",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Solo respeto las normas de tránsito cuando veo un agente o una cámara cerca.",
+    "conducta": "riesgosa",
+    "fundamento": {
+      "regla": "La autorregulación es cumplir las normas por convicción propia, no solo frente a la autoridad.",
+      "explicacion": "Es una conducta riesgosa: el riesgo de un siniestro no depende de que haya o no alguien vigilando en ese momento.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 33"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-076",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "normas.comportamiento-y-prelacion",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Respeto las normas de tránsito aunque no haya ningún agente ni cámara vigilando.",
+    "conducta": "segura",
+    "fundamento": {
+      "regla": "La autorregulación es cumplir las normas por convicción propia, no solo frente a la autoridad.",
+      "explicacion": "Es una conducta segura: demuestra que el motivo para cumplir las normas es la seguridad, no el miedo a la sanción.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 33"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ACT-077",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "normas.comportamiento-y-prelacion",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Me paso una señal de PARE en una calle solitaria de madrugada porque \"nadie me va a ver\".",
+    "conducta": "riesgosa",
+    "fundamento": {
+      "regla": "El PARE se obedece siempre, sin importar la hora o si la calle parece vacía.",
+      "explicacion": "Es una conducta riesgosa: una calle que parece vacía puede tener otro vehículo, una bicicleta o un peatón que no se ve a tiempo.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 131, literal D.4"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  }
+]

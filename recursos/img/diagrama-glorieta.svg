@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 340" width="340" height="340" role="img" aria-label="Glorieta vista desde arriba: isleta central, flechas de giro alrededor, cuatro entradas con la señal CEDA EL PASO y su línea segmentada; un vehículo dentro y otro esperando en una entrada">
+  <rect x="0" y="0" width="340" height="340" rx="16" fill="#ffffff"/>
+  <rect x="1" y="1" width="338" height="338" rx="15" fill="none" stroke="#e4e4e4" stroke-width="2"/>
+  <rect x="0" y="140" width="340" height="60" fill="#f4f5f7"/>
+  <rect x="140" y="0" width="60" height="340" fill="#f4f5f7"/>
+  <circle cx="170" cy="170" r="95" fill="#f4f5f7" stroke="#9aa0ad" stroke-width="3"/>
+  <circle cx="170" cy="170" r="55" fill="#e4f5ea" stroke="#2f9e58" stroke-width="2"/>
+
+  <path d="M 170 75 A 95 95 0 0 0 75 170" fill="none" stroke="#2f9e58" stroke-width="4" marker-end="url(#gA)"/>
+  <path d="M 75 170 A 95 95 0 0 0 170 265" fill="none" stroke="#2f9e58" stroke-width="4" marker-end="url(#gA)"/>
+  <path d="M 170 265 A 95 95 0 0 0 265 170" fill="none" stroke="#2f9e58" stroke-width="4" marker-end="url(#gA)"/>
+  <path d="M 265 170 A 95 95 0 0 0 170 75" fill="none" stroke="#2f9e58" stroke-width="4" marker-end="url(#gA)"/>
+  <defs><marker id="gA" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto"><path d="M0,0 L8,5 L0,10 Z" fill="#2f9e58"/></marker></defs>
+
+  <g stroke="#ffffff" stroke-width="7">
+    <line x1="170" y1="20" x2="190" y2="20"/><line x1="170" y1="40" x2="190" y2="40"/>
+    <line x1="170" y1="300" x2="190" y2="300"/><line x1="170" y1="320" x2="190" y2="320"/>
+    <line x1="20" y1="170" x2="20" y2="190"/><line x1="40" y1="170" x2="40" y2="190"/>
+    <line x1="300" y1="170" x2="300" y2="190"/><line x1="320" y1="170" x2="320" y2="190"/>
+  </g>
+  <polygon points="255,245 268,260 242,260" fill="none" stroke="#c81e2b" stroke-width="3"/>
+  <text x="255" y="285" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="11" fill="#c81e2b">espera (cede)</text>
+  <text x="170" y="175" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="11" fill="#2f9e58">dentro: pasa</text>
+</svg>

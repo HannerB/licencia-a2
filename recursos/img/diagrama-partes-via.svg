@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 360" width="420" height="360" role="img" aria-label="Corte transversal de una carretera de doble calzada con cuneta, berma, carriles y separador central, y de una calle urbana con andén, sardinel y calzada con línea central">
+  <rect x="0" y="0" width="420" height="360" rx="16" fill="#ffffff"/>
+  <rect x="1" y="1" width="418" height="358" rx="15" fill="none" stroke="#e4e4e4" stroke-width="2"/>
+
+  <text x="20" y="30" font-family="Arial, sans-serif" font-weight="700" font-size="13" fill="#15171c">Carretera de doble calzada</text>
+  <rect x="20" y="40" width="30" height="20" fill="#9aa0ad"/>
+  <rect x="50" y="48" width="30" height="12" fill="#c9a66b"/>
+  <rect x="80" y="48" width="110" height="12" fill="#2b2f38"/>
+  <rect x="190" y="40" width="20" height="20" fill="#5a5f6b"/>
+  <rect x="210" y="48" width="110" height="12" fill="#2b2f38"/>
+  <rect x="320" y="48" width="30" height="12" fill="#c9a66b"/>
+  <rect x="350" y="40" width="30" height="20" fill="#9aa0ad"/>
+  <g font-family="Arial, sans-serif" font-size="9" fill="#5a5f6b" text-anchor="middle">
+    <text x="35" y="78">cuneta</text><text x="65" y="78">berma</text><text x="135" y="78">carriles</text>
+    <text x="200" y="78">separador</text><text x="275" y="78">carriles</text><text x="335" y="78">berma</text><text x="365" y="78">cuneta</text>
+  </g>
+  <path d="M50 95 L320 95 M50 95 l-6 -6 M50 95 l-6 6 M320 95 l6 -6 M320 95 l6 6" stroke="#c9871f" stroke-width="2" fill="none"/>
+  <text x="185" y="112" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#c9871f">calzada + bermas = corona</text>
+
+  <text x="20" y="175" font-family="Arial, sans-serif" font-weight="700" font-size="13" fill="#15171c">Calle urbana</text>
+  <rect x="20" y="185" width="50" height="16" fill="#c9a66b"/>
+  <rect x="70" y="185" width="10" height="16" fill="#9aa0ad"/>
+  <rect x="80" y="185" width="200" height="16" fill="#2b2f38"/>
+  <line x1="180" y1="185" x2="180" y2="201" stroke="#f2c230" stroke-width="3"/>
+  <rect x="280" y="185" width="10" height="16" fill="#9aa0ad"/>
+  <rect x="290" y="185" width="50" height="16" fill="#c9a66b"/>
+  <g font-family="Arial, sans-serif" font-size="9" fill="#5a5f6b" text-anchor="middle">
+    <text x="45" y="222">andén</text><text x="75" y="222">sardinel</text><text x="180" y="222">calzada</text><text x="315" y="222">andén</text>
+  </g>
+</svg>

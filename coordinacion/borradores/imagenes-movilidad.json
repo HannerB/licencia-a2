@@ -1,0 +1,62 @@
+[
+  {
+    "id": "diagrama-victimas-exceso-velocidad-2020",
+    "descripcion": "Gráfica de barras horizontales: muertos por exceso de velocidad en Colombia en 2020, según actor vial. Moto 69 %, Peatón 17 %, Usuario de vehículo 10 %, Usuario de bicicleta 4 %. La barra de la moto resaltada. Con un icono simple por actor.",
+    "referencia": "manual-ansv pág. 44, gráfica 4 (fuente: ONSV 2021 con datos de Medicina Legal)",
+    "usada_en": ["movilidad.vision-cero-y-siniestros"]
+  },
+  {
+    "id": "diagrama-sistema-seguro",
+    "descripcion": "Una persona en el centro rodeada por cuatro piezas que encajan como un rompecabezas o un escudo: 'Vías y bermas seguras', 'Velocidades seguras', 'Vehículos seguros' y 'Usuarios seguros'. Debajo, la frase: 'El sistema tolera el error humano'.",
+    "referencia": "ley-2251 art. 2 lit. a; manual-ansv pág. 20",
+    "usada_en": ["movilidad.sistema-seguro"]
+  },
+  {
+    "id": "diagrama-tipos-seguridad-vial",
+    "descripcion": "Línea de tiempo horizontal con un choque (estrella) en el medio. Antes de salir: 'Preventiva (de clase)', icono de revisión de la moto. Antes del choque: 'Activa: evita el choque', iconos de freno ABS y luz. En el choque: 'Pasiva: reduce las lesiones', iconos de casco y cinturón. Después: 'Paliativa (de clase)', icono de ambulancia. Preventiva y paliativa en un tono más claro o con la etiqueta 'de clase'.",
+    "referencia": "manual-ansv págs. 66 (activa) y 80 (pasiva); apuntes Movilidad 2 (preventiva y paliativa, de clase)",
+    "usada_en": ["movilidad.factores-y-tipos-de-seguridad"]
+  },
+  {
+    "id": "diagrama-adelantar-ciclista",
+    "descripcion": "Vista desde arriba de un carril: un ciclista pegado a la derecha y una moto adelantándolo por la izquierda, con una cota entre los dos que diga '1,5 m mínimo'.",
+    "referencia": "ley-769 art. 60 par. 3; manual-ansv pág. 50",
+    "usada_en": ["movilidad.actores-vulnerables"]
+  },
+  {
+    "id": "diagrama-protocolo-pas",
+    "descripcion": "Tres pasos numerados, de izquierda a derecha o de arriba abajo, con flechas: 1 PROTEGER (icono de escudo): 'Lugar seguro, evalúa riesgos, señaliza'. 2 AVISAR (icono de sirena o teléfono): '123 en ciudad, #767 en carretera'. 3 SOCORRER (icono de salvavidas): 'Ayuda según tu capacidad, sin causar más daño'.",
+    "referencia": "manual-ansv pág. 23, gráfica 3",
+    "usada_en": ["movilidad.protocolo-pas"]
+  },
+  {
+    "id": "diagrama-distancia-seguridad",
+    "descripcion": "Cuatro franjas apiladas, cada una con una moto detrás de un carro en el mismo carril y una cota entre ellos: 'Hasta 30 km/h: 10 m', 'De 30 a 60 km/h: 20 m', 'De 60 a 80 km/h: 25 m', '80 km/h o más: 30 m'. La cota más larga cuanto más alta la velocidad. Nota abajo: 'Con lluvia, piso malo o carga: más distancia'.",
+    "referencia": "ley-769 art. 108; manual-ansv págs. 24–25",
+    "usada_en": ["movilidad.conduccion-preventiva"]
+  },
+  {
+    "id": "diagrama-regla-3-segundos",
+    "descripcion": "Vía vista de lado o en diagonal con un poste de referencia. Un carro acaba de pasar el poste; detrás, una moto aún lejos del poste. Globos de conteo sobre la moto: '1101', '1102', '1103'. Texto: 'Si llegas al poste antes de terminar de contar, vas muy cerca'.",
+    "referencia": "manual-ansv pág. 96",
+    "usada_en": ["movilidad.conduccion-preventiva"]
+  },
+  {
+    "id": "diagrama-puntos-ciegos-vehiculo-grande",
+    "descripcion": "Vista desde arriba de un bus (o camión) en una vía de dos carriles, con zonas sombreadas donde el conductor no ve: justo adelante, a lo largo de ambos costados y detrás. Una moto dentro de la zona sombreada de un costado (marcada en rojo: 'No te ve') y otra moto atrás, a distancia, fuera de la sombra (marcada en verde: 'Te ve'). No indicar tamaños exactos de las zonas.",
+    "referencia": "manual-ansv págs. 100 y 108; ley-769 art. 94",
+    "usada_en": ["movilidad.conduccion-preventiva"]
+  },
+  {
+    "id": "diagrama-zonas-observacion",
+    "descripcion": "Vía recta vista desde el puesto del motociclista, dividida en tres franjas hacia adelante: verde lejos ('Proactiva'), amarilla a media distancia ('Activa') y roja muy cerca ('Reactiva'). Etiqueta pequeña: 'de clase'.",
+    "referencia": "apuntes Movilidad 4 (de clase); manual-ansv pág. 100 (mirar lejos)",
+    "usada_en": ["movilidad.conduccion-preventiva"]
+  },
+  {
+    "id": "diagrama-escala-actitudes",
+    "descripcion": "Tarjeta como la del examen: arriba la afirmación 'Conduzco por el andén cuando no hay peatones'; debajo, cuatro casillas: 'Muy en desacuerdo', 'En desacuerdo', 'De acuerdo', 'Muy de acuerdo'. Las dos primeras con un chulo verde ('acierto') y las dos últimas con una X roja.",
+    "referencia": "manual-ansv pág. 112; res-37125 anexo 60 num. 1.2",
+    "usada_en": ["actitudes.como-funcionan"]
+  }
+]

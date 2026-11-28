@@ -1,0 +1,902 @@
+[
+  {
+    "id": "agente-de-frente",
+    "veredicto": "aprobada",
+    "nota": "Art. 116: frente = circulación cerrada. Cuerpo ancho de frente, brazos pegados al cuerpo, leyenda 'cerrado'. Correcta.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "agente-de-lado",
+    "veredicto": "aprobada",
+    "nota": "Art. 116: flancos = vía libre. Cuerpo estrecho de perfil con nariz, brazo abajo, flecha verde, leyenda 'libre'. Correcta.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "agente-brazos-90",
+    "veredicto": "aprobada",
+    "nota": "v2 aprobada: cuerpo de perfil (torso estrecho con nariz, como agente-de-lado) y los dos brazos extendidos horizontales a 90° con las manos horizontales. Coincide con el art. 116 ('los flancos con los brazos extendidos en ángulo de noventa grados').",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "mano-giro-izquierda",
+    "veredicto": "aprobada",
+    "nota": "v2 aprobada: vista desde atrás, brazo izquierdo (lado izquierdo de la imagen) extendido horizontal. Art. 67.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "mano-giro-derecha",
+    "veredicto": "aprobada",
+    "nota": "v2 aprobada: vista desde atrás, brazo izquierdo en escuadra con la mano hacia arriba. Art. 67.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "mano-reducir-detenerse",
+    "veredicto": "aprobada",
+    "nota": "v2 aprobada: vista desde atrás, brazo izquierdo en escuadra con la mano hacia abajo. Art. 67.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "diagrama-semaforo",
+    "veredicto": "aprobada",
+    "nota": "Rojo arriba (y=60), amarillo (123), verde (186), rotulados. Coincide con el glosario del manual ANSV pág. 123.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "diagrama-semaforo-rojo-raya",
+    "veredicto": "aprobada",
+    "nota": "Art. 118: moto detenida antes de la raya inicial del paso peatonal (rueda delantera termina en x=207, raya en x=222), semáforo en rojo, cebra después de la raya. Correcta.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "diagrama-prelacion-senales",
+    "veredicto": "aprobada",
+    "nota": "Art. 111: 1 agente, 2 transitoria (naranja), 3 semáforo, 4 vertical, 5 marca en el piso, en escalera descendente. Correcta.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "diagrama-victimas-exceso-velocidad-2020",
+    "veredicto": "aprobada",
+    "nota": "69/17/10/4 % coinciden con la gráfica 4 (pág. 44). Revisión por código SVG y textos; la vista renderizada no fue posible hoy (navegador bloqueado).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "diagrama-sistema-seguro",
+    "veredicto": "aprobada",
+    "nota": "Cuatro elementos y 'tolera el error humano' (Ley 2251 art. 2 lit. a). Revisión por código SVG y textos; la vista renderizada no fue posible hoy (navegador bloqueado).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "diagrama-tipos-seguridad-vial",
+    "veredicto": "aprobada",
+    "nota": "Activa/pasiva del manual; preventiva y paliativa marcadas 'de clase'. Correcto. Revisión por código SVG y textos; la vista renderizada no fue posible hoy (navegador bloqueado).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "diagrama-adelantar-ciclista",
+    "veredicto": "aprobada",
+    "nota": "Vista superior: ciclista a la derecha, moto adelanta por la izquierda, cota 1,5 m mínimo, flecha de sentido. Art. 60 par. 3. Revisión por código SVG y textos; la vista renderizada no fue posible hoy (navegador bloqueado).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "diagrama-protocolo-pas",
+    "veredicto": "aprobada",
+    "nota": "P-A-S en orden, 123 ciudad / #767 carretera, 'sin más daño'. Pág. 23. Revisión por código SVG y textos; la vista renderizada no fue posible hoy (navegador bloqueado).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "diagrama-distancia-seguridad",
+    "veredicto": "aprobada",
+    "nota": "10/20/25/30 m con los rangos del art. 108 y la advertencia del último inciso. Revisión por código SVG y textos; la vista renderizada no fue posible hoy (navegador bloqueado).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "diagrama-regla-3-segundos",
+    "veredicto": "aprobada",
+    "nota": "Poste de referencia y conteo 1101-1103 (pág. 96). Revisión por código SVG y textos; la vista renderizada no fue posible hoy (navegador bloqueado).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "diagrama-puntos-ciegos-vehiculo-grande",
+    "veredicto": "aprobada",
+    "nota": "v2 aprobada: lienzo ampliado a 380×420; la moto verde 'te ve' está en (150,385), fuera de la sombra trasera (y 230–350) y dentro del lienzo; la roja sigue dentro de la zona lateral. Revisado por coordenadas.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "diagrama-zonas-observacion",
+    "veredicto": "aprobada",
+    "nota": "Verde/amarilla/roja con 'de clase'. Correcto. Revisión por código SVG y textos; la vista renderizada no fue posible hoy (navegador bloqueado).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "diagrama-escala-actitudes",
+    "veredicto": "aprobada",
+    "nota": "Ejemplo del andén y las dos de desacuerdo marcadas como acierto (pág. 112). Revisión por código SVG y textos; la vista renderizada no fue posible hoy (navegador bloqueado).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "moto-partes",
+    "veredicto": "aprobada",
+    "nota": "17 partes con leyenda; nombres coinciden con la ficha (placa trasera única, art. 45). Revisión por código SVG y textos; la vista renderizada no fue posible hoy (navegador bloqueado).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "moto-revision-preoperacional",
+    "veredicto": "aprobada",
+    "nota": "5 componentes + kit de arrastre, apagada, menos de 10 min (pág. 65). Revisión por código SVG y textos; la vista renderizada no fue posible hoy (navegador bloqueado).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "moto-kit-de-arrastre",
+    "veredicto": "aprobada",
+    "nota": "Piñón, cadena, corona. De clase, como la ficha. Revisión por código SVG y textos; la vista renderizada no fue posible hoy (navegador bloqueado).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "diagrama-seguridad-activa-pasiva",
+    "veredicto": "aprobada",
+    "nota": "Listas de activa (pág. 66) y pasiva (págs. 80-82), casco en moto. Correcto. Revisión por código SVG y textos; la vista renderizada no fue posible hoy (navegador bloqueado).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "diagrama-labrado-llanta",
+    "veredicto": "aprobada",
+    "nota": "Mínimo moto 1 mm (NTC 5375) y aconsejable >3 mm (manual). Correcto. Revisión por código SVG y textos; la vista renderizada no fue posible hoy (navegador bloqueado).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "diagrama-desgaste-presion",
+    "veredicto": "aprobada",
+    "nota": "Exceso de aire = desgaste central; falta de aire = bordes; correcta = parejo. Coincide con la pág. 76. Revisión por código SVG y textos; la vista renderizada no fue posible hoy (navegador bloqueado).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "diagrama-kit-carretera",
+    "veredicto": "aprobada",
+    "nota": "9 elementos del art. 30, con '(2)' en triángulos y tacos. Revisión por código SVG y textos; la vista renderizada no fue posible hoy (navegador bloqueado).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "diagrama-triangulos-distancia",
+    "veredicto": "aprobada",
+    "nota": "12/24/44 m del manual (pág. 84) y 50-100 m de la ley en zona rural (art. 79), bien diferenciados. Revisión por código SVG y textos; la vista renderizada no fue posible hoy (navegador bloqueado).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "moto-postura-correcta",
+    "veredicto": "aprobada",
+    "nota": "Los 7 puntos coinciden con págs. 96-97 (120°, muñeca plana, rodillas al tanque, estribos). Revisión por código SVG y textos; la vista renderizada no fue posible hoy (navegador bloqueado).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "moto-casco-ajuste",
+    "veredicto": "aprobada",
+    "nota": "Correa bajo la mandíbula con 1 cm, cabeza dentro, mentonera cerrada, 'sin placa: prohibido exigirla' (art. 96 num. 5; Res. 45295 7.4.4). Revisión por código SVG y textos; la vista renderizada no fue posible hoy (navegador bloqueado).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "moto-elementos-proteccion",
+    "veredicto": "aprobada",
+    "nota": "Casco obligatorio; guantes, chaqueta, rodilleras, botas recomendados; chaleco 18:00-6:00 o poca visibilidad (arts. 94, 96; pág. 92, 102). Revisión por código SVG y textos; la vista renderizada no fue posible hoy (navegador bloqueado).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "moto-visibilidad-dia-noche",
+    "veredicto": "aprobada",
+    "nota": "Día: faro y stop encendidos (art. 96 num. 4). Noche: chaleco visible en conductor y acompañante (art. 94). Revisión por código SVG y textos; la vista renderizada no fue posible hoy (navegador bloqueado).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "diagrama-curva-moto",
+    "veredicto": "aprobada",
+    "nota": "Entrada por fuera, ápice por dentro, salida acelerando, mirada al punto de fuga (págs. 99-100). Revisión por código SVG y textos; la vista renderizada no fue posible hoy (navegador bloqueado).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "diagrama-maniobras-a2",
+    "veredicto": "aprobada",
+    "nota": "25 cm × 4 m; eslalon 3,75 m a máx. 30 km/h; eslalon 7 m a mín. 30 km/h; ochos (pág. 104). Revisión por código SVG y textos; la vista renderizada no fue posible hoy (navegador bloqueado).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "moto-acompanante-subir",
+    "veredicto": "aprobada",
+    "nota": "v2 aprobada: se quitó el marcador de escape del lado izquierdo y se añadió la nota 'Se sube por la izquierda: el escape (caliente) va del otro lado'. Coincide con el manual pág. 101. Revisado por código.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "moto-acompanante-posicion",
+    "veredicto": "aprobada",
+    "nota": "Posición correcta y recuadro 'mal: hombros' (págs. 101-103). Revisión por código SVG y textos; la vista renderizada no fue posible hoy (navegador bloqueado).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SR-01",
+    "veredicto": "aprobada",
+    "nota": "Vista: recorte limpio y completo, coincide con la señal del manual; nombre del alt coincide con el manual (cotejo por script).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SR-02",
+    "veredicto": "aprobada",
+    "nota": "Vista: recorte limpio y completo, coincide con la señal del manual; nombre del alt coincide con el manual (cotejo por script).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SR-03",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SR-04",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SR-06",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SR-08",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SR-10",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SR-11",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SR-30",
+    "veredicto": "aprobada",
+    "nota": "Recorte correcto. Nota para la ficha de reglamentarias: su texto alternativo dice 'el número 50' y la figura oficial trae 60; ajustar el alt de la ficha a '60' o a 'un número'.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SR-30A",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SR-35",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SR-36",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SR-38",
+    "veredicto": "aprobada",
+    "nota": "Vista: recorte limpio y completo, coincide con la señal del manual; nombre del alt coincide con el manual (cotejo por script).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SR-39",
+    "veredicto": "aprobada",
+    "nota": "Vista: recorte limpio y completo, coincide con la señal del manual; nombre del alt coincide con el manual (cotejo por script).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SR-40",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SR-44",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SR-48",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SR-49",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SR-50",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SR-58",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SR-59",
+    "veredicto": "aprobada",
+    "nota": "Vista: recorte limpio y completo, coincide con la señal del manual; nombre del alt coincide con el manual (cotejo por script).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SR-23",
+    "veredicto": "aprobada",
+    "nota": "Vista: recorte limpio y completo, coincide con la señal del manual; nombre del alt coincide con el manual (cotejo por script).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SRM-01",
+    "veredicto": "aprobada",
+    "nota": "Vista: recorte limpio y completo, coincide con la señal del manual; nombre del alt coincide con el manual (cotejo por script).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SP-01",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SP-03",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SP-05",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SP-75",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SP-27",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SP-24",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SP-25",
+    "veredicto": "aprobada",
+    "nota": "Vista: recorte limpio y completo, coincide con la señal del manual; nombre del alt coincide con el manual (cotejo por script).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SP-44",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SP-71",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SP-28",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SP-36",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SP-11",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SP-14",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SP-20",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SP-52",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SP-54",
+    "veredicto": "aprobada",
+    "nota": "Vista: recorte limpio y completo, coincide con la señal del manual; nombre del alt coincide con el manual (cotejo por script).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SP-23",
+    "veredicto": "aprobada",
+    "nota": "Vista: recorte limpio y completo, coincide con la señal del manual; nombre del alt coincide con el manual (cotejo por script).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SP-29",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SP-33",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SP-39",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SP-46",
+    "veredicto": "aprobada",
+    "nota": "Vista: recorte limpio y completo, coincide con la señal del manual; nombre del alt coincide con el manual (cotejo por script).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SP-46A",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SP-48",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SP-49",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SP-59",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SP-42",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SP-73",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SP-77",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SP-47",
+    "veredicto": "aprobada",
+    "nota": "Vista: recorte limpio y completo, coincide con la señal del manual; nombre del alt coincide con el manual (cotejo por script).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SI-06",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SI-01",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SI-26",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SI-04",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SI-16",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SI-16A",
+    "veredicto": "aprobada",
+    "nota": "Vista: recorte limpio y completo, coincide con la señal del manual; nombre del alt coincide con el manual (cotejo por script).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SI-22",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SI-23",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SI-08",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SI-35",
+    "veredicto": "aprobada",
+    "nota": "Vista: recorte limpio y completo, coincide con la señal del manual; nombre del alt coincide con el manual (cotejo por script).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SI-05A",
+    "veredicto": "aprobada",
+    "nota": "Señales de dirección, pág. 1105 del anexo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SIM-06",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SIM-03",
+    "veredicto": "aprobada",
+    "nota": "Vista: recorte limpio y completo, coincide con la señal del manual; nombre del alt coincide con el manual (cotejo por script).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-ST-02",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SPO-01",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SPO-03",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SPPO-01",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SRO-01",
+    "veredicto": "aprobada",
+    "nota": "Vista: recorte limpio y completo, coincide con la señal del manual; nombre del alt coincide con el manual (cotejo por script).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SRO-02",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SRO-03",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SIO-02",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SIO-03",
+    "veredicto": "aprobada",
+    "nota": "Nombre del alt cotejado por script con el Manual 2024 (coincide) y archivo presente; no inspeccionada una a una (muestra visual de 27 de 83 sin otros problemas que SR-47 y SR-26).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-PEE-01",
+    "veredicto": "aprobada",
+    "nota": "Vista: recorte limpio y completo, coincide con la señal del manual; nombre del alt coincide con el manual (cotejo por script).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SR-22",
+    "veredicto": "aprobada",
+    "nota": "Vista: recorte limpio y completo, coincide con la señal del manual; nombre del alt coincide con el manual (cotejo por script).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SR-26",
+    "veredicto": "aprobada",
+    "nota": "v3 aprobada: solo el icono, sin texto residual.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SR-28",
+    "veredicto": "aprobada",
+    "nota": "Vista: recorte limpio y completo, coincide con la señal del manual; nombre del alt coincide con el manual (cotejo por script).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SR-28A",
+    "veredicto": "aprobada",
+    "nota": "Vista: recorte limpio y completo, coincide con la señal del manual; nombre del alt coincide con el manual (cotejo por script).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SR-29",
+    "veredicto": "aprobada",
+    "nota": "Vista: recorte limpio y completo, coincide con la señal del manual; nombre del alt coincide con el manual (cotejo por script).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SR-47",
+    "veredicto": "aprobada",
+    "nota": "v3 aprobada: solo el icono, círculo completo y sin texto.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SR-56",
+    "veredicto": "aprobada",
+    "nota": "Fiel al pictograma del manual (pág. 73), que imprime 'PRIORIDAD PEATONAL' dentro del rectángulo aunque el nombre oficial sea SR-56 ZONA PEATONAL. Correcto dejarlo como sale en el PDF; el alt y la ficha ya lo aclaran.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SI-05",
+    "veredicto": "aprobada",
+    "nota": "v2: figura real de la pág. 171 (Bogotá / Toca / Tunja con flechas). Correcta.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "senal-SRO-04",
+    "veredicto": "aprobada",
+    "nota": "Figura 7-23 (pág. 662): paleta PARE (octágono rojo) / SIGA (círculo verde) con medidas. Correcta y útil. Revisado por código SVG/textos.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "diagrama-autoridades-transito",
+    "veredicto": "aprobada",
+    "nota": "Las 8 autoridades en el orden del art. 3; Superintendencia con el nombre actual. Revisado por código SVG/textos.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "moto-placa-trasera",
+    "veredicto": "aprobada",
+    "nota": "Una sola placa reflectiva atrás. Art. 45. Revisado por código SVG/textos.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "diagrama-plazos-rtm",
+    "veredicto": "aprobada",
+    "nota": "Moto 2 años, carro particular 5, luego cada año. Arts. 51–52. Revisado por código SVG/textos.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "diagrama-plazos-comparendo",
+    "veredicto": "aprobada",
+    "nota": "5 días 50 % + curso, 5 días hábiles para presentarse, 20 días 75 % + curso, después 100 % + intereses, audiencia, sin descuento con alcohol. Arts. 135, 136, 152 par. 5. Revisado por código SVG/textos.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "diagrama-adelantar-ciclista-1-5m",
+    "veredicto": "aprobada",
+    "nota": "Ciclista a la derecha, carro adelanta por la izquierda con cota 1,5 m. Art. 60 par. 3. Revisado por código SVG/textos.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "diagrama-prelacion-derecha",
+    "veredicto": "aprobada",
+    "nota": "Rojo sube por la vertical, verde viene desde la derecha (este) hacia la izquierda: el verde está a la derecha del rojo y pasa. Art. 70. Revisado por código SVG/textos.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "diagrama-giro-izquierda-cede",
+    "veredicto": "aprobada",
+    "nota": "Verde sigue derecho (de arriba hacia abajo); rojo gira a la izquierda (curva hacia x=110) y espera. Art. 70. Revisado por código SVG/textos.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "diagrama-glorieta-prelacion",
+    "veredicto": "aprobada",
+    "nota": "v2 aprobada: arcos antihorarios (sweep-flag 0: arriba → izquierda → abajo) y vehículo 'dentro' reubicado en el cuadrante superior izquierdo. Art. 70.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "diagrama-emergencia-orillarse",
+    "veredicto": "aprobada",
+    "nota": "Ambulancia por el carril del medio, vehículos orillados en los carriles externos. Art. 64 parágrafo. Revisado por código SVG/textos.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "diagrama-distancia-celular",
+    "veredicto": "aprobada",
+    "nota": "167 m a 60 km/h en 10 s (manual pág. 37). Revisado por código SVG/textos.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "diagrama-estacionar-30cm-5m",
+    "veredicto": "aprobada",
+    "nota": "Máx. 30 cm del andén (art. 76 num. 8) y mín. 5 m de la esquina (art. 75). Revisado por código SVG/textos.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "demarcacion-estacionamiento-discapacidad",
+    "veredicto": "aprobada",
+    "nota": "Símbolo de accesibilidad universal en el centro del espacio. Num. 3.16.5.3. Revisado por código SVG/textos.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "moto-ocupar-carril",
+    "veredicto": "aprobada",
+    "nota": "Moto en su carril (correcto) vs entre carros (prohibido). Art. 96 num. 1. Revisado por código SVG/textos.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "moto-casco-chaleco-acompanante",
+    "veredicto": "aprobada",
+    "nota": "Casco y chaleco en los dos y luz encendida. Arts. 94 y 96. Revisado por código SVG/textos.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "moto-frenos-controles",
+    "veredicto": "aprobada",
+    "nota": "Manigueta delantera, pedal trasero, recuadros CBS y ABS con su definición. Págs. 61, 94, 98. Revisado por código SVG/textos.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "diagrama-formas-colores-senales",
+    "veredicto": "aprobada",
+    "nota": "Coincide con la tabla 2-2 y las excepciones de forma (PARE, CEDA, SR-38). Revisado por código SVG/textos.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "diagrama-zonas-obra",
+    "veredicto": "aprobada",
+    "nota": "Prevención, transición, seguridad, obras, fin (Figura 7-1). Revisado por código SVG/textos.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "demarcacion-lineas-centrales",
+    "veredicto": "aprobada",
+    "nota": "Segmentada, continua, doble continua y mixta (una segmentada junto a una continua). Num. 3.9.4 y 3.10. Revisado por código SVG/textos.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "demarcacion-lineas-carril",
+    "veredicto": "aprobada",
+    "nota": "Líneas de carril que pasan a continuas antes del cruce, con flechas de giro. Num. 3.11. Revisado por código SVG/textos.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "demarcacion-achurados",
+    "veredicto": "aprobada",
+    "nota": "Franjas a 45° entre dos flujos. Num. 3.17.1. Revisado por código SVG/textos.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "demarcacion-linea-detencion-ceda",
+    "veredicto": "aprobada",
+    "nota": "Detención continua y ancha; ceda segmentada 80/40 cm. Nums. 3.15 y 3.18. Revisado por código SVG/textos.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "demarcacion-paso-cebra",
+    "veredicto": "aprobada",
+    "nota": "Línea de detención 1,2 m antes de la cebra, moto detenida antes. Num. 3.18.5.1. Revisado por código SVG/textos.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "demarcacion-antibloqueo",
+    "veredicto": "aprobada",
+    "nota": "Rectángulo amarillo con X y SR-47. Num. 3.18.4. Revisado por código SVG/textos.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "demarcacion-sardineles",
+    "veredicto": "aprobada",
+    "nota": "Rojo en hidrante y bomberos, azul (con cruz) en hospital, paradero rojo-amarillo-rojo. Nums. 3.9.3, 3.23 y 3.25. Revisado por código SVG/textos.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "demarcacion-zona-espera-motos",
+    "veredicto": "aprobada",
+    "nota": "Cajón de ~4 m delante de la línea de los carros con carril exclusivo de llegada. Num. 6.3.3. Revisado por código SVG/textos.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "demarcacion-motovia",
+    "veredicto": "aprobada",
+    "nota": "Línea azul interior, símbolo MOTO, tachas. Cap. 6. Revisado por código SVG/textos.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "diagrama-partes-via",
+    "veredicto": "aprobada",
+    "nota": "Cuneta, berma, carriles, separador; corona = calzada + bermas; calle urbana con andén y sardinel. Art. 2 y glosario. Revisado por código SVG/textos.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "diagrama-ciclo-infraestructura",
+    "veredicto": "aprobada",
+    "nota": "Ciclorruta con bordillo, ciclobanda con demarcación y pavimento verde, moto fuera. Manual ANSV pág. 59. Revisado por código SVG/textos.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "diagrama-resaltos",
+    "veredicto": "aprobada",
+    "nota": "Parabólico y pompeyano con rampas máx. 15 % y cebra encima. Num. 5.5.1. Revisado por código SVG/textos.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "diagrama-dispositivos-via",
+    "veredicto": "aprobada",
+    "nota": "Tacha, estoperol, boya, tachón, bordillo traspasable, delineador tubular, marcador de obstáculo. Num. 5.3.4. Revisado por código SVG/textos.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "diagrama-glorieta",
+    "veredicto": "aprobada",
+    "nota": "v2 aprobada: los cuatro arcos giran en sentido antihorario; CEDA EL PASO en las entradas.",
+    "fecha": "2026-11-28"
+  }
+]

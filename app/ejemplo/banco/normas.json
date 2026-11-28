@@ -1,0 +1,54 @@
+[
+  {
+    "id": "EJ-NOR-001",
+    "version": 1,
+    "nucleo": "normas",
+    "tema": "normas.alcohol-y-sustancias",
+    "tipo": "conocimiento",
+    "situacion": "Andrés sale de un cumpleaños en su moto. En un retén, el agente le pide soplar el alcohosensor y él se niega.",
+    "enunciado": "¿Qué sanción recibe Andrés por negarse a la prueba?",
+    "opciones": {
+      "A": "Ninguna, porque la prueba es voluntaria.",
+      "B": "Cancelación de la licencia, multa de 1.440 SMDLV e inmovilización de la moto por 20 días hábiles.",
+      "C": "Suspensión de la licencia por un año y multa de 90 SMDLV."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "Negarse a la prueba de alcoholemia tiene la sanción más alta de la ley, igual que dar positivo en el grado más severo.",
+      "explicacion": "A: falso; la ley sanciona la negativa como si fuera el grado más grave. B: correcto, es lo que dice el artículo 152, parágrafo 3. C: es la sanción del grado 0 la primera vez, no la de negarse.",
+      "fuentes": [{ "doc": "ley-769", "ref": "art. 152, parágrafo 3" }]
+    },
+    "imagen": null,
+    "origen": "apuntes",
+    "clase": "Normas de tránsito 3",
+    "destacada": true,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "EJ-NOR-002",
+    "version": 1,
+    "nucleo": "normas",
+    "tema": "normas.velocidad",
+    "tipo": "conocimiento",
+    "situacion": "Hanner conduce su moto por una vía urbana de Barranquilla sin señal que indique otra cosa.",
+    "enunciado": "¿Cuál es el límite de velocidad que debe respetar?",
+    "opciones": {
+      "A": "80 km/h.",
+      "B": "50 km/h.",
+      "C": "30 km/h."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "En zona urbana, sin señal que diga otra cosa, el límite general es 50 km/h.",
+      "explicacion": "A: es un límite de carretera, no urbano. B: correcto, es el límite general urbano del artículo 106. C: es el límite de zonas escolares y residenciales, no el general.",
+      "fuentes": [{ "doc": "ley-769", "ref": "art. 106" }]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  }
+]

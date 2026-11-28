@@ -1,0 +1,3124 @@
+[
+  {
+    "id": "NOR-001",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con el art. 152 num. 1.1 (1 año, 90 SMDLV, 20 h, 1 día hábil). Distractor B es grado 1 primera vez, correcto.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-002",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 152 par. 3 textual. Distractor C (grado 3 primera vez: 10 años, 720) es exacto.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-003",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 152 num. 1: grado cero desde 20 mg/100 ml. Bien marcada como destacada (⭐ 'cero alcohol' en Normas 4).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-004",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 131 F: 'En todos los casos de embriaguez o alcoholemia el vehículo será inmovilizado'; art. 152 num. 1.1.4: 1 día hábil. Buena pregunta de dificultad 3.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-005",
+    "version": 1,
+    "veredicto": "corregir",
+    "nota": "La respuesta y los distractores son correctos (C = 15 SMDLV). Error en fundamento.regla: dice que de la A a la G 'entre más adelante la letra, más alta la multa', pero la G (Ley 2486 de 2025) vale 6 SMDLV, menos que la B (8). Cambiar a: 'De la A a la E, entre más adelante la letra, más alta la multa (4, 8, 15, 30, 45). La F remite a la tabla de alcoholemia y la G, la más nueva, vale 6.'",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-005",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Regla corregida: escala A–E, F remite al art. 152, G vale 6 SMDLV. Pregunta, opciones y respuesta sin cambios.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-006",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Art. 124 y parágrafo: suspensión 6 meses, se dobla si vuelve a reincidir; reincidencia = más de una falta en 6 meses. La situación en v2 ('dos meses después') deja claro el período.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-007",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 152 num. 3: 100 a 149 mg = grado 2.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-008",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Res. 1844 num. 7.2.3 (operador certificado) y Ley 769 art. 134 (inspecciones de tránsito conocen del proceso).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-009",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Res. 1844 num. 2 (Alcance): tamizaje positivo/negativo 'para seleccionar o descartar personas que serán sometidas al examen'.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-010",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "CP art. 109 (Ley 890 de 2004): 32 a 108 meses; privación de conducir 48 a 90 meses. Distractor C bien elegido.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-011",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "CP art. 110 num. 6 (Ley 1696 art. 2): grado 1 o más y determinante → de dos terceras partes al doble.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-012",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Manual ANSV pág. 38: 'con menos de cuatro cervezas la persona experimenta un deterioro significativo en el rendimiento psicomotor y una alteración en sus capacidades cognitivas'.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-013",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Manual ANSV pág. 41: riesgo equivalente a 0,5 a 0,8 g/l de alcohol en sangre; no mezclar con alcohol.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-014",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 26: suspensión num. 3 (embriaguez o drogas); fraude y muerte son causales de cancelación (num. 7 y 3).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-015",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 26, cancelación num. 6: 'Por hacer uso de la licencia de conducción estando suspendida'.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-016",
+    "version": 1,
+    "veredicto": "corregir",
+    "nota": "La respuesta B es correcta para este caso (cancelación por alcohol). Pero la regla generaliza: la Corte Constitucional, Sentencia C-428 de 2019, declaró el inciso de los 25 años exequible solo para la cancelación por conducir embriagado o drogado (art. 26 num. 4 y art. 152); para las demás causales rige el plazo anterior de 3 años (Ley 1383 de 2010). Cambiar fundamento.regla a: 'Cuando la cancelación es por alcohol o drogas, solo pasados 25 años se puede pedir una licencia nueva (art. 26; Sentencia C-428 de 2019). Para las demás causales el plazo es de 3 años.' Añadir fuente: { doc: 'otra', ref: 'Sentencia C-428 de 2019', url: 'https://www.corteconstitucional.gov.co/relatoria/2019/C-428-19.htm' }.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-017",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 131 B.1 (8 SMDLV) vs D.1 (30 SMDLV + inmovilización). Buena pregunta de contraste.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-018",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 131 D.4 (Ley 2435 de 2024): 'No detenerse ante una luz roja o amarilla de semáforo'. 30 SMDLV.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-019",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 130: 'En caso de fuga se duplicará la multa'.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-020",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 131 G (Ley 2486 de 2025): 6 SMDLV.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-016",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "v2 aprobada: la regla distingue 25 años (alcohol o drogas, Sentencia C-428 de 2019) de 3 años (demás causales); fuente añadida. Respuesta B sigue correcta.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-021",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 152 num. 1.2.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-022",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 152 nums. 1.3 y 2.1: los cuatro valores coinciden.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-023",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 152 num. 2.2.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-024",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 152 num. 2.3; distractor C = 3.1, bien explicado.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-025",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 152 num. 3.1.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-026",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 152 num. 3.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-027",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 152 num. 4.1; distractores 3.2 y 3.3 exactos.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-028",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 152 nums. 4.2 y 4.3.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-029",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 152 par. 1, inciso 1.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-030",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 152 par. 1, inciso 2.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-031",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 131 A.4 (vehículo no automotor) vs D.5. Buen contraste.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-032",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 131 A.9.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-033",
+    "version": 1,
+    "veredicto": "corregir",
+    "nota": "Respuesta A (B.22) correcta. El distractor C describe mal un código real: la D.5 es 'conducir sobre aceras, plazas, vías peatonales...', no 'conducir de forma que pone en riesgo a los pasajeros'. Un distractor no debe enseñar un código con texto falso. Cambiarlo por un código con su descripción real, p. ej. 'D.7, maniobras altamente peligrosas e irresponsables: 30 SMDLV'.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-034",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 131 C.2 (y art. 76 num. 9).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-035",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 131 C.3, incluida la salvedad del accidente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-036",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 131 C.6.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-037",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 131 C.11 y art. 30.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-038",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 131 C.24.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-039",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 131 C.29.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-040",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 131 C.32.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-041",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 131 C.35: 'además el vehículo será inmovilizado'.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-042",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 131 C.38.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-043",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 131 C.38, excepción manos libres textual.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-044",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 131 D.3 (Ley 2435 de 2024).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-045",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 131 D.5.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-046",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 131 D.6.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-047",
+    "version": 1,
+    "veredicto": "corregir",
+    "nota": "Menor. La situación (retroceder para estacionar) es un caso que el art. 69 PERMITE expresamente ('salvo en casos de estacionamiento o emergencia'), así que la razón principal para 'no' es esa, no solo el peligro concreto. Propuesta para la opción C: 'No: retroceder para estacionar está permitido por el artículo 69; y aun en un retroceso indebido, la D.7 solo aplica si la maniobra pone en peligro concreto a personas o cosas (Ley 2435 de 2024; concepto MinTransporte 2025)'. Ajustar la regla igual.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-048",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 131 D.8: una luz dañada = multa; inmovilización solo con dos o más.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-049",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 131 D.9 y art. 64.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-050",
+    "version": 1,
+    "veredicto": "corregir",
+    "nota": "Respuesta C es la correcta, pero su texto dice 'suspende la licencia por 1 año, doblándose cada vez'. La ley (E.4) dice: 'se suspenderá la licencia por un (1) año y por dos (2) años cada vez que reincida. El vehículo será inmovilizado por un (1) año cada vez'. Es 2 años en cada reincidencia, no una duplicación progresiva. Cambiar a: 'si reincide, suspensión de la licencia por 2 años cada vez, y el vehículo se inmoviliza 1 año cada vez'. Ajustar la regla.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-051",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 26: suspensión num. 1 (transitoria) vs cancelación num. 1 (permanente).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-052",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 26 (num. 2 en ambas listas). Lectura razonable.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-053",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 26, cancelación num. 3 (Registraduría reporta).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-054",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 26, cancelación num. 5.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-055",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 26, cancelación num. 7, 'sin perjuicio de las acciones penales'.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-056",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 152 par. 2.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-057",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 152 par. 5.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-058",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 131 F: servicio público, transporte escolar o instructor: multa y suspensión se duplican.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-059",
+    "version": 1,
+    "veredicto": "corregir",
+    "nota": "Contenido correcto, pero la fuente es la pág. 40 del manual (la sección 'Las drogas y estupefacientes' empieza en la pág. 40; la pág. 39 es la tabla de efectos del alcohol). Cambiar la ref a 'pág. 40'.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-033",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "v2 aprobada: distractor C ahora es la D.7 con su texto real.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-047",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "v2 aprobada: la opción C y la regla parten del art. 69 (retroceder para estacionar está permitido) y luego matizan la D.7.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-050",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "v2 aprobada: E.4 con '2 años cada vez que reincide' e inmovilización de 1 año cada vez, como la ley.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-059",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "v2 aprobada: fuente corregida a pág. 40.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-060",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-061",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-062",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-063",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-064",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-065",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Aprobada. Casi igual a NOR-079 (misma regla, art. 94 último inciso); si quieres variedad, deja una de las dos.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-066",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-067",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-068",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-069",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-070",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-071",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-072",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-073",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Aprobada. Detalle de forma: la 'situacion' está redactada como pregunta; mejor 'Un motociclista usa un casco abatible'.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-074",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-075",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-076",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Aprobada. Ley 2435 de 2024 art. 2: D.3 a D.7 reescritos sin la frase de inmovilización; Res. 45295 desactualizada. Criterio del proyecto: manda la ley.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-077",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Aprobada. Es poco probable como pregunta de examen (errata de la ley), pero el dato es correcto (art. 94 remite al 69; las señales están en el 67).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-078",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Aprobada. Art. 94 inciso 1 vs art. 96 num. 1; coincide con la ficha de motociclistas.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-079",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Aprobada. Duplica NOR-065; ver nota.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-080",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-081",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-082",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Aprobada. Sugerencia: no usar el nombre de Hanner en la situación; poner un nombre genérico como en las demás.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-083",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-084",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-085",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-086",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-087",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-088",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-089",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-090",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-091",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-092",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-093",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-094",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-095",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-096",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-097",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Aprobada. D.1 'licencia de conducción correspondiente' + Res. 45295 art. 5.2.1.6 par. 2 ('indispensablemente con las categorías A1 o A2, según el caso').",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-098",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-099",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-100",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-101",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Aprobada. Art. 52 (Ley 2294 de 2023 art. 179): 5.º año particulares distintos de motos; 2 años motos y servicio público.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-102",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-103",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-104",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-105",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-106",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-107",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Aprobada. Art. 74: 'En proximidad a una intersección' → 30 km/h.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-108",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-109",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-110",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-111",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-112",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-113",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-114",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-115",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-116",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-117",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Aprobada. Res. 45295 C.29 conserva los límites anteriores; arts. 106–107 vigentes (Ley 2251 arts. 12–13).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-118",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley: arts. 2, 17, 19, 22, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106, 107, 131; Res. 45295 5.2.1.4–5.2.1.6 y 7.4.4; manual págs. 11, 16, 17, 43–44, 95.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-119",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Aprobada. Manual pág. 43 ('velocidad adecuada'); además el art. 74 obliga a bajar a 30 km/h con poca visibilidad: se puede añadir a las fuentes.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-073",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "v2: situación como afirmación. Res. 45295 7.4.4 c).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-079",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "v2: ángulo nuevo (acompañante sin casco). Art. 94: casco para conductor y acompañantes; 'la no utilización del casco cuando corresponda dará lugar a la inmovilización'. C.24.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-082",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "v2: nombre genérico.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-119",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "v2: art. 74 añadido a las fuentes.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-120",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-121",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-122",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-123",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-124",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-125",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-126",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-127",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-128",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Fecha verificada en Función Pública (revisión de apuntes).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-129",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-130",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-131",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-132",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-133",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-134",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-135",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-136",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-137",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-138",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-139",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-140",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-141",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-142",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-143",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 6 par. 3: 'Los gobernadores y los alcaldes, las Asambleas Departamentales y los Concejos Municipales, no podrán, en ningún caso, dictar normas de tránsito de carácter permanente'.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-144",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-145",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-146",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-147",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-148",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-149",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-150",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-151",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-152",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-153",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-154",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-155",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-156",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-157",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-158",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-159",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-160",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-161",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-162",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-163",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 136A (Ley 2251 art. 8): organismos de tránsito o CIA.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-164",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-165",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-166",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-167",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-168",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-169",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-170",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-171",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-172",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-173",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-174",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-175",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-176",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-177",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-178",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-179",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-180",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-181",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-182",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-183",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-184",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-185",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-186",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-187",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-188",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-189",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-190",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-191",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Respuesta a la autoevaluación del manual (pág. 37): 60 km/h = 16,7 m/s × 10 s ≈ 167 m.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-192",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-193",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-194",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-195",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-196",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-197",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-198",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-199",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-200",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-201",
+    "version": 1,
+    "veredicto": "corregir",
+    "nota": "Respuesta correcta (C.40, 15 SMDLV), pero la fuente está mal: el literal C.40 NO existe en el art. 131 de la Ley 769 (la letra C termina en C.39); está solo en la codificación de la Res. 20223040045295, art. 8.5.1. Cambiar la fuente a { doc: 'res-45295', ref: 'art. 8.5.1, C.40' } y, si se quiere, añadir ley-769 art. 76 num. 5. Añadir en la explicación que es un código de la resolución del Ministerio.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-202",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-203",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-204",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-205",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-206",
+    "version": 1,
+    "veredicto": "corregir",
+    "nota": "El enunciado pregunta '¿Está obligado a usar la ciclorruta?' como si fuera regla legal, pero la respuesta 'no' es la posición del manual ANSV (pág. 59); el art. 94 de la Ley 769 dice literalmente que deben conducir 'donde existan, en aquellas especialmente diseñadas para ello', y la opción A es casi ese texto. Para no enseñar como falsa una lectura literal de la ley: poner en el enunciado 'Según el manual de la ANSV, ¿está obligado...?' y añadir en la explicación la advertencia del art. 94 (como quedó en la ficha de infraestructura). Alternativa: retirar la pregunta, que además no es tema de moto.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-207",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-208",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-209",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-210",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 77 (30 SMDLV en el texto) vs C.39 en la letra C: coincide con la ficha.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-211",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Coincide con la ficha (tanda 3) y con la ley/manual citados (arts. 1, 2, 3, 6, 7, 19, 55, 64, 66, 69, 70, 71, 73, 75–77, 79, 82, 127, 134–136, 136A, 142, 159, 161; Res. 45295 7.4.4 y 8.5.3; manual págs. 10, 33–37, 59).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-201",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "v2: fuente Res. 45295 art. 8.5.1 C.40 y explicación que aclara que no está en el art. 131.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-206",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "v2: 'según el manual de la ANSV' en el enunciado y la tensión con el art. 94 en la explicación. Igual que la ficha de infraestructura.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-004",
+    "version": 2,
+    "veredicto": "corregir",
+    "nota": "Explicación genérica: la opción correcta solo dice «correcta» (o un distractor solo dice «falso» / «es otra conducta») sin el porqué ni el dato. Los datos están en la regla; pasarlos a la explicación por opción. A: por qué (art. 131 F ordena inmovilizar en todos los grados; 1.1.4 fija 1 día hábil).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-008",
+    "version": 2,
+    "veredicto": "corregir",
+    "nota": "Explicación genérica: la opción correcta solo dice «correcta» (o un distractor solo dice «falso» / «es otra conducta») sin el porqué ni el dato. Los datos están en la regla; pasarlos a la explicación por opción. A: decir qué hace cada uno (el agente certificado mide; el inspector adelanta el proceso y sanciona). B: por qué (Res. 1844 num. 7.2.3).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-009",
+    "version": 2,
+    "veredicto": "corregir",
+    "nota": "Explicación genérica: la opción correcta solo dice «correcta» (o un distractor solo dice «falso» / «es otra conducta») sin el porqué ni el dato. Los datos están en la regla; pasarlos a la explicación por opción. C: por qué (Res. 1844, alcance: el tamizaje es cualitativo, sí/no, y selecciona a quién se le hace la medición evidencial).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-012",
+    "version": 2,
+    "veredicto": "corregir",
+    "nota": "Explicación genérica: la opción correcta solo dice «correcta» (o un distractor solo dice «falso» / «es otra conducta») sin el porqué ni el dato. Los datos están en la regla; pasarlos a la explicación por opción. B: por qué con el dato del manual (pág. 38: deterioro de reflejos y juicio con menos de 4 cervezas).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-013",
+    "version": 2,
+    "veredicto": "corregir",
+    "nota": "Explicación genérica: la opción correcta solo dice «correcta» (o un distractor solo dice «falso» / «es otra conducta») sin el porqué ni el dato. Los datos están en la regla; pasarlos a la explicación por opción. C: por qué (manual pág. 41 compara los antihistamínicos sedantes con 0,5–0,8 g/l).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-014",
+    "version": 2,
+    "veredicto": "corregir",
+    "nota": "Opción B degenerada: «Causal de suspensión: la tercera de ese artículo» no enuncia ninguna conducta; el examinado no puede responder con contenido. Reescribir B como «Conducir en estado de embriaguez o bajo el efecto de drogas» (art. 26, causal 3 de suspensión) y separar A y C en la explicación (fraude = cancelación num. 3; muerte del titular = cancelación).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-015",
+    "version": 2,
+    "veredicto": "corregir",
+    "nota": "Explicación genérica: la opción correcta solo dice «correcta» (o un distractor solo dice «falso» / «es otra conducta») sin el porqué ni el dato. Los datos están en la regla; pasarlos a la explicación por opción. B y C: decir qué pasa en realidad (art. 26, cancelación num. 6: usar la licencia suspendida; la ley no duplica el plazo).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-020",
+    "version": 2,
+    "veredicto": "corregir",
+    "nota": "Explicación genérica: la opción correcta solo dice «correcta» (o un distractor solo dice «falso» / «es otra conducta») sin el porqué ni el dato. Los datos están en la regla; pasarlos a la explicación por opción. C: por qué (Ley 2486/2025 añadió la G con 6 SMDLV; A 4, B 8, C 15…).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-022",
+    "version": 2,
+    "veredicto": "corregir",
+    "nota": "Explicación genérica: la opción correcta solo dice «correcta» (o un distractor solo dice «falso» / «es otra conducta») sin el porqué ni el dato. Los datos están en la regla; pasarlos a la explicación por opción. A: decir qué coincide (los cuatro valores: 3 años, 180 SMDLV, 30 h, 3 días; art. 152 num. 1.3 y 2.1).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-026",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-028",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-029",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-032",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-033",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-035",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-036",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-037",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-038",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-039",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-040",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-041",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-042",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-043",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-044",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-046",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-047",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-048",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-049",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-050",
+    "version": 3,
+    "veredicto": "corregir",
+    "nota": "Explicación genérica: la opción correcta solo dice «correcta» (o un distractor solo dice «falso» / «es otra conducta») sin el porqué ni el dato. Los datos están en la regla; pasarlos a la explicación por opción. B: qué es la C.20 (carga de construcción sin protección). C: por qué (texto de la E.4: suspensión 1 año, +2 por reincidencia, inmovilización 1 año).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-051",
+    "version": 2,
+    "veredicto": "corregir",
+    "nota": "Explicación genérica: la opción correcta solo dice «correcta» (o un distractor solo dice «falso» / «es otra conducta») sin el porqué ni el dato. Los datos están en la regla; pasarlos a la explicación por opción. A: por qué (art. 26, cancelación num. 1: imposibilidad permanente). C: qué pasa (cancelación, no depende de infracciones).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-052",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-053",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-054",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-055",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-056",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-057",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-058",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-059",
+    "version": 4,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-060",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-061",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-062",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-063",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-064",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-065",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-066",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-067",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-068",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-069",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-070",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-071",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-072",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-073",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-074",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-075",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-076",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-077",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-078",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-079",
+    "version": 4,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-080",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-081",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-082",
+    "version": 4,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-083",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-084",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-085",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-086",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-087",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-088",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-089",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-090",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-091",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-092",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-093",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-094",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-095",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-096",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-097",
+    "version": 2,
+    "veredicto": "corregir",
+    "nota": "Explicación genérica: la opción correcta solo dice «correcta» (o un distractor solo dice «falso» / «es otra conducta») sin el porqué ni el dato. Los datos están en la regla; pasarlos a la explicación por opción. A: qué es la C.24 (incumplir normas de moto, 15 SMDLV) y por qué no aplica. B: por qué (D.1: sin la licencia correspondiente; la A1 solo hasta 125 cc, Res. 45295 5.2.1.6 par. 2).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-098",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-099",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-100",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-101",
+    "version": 2,
+    "veredicto": "corregir",
+    "nota": "Explicación genérica: la opción correcta solo dice «correcta» (o un distractor solo dice «falso» / «es otra conducta») sin el porqué ni el dato. Los datos están en la regla; pasarlos a la explicación por opción. A: qué texto está desactualizado (Res. 45295 C.35 con 2 años). C: por qué (arts. 51–52 con Ley 2294/2023: 5.º año particulares, 2 años motos).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-102",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-103",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-105",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-106",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-107",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-108",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-109",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-111",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-112",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-113",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-114",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Lote 1 de la reescritura: explicación por opción con el código o dato de cada distractor, largo parejo (sin x1,4 en el rango; 37 % más larga), letras 38/38/38. Datos verificados contra la ley compilada (arts. 2, 17, 19, 22–24, 26, 45, 51–52, 68, 74, 86, 94, 96, 96-1, 106–107, 131, 152) y Res. 45295.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-003",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-004",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-005",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-008",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-009",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-010",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-011",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-012",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-013",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-014",
+    "version": 5,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-015",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-017",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-018",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-019",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-020",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-022",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-023",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-024",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-025",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-027",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-030",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-031",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-034",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-045",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-050",
+    "version": 4,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-051",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-097",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-101",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-104",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-110",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-115",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-116",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-117",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-118",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-119",
+    "version": 4,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-120",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-121",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-122",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-123",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-124",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-125",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-126",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-127",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-128",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-129",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-130",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-131",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-132",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-133",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-134",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-135",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-136",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-137",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-138",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-139",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-140",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-141",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-142",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-143",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-144",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-145",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-146",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-147",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-148",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-149",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-150",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-151",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-152",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-153",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-154",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-155",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-156",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-157",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-158",
+    "version": 3,
+    "veredicto": "corregir",
+    "nota": "La opción correcta C («No: la sola sospecha no es excepción válida») responde la pregunta en su propio texto en vez de describir un caso. Reescribir C como un caso, por ejemplo «Que el conductor se vea nervioso, sin infracción comprobada», y dejar el juicio en la explicación.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-159",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-160",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-161",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-162",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-163",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-164",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-165",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-166",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-167",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-168",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-169",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-170",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-171",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-172",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-173",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-174",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-175",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-176",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-177",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-178",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-179",
+    "version": 3,
+    "veredicto": "corregir",
+    "nota": "Distractores degenerados: las opciones A y B dicen literalmente «otra infracción», lo que revela que son incorrectas. Reescribir con el nombre de la conducta: A «D.6, adelantar en lugar prohibido»; B «C.32, no respetar el paso del peatón». La explicación ya está bien.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-180",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-181",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-182",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-183",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-184",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-185",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-186",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-187",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-188",
+    "version": 3,
+    "veredicto": "corregir",
+    "nota": "Distractores degenerados: A y B dicen «otra infracción». Reescribir: A «B.23, usar pantallas adelante en movimiento»; B «C.32, no respetar el paso del peatón».",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-189",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-190",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-191",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-192",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-193",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-194",
+    "version": 3,
+    "veredicto": "corregir",
+    "nota": "Distractores degenerados: A y B dicen «otra infracción». Reescribir: A «C.38, usar el celular sin manos libres»; B «C.6, no usar el cinturón».",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-195",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-196",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-197",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-198",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-199",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-200",
+    "version": 3,
+    "veredicto": "corregir",
+    "nota": "Distractores degenerados: A y B dicen «infracción distinta». Reescribir con la conducta: A «C.40, ocupar un espacio para personas con discapacidad»; B «C.4, estacionar sin las precauciones o señales» (texto real de la C.4). La explicación de B también debe decir qué es la C.4, no solo que «es un código distinto».",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-201",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-202",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-203",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-204",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-205",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-206",
+    "version": 4,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-207",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-208",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-209",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-210",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-211",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Reescritura completa bajo el estándar de fundamento y la regla de 25 caracteres por letra; control limpio (37 % más larga, letras 70/71/70). Datos ya verificados en la revisión anterior y en esta (art. 152 tabla completa, art. 26, arts. 55–79, 82, 106–107, 127, 130–136A, 142, 159–161; Res. 45295 8.5.1 y 8.5.3; Código Penal arts. 109–110).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-158",
+    "version": 4,
+    "veredicto": "aprobada",
+    "nota": "Corrección verificada: distractores con la conducta real / opción como caso / explicación conforme al art. 116 / art. 79 citado.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-179",
+    "version": 4,
+    "veredicto": "aprobada",
+    "nota": "Corrección verificada: distractores con la conducta real / opción como caso / explicación conforme al art. 116 / art. 79 citado.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-188",
+    "version": 4,
+    "veredicto": "aprobada",
+    "nota": "Corrección verificada: distractores con la conducta real / opción como caso / explicación conforme al art. 116 / art. 79 citado.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-194",
+    "version": 4,
+    "veredicto": "aprobada",
+    "nota": "Corrección verificada: distractores con la conducta real / opción como caso / explicación conforme al art. 116 / art. 79 citado.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "NOR-200",
+    "version": 4,
+    "veredicto": "aprobada",
+    "nota": "Corrección verificada: distractores con la conducta real / opción como caso / explicación conforme al art. 116 / art. 79 citado.",
+    "fecha": "2026-11-28"
+  }
+]

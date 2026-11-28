@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 210" width="320" height="210" role="img" aria-label="Semáforo en rojo con un paso peatonal y una moto detenida antes de la raya, sin pisarla">
+  <rect x="0" y="0" width="320" height="210" rx="16" fill="#ffffff"/>
+  <rect x="1" y="1" width="318" height="208" rx="15" fill="none" stroke="#e4e4e4" stroke-width="2"/>
+
+  <rect x="10" y="150" width="300" height="48" fill="#3a3d44"/>
+
+  <g>
+    <rect x="228" y="150" width="8" height="48" fill="#f4f5f7"/>
+    <rect x="244" y="150" width="8" height="48" fill="#f4f5f7"/>
+    <rect x="260" y="150" width="8" height="48" fill="#f4f5f7"/>
+    <rect x="276" y="150" width="8" height="48" fill="#f4f5f7"/>
+  </g>
+  <line x1="222" y1="146" x2="222" y2="202" stroke="#c81e2b" stroke-width="3" stroke-dasharray="4 4"/>
+  <text x="222" y="130" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="12" fill="#c81e2b">RAYA</text>
+
+  <rect x="286" y="58" width="26" height="56" rx="6" fill="#1c1f26"/>
+  <circle cx="299" cy="84" r="10" fill="#c81e2b"/>
+  <line x1="299" y1="114" x2="299" y2="150" stroke="#5a5f6b" stroke-width="7"/>
+
+  <g>
+    <circle cx="150" cy="172" r="15" fill="none" stroke="#15171c" stroke-width="5"/>
+    <circle cx="192" cy="172" r="15" fill="none" stroke="#15171c" stroke-width="5"/>
+    <polyline points="150,160 166,148 188,148 192,160" fill="none" stroke="#15171c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="172" cy="124" r="11" fill="#15171c"/>
+    <line x1="172" y1="135" x2="172" y2="150" stroke="#15171c" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <text x="172" y="40" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#5a5f6b">se detiene <tspan fill="#2f9e58" font-weight="700">antes</tspan> de la raya</text>
+</svg>

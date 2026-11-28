@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420" width="400" height="420" role="img" aria-label="Moto de lado con los 6 puntos de la revisión preoperacional numerados: líquidos, frenos, sistema eléctrico, llantas, espejos y kit de arrastre">
+  <rect x="0" y="0" width="400" height="420" rx="16" fill="#ffffff"/>
+  <rect x="1" y="1" width="398" height="418" rx="15" fill="none" stroke="#e4e4e4" stroke-width="2"/>
+
+  <circle cx="90" cy="220" r="36" fill="none" stroke="#15171c" stroke-width="6"/>
+  <circle cx="290" cy="220" r="36" fill="none" stroke="#15171c" stroke-width="6"/>
+  <polyline points="90,220 90,190 130,175 250,175 290,190 290,220" fill="none" stroke="#15171c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="180" cy="150" rx="46" ry="22" fill="#e2a82f" stroke="#15171c" stroke-width="3"/>
+  <rect x="200" y="130" width="72" height="18" rx="9" fill="#2b2f38"/>
+  <circle cx="298" cy="158" r="12" fill="#f2e6c8" stroke="#15171c" stroke-width="3"/>
+  <line x1="290" y1="190" x2="302" y2="140" stroke="#15171c" stroke-width="6" stroke-linecap="round"/>
+  <line x1="302" y1="140" x2="320" y2="128" stroke="#15171c" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="318" cy="112" r="6" fill="#5a5f6b"/>
+  <rect x="68" y="195" width="10" height="14" rx="3" fill="#c81e2b"/>
+  <rect x="105" y="208" width="90" height="14" rx="7" fill="#9aa0ad"/>
+  <line x1="130" y1="175" x2="90" y2="218" stroke="#5a5f6b" stroke-width="3"/>
+  <circle cx="100" cy="205" r="11" fill="none" stroke="#5a5f6b" stroke-width="3"/>
+
+  <g font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">
+    <g fill="#c9871f"><circle cx="180" cy="148" r="11"/></g><text x="180" y="152">1</text>
+    <g fill="#c9871f"><circle cx="300" cy="138" r="11"/></g><text x="300" y="142">2</text>
+    <g fill="#c9871f"><circle cx="298" cy="158" r="11"/></g><text x="298" y="162">3</text>
+    <g fill="#c9871f"><circle cx="290" cy="220" r="11"/></g><text x="290" y="224">4</text>
+    <g fill="#c9871f"><circle cx="318" cy="112" r="11"/></g><text x="318" y="116">5</text>
+    <g fill="#c9871f"><circle cx="100" cy="205" r="11"/></g><text x="100" y="209">6</text>
+  </g>
+
+  <g font-family="IBM Plex Mono, monospace" font-size="14" fill="#15171c">
+    <text x="18" y="290">1. Líquidos: aceite, freno, combustible</text>
+    <text x="18" y="315">2. Frenos: manigueta, pedal, disco</text>
+    <text x="18" y="340">3. Eléctrico: faro, stop, direccionales, pito</text>
+    <text x="18" y="365">4. Llantas</text>
+    <text x="18" y="390">5. Espejos</text>
+  </g>
+  <text x="18" y="412" font-family="IBM Plex Mono, monospace" font-size="14" fill="#15171c">6. Kit de arrastre</text>
+  <rect x="0" y="0" width="0" height="0"/>
+  <text x="200" y="412" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#b65a19">Con la moto apagada · menos de 10 min</text>
+</svg>

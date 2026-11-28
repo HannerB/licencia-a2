@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Señal octogonal roja con la palabra PARE en blanco">
+  <rect x="0" y="0" width="240" height="240" rx="16" fill="#ffffff"/>
+  <rect x="1" y="1" width="238" height="238" rx="15" fill="none" stroke="#e4e4e4" stroke-width="2"/>
+  <polygon points="198.5,152.5 152.5,198.5 87.5,198.5 41.5,152.5 41.5,87.5 87.5,41.5 152.5,41.5 198.5,87.5"
+           fill="#c81e2b" stroke="#ffffff" stroke-width="9"/>
+  <text x="120" y="135" text-anchor="middle" font-family="'Arial Narrow', 'Helvetica Neue', Arial, sans-serif"
+        font-weight="700" font-size="46" letter-spacing="2" fill="#ffffff">PARE</text>
+</svg>

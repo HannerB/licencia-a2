@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320" width="360" height="320" role="img" aria-label="Vista desde arriba de un carril: un ciclista a la derecha y un carro adelantándolo por la izquierda, con una cota de 1,5 metros entre el ciclista y el costado del carro">
+  <rect x="0" y="0" width="360" height="320" rx="16" fill="#ffffff"/>
+  <rect x="1" y="1" width="358" height="318" rx="15" fill="none" stroke="#e4e4e4" stroke-width="2"/>
+  <rect x="50" y="20" width="260" height="240" fill="#f4f5f7"/>
+  <line x1="50" y1="20" x2="50" y2="260" stroke="#e4e4e4" stroke-width="2"/>
+  <line x1="310" y1="20" x2="310" y2="260" stroke="#e4e4e4" stroke-width="2"/>
+
+  <g transform="translate(250,100)">
+    <circle cx="0" cy="-10" r="9" fill="none" stroke="#2f9e58" stroke-width="4"/>
+    <circle cx="0" cy="10" r="9" fill="none" stroke="#2f9e58" stroke-width="4"/>
+    <line x1="0" y1="-10" x2="0" y2="10" stroke="#2f9e58" stroke-width="4"/>
+    <circle cx="0" cy="-16" r="5" fill="#2f9e58"/>
+  </g>
+  <text x="250" y="140" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#5a5f6b">ciclista</text>
+
+  <rect x="110" y="165" width="70" height="36" rx="8" fill="none" stroke="#15171c" stroke-width="4"/>
+  <text x="145" y="212" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#5a5f6b">carro</text>
+
+  <line x1="145" y1="130" x2="250" y2="130" stroke="#c9871f" stroke-width="3"/>
+  <line x1="145" y1="122" x2="145" y2="138" stroke="#c9871f" stroke-width="3"/>
+  <line x1="250" y1="122" x2="250" y2="138" stroke="#c9871f" stroke-width="3"/>
+  <text x="197" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="13" fill="#c9871f">1,5 m</text>
+
+  <line x1="180" y1="250" x2="180" y2="40" stroke="#9aa0ad" stroke-width="2" stroke-dasharray="3 10" marker-end="url(#fA)"/>
+  <defs><marker id="fA" markerWidth="10" markerHeight="10" refX="5" refY="8" orient="auto"><path d="M0,10 L5,0 L10,10 Z" fill="#9aa0ad"/></marker></defs>
+  <text x="200" y="290" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#5a5f6b">sentido de la vía</text>
+</svg>

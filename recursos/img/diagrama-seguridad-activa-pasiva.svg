@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" width="400" height="340" role="img" aria-label="Seguridad activa, que evita el choque antes, y seguridad pasiva, que reduce las lesiones durante el choque, con sus elementos">
+  <rect x="0" y="0" width="400" height="340" rx="16" fill="#ffffff"/>
+  <rect x="1" y="1" width="398" height="338" rx="15" fill="none" stroke="#e4e4e4" stroke-width="2"/>
+  <line x1="200" y1="20" x2="200" y2="320" stroke="#e4e4e4" stroke-width="2"/>
+
+  <text x="100" y="32" text-anchor="middle" font-family="Big Shoulders Text, Arial, sans-serif" font-weight="800" font-size="15" fill="#2f9e58">ACTIVA</text>
+  <text x="100" y="48" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#5a5f6b">evita el choque (antes)</text>
+  <text x="300" y="32" text-anchor="middle" font-family="Big Shoulders Text, Arial, sans-serif" font-weight="800" font-size="15" fill="#b65a19">PASIVA</text>
+  <text x="300" y="48" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#5a5f6b">reduce lesiones (durante)</text>
+
+  <g font-family="IBM Plex Mono, monospace" font-size="12" fill="#15171c">
+    <circle cx="30" cy="78" r="9" fill="none" stroke="#2f9e58" stroke-width="3"/><text x="48" y="82">Frenos y ABS</text>
+    <circle cx="30" cy="108" r="9" fill="none" stroke="#2f9e58" stroke-width="3"/><text x="48" y="112">Luces</text>
+    <circle cx="30" cy="138" r="9" fill="none" stroke="#2f9e58" stroke-width="3"/><text x="48" y="142">Dirección y llantas</text>
+    <circle cx="30" cy="168" r="9" fill="none" stroke="#2f9e58" stroke-width="3"/><text x="48" y="172">Suspensión</text>
+    <circle cx="30" cy="198" r="9" fill="none" stroke="#2f9e58" stroke-width="3"/><text x="48" y="202">Control de estabilidad</text>
+
+    <circle cx="230" cy="78" r="9" fill="none" stroke="#b65a19" stroke-width="3"/><text x="248" y="82">Cinturón</text>
+    <circle cx="230" cy="108" r="9" fill="none" stroke="#b65a19" stroke-width="3"/><text x="248" y="112">Airbag</text>
+    <circle cx="230" cy="138" r="9" fill="none" stroke="#b65a19" stroke-width="3"/><text x="248" y="142">Apoyacabezas</text>
+    <circle cx="230" cy="168" r="9" fill="none" stroke="#b65a19" stroke-width="3"/><text x="248" y="172">Habitáculo</text>
+    <circle cx="230" cy="198" r="9" fill="#faecd3" stroke="#b65a19" stroke-width="3"/><text x="248" y="202" font-weight="700">En moto: el casco</text>
+  </g>
+
+  <text x="200" y="260" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#5a5f6b">manual-ansv págs. 66, 80–82, 92</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 380" width="340" height="380" role="img" aria-label="Vía recta vista desde el puesto del motociclista, dividida en tres zonas: verde lejos, proactiva; amarilla a media distancia, activa; roja muy cerca, reactiva (de clase)">
+  <rect x="0" y="0" width="340" height="380" rx="16" fill="#ffffff"/>
+  <rect x="1" y="1" width="338" height="378" rx="15" fill="none" stroke="#e4e4e4" stroke-width="2"/>
+
+  <polygon points="150,30 190,30 290,330 50,330" fill="#f4f5f7" stroke="#e4e4e4" stroke-width="2"/>
+  <line x1="170" y1="30" x2="170" y2="330" stroke="#ffffff" stroke-width="4" stroke-dasharray="10 10"/>
+
+  <polygon points="154,30 186,30 198,110 142,110" fill="#2f9e58" opacity="0.45"/>
+  <polygon points="142,110 198,110 222,210 118,210" fill="#f2c230" opacity="0.5"/>
+  <polygon points="118,210 222,210 290,330 50,330" fill="#c81e2b" opacity="0.4"/>
+
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <text x="170" y="75" font-weight="700" font-size="13" fill="#1a6b38">Proactiva</text>
+    <text x="170" y="165" font-weight="700" font-size="13" fill="#8a6414">Activa</text>
+    <text x="170" y="275" font-weight="700" font-size="13" fill="#8a1b22">Reactiva</text>
+  </g>
+  <text x="170" y="355" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#9aa0ad">de clase</text>
+</svg>

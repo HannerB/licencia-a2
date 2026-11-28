@@ -1,66 +1,53 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Licencia A2: simulador del examen teórico de conducción (Colombia)
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+Simulador de estudio para el examen teórico de la licencia **A2** (moto de más de 125 cc), hecho para un curso en Barranquilla. Lo arma un equipo de sesiones de Claude Code a partir de los apuntes de clase, el *Manual de referencia para la conducción de vehículos* de la ANSV y el Código Nacional de Tránsito vigente.
 
-## About Laravel
+En línea: https://licencia.hanner.dev (necesita cuenta; para registrarse hace falta un código de invitación).
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## Qué tiene
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+- **Simulacro real:** 40 preguntas con la mezcla del examen (10 de movilidad, 6 de normas, 6 de señalización, 6 del vehículo y 12 de actitudes), 70 minutos y aprobación con 80 % en cada grupo por separado.
+- **Práctica por tema**, con el fundamento de cada respuesta: la regla, por qué cada opción y la fuente exacta.
+- **Espacio de conocimiento:** 42 fichas de estudio con imágenes, incluidas las señales del Manual de Señalización Vial 2024.
+- **Progreso por usuario**, guardado en el servidor: se ve igual en el celular y en el computador.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+## Estructura
 
-## Learning Laravel
+| Carpeta | Contenido |
+| --- | --- |
+| `temario/` | Fichas del espacio de conocimiento (markdown) e índice |
+| `banco/` | Preguntas por núcleo (JSON) |
+| `revision/` | Veredictos de la revisión: solo entran al simulador las preguntas aprobadas |
+| `recursos/` | Imágenes y su catálogo |
+| `app/` | La página (`index.html`), el armado (`build.mjs`) y el servidor (`server/`) |
+| `fuentes/` | Textos oficiales usados para verificar los datos |
+| `coordinacion/` | Reglas de trabajo, formato común y control de calidad (`verificar-banco.py`) |
+| `deploy/` | nginx y el script de publicación |
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+## Correrlo en local
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+Necesita Node 24 o más reciente, sin dependencias de npm.
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+```bash
+node app/build.mjs
+PORT=3000 DATA_DIR=./data-local INVITE_CODE=prueba node app/server/server.mjs
+# abrir http://localhost:3000 y registrarse con el código "prueba"
+```
 
-## Laravel Sponsors
+Control de calidad del banco:
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+```bash
+python coordinacion/verificar-banco.py
+```
 
-### Premium Partners
+## Publicar
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[WebReinvent](https://webreinvent.com/)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Jump24](https://jump24.co.uk)**
-- **[Redberry](https://redberry.international/laravel/)**
-- **[Active Logic](https://activelogic.com)**
-- **[byte5](https://byte5.de)**
-- **[OP.GG](https://op.gg)**
+En el servidor corre con Docker (`docker compose up -d --build`) detrás de nginx con HTTPS. Desde el PC, después de hacer push a `master`:
 
-## Contributing
+```bash
+bash deploy/publicar.sh
+```
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+## Historial
 
-## Code of Conduct
-
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
-
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+Este repositorio antes era `PLATAFORMA-VIVU-LARAVEL`. Ese código está en la rama `vivu-laravel` y en el tag `vivu-laravel-final`.

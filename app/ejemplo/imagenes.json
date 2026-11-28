@@ -1,0 +1,21 @@
+{
+  "nota": "Catálogo de ejemplo, solo para el piloto navegable mientras no hay imágenes reales pedidas en banco/imagenes-pedidas.json ni temario/imagenes-pedidas.json. No es el catálogo real (ese es recursos/imagenes.json).",
+  "imagenes": [
+    {
+      "id": "ejemplo-senal-pare",
+      "archivo": "ejemplo-senal-pare.svg",
+      "alt": "Señal octogonal roja con la palabra PARE en blanco",
+      "tipo": "senal",
+      "fuente": "Ilustrativa, no verificada contra el Manual de Señalización 2024 (es dato de ejemplo)",
+      "estado": "ejemplo"
+    },
+    {
+      "id": "ejemplo-diagrama-abs-cbs",
+      "archivo": "ejemplo-diagrama-abs-cbs.svg",
+      "alt": "Diagrama comparando el frenado con ABS y sin ABS en una moto",
+      "tipo": "diagrama",
+      "fuente": "Diagrama propio ilustrativo (es dato de ejemplo)",
+      "estado": "ejemplo"
+    }
+  ]
+}

@@ -1,0 +1,1199 @@
+[
+  {
+    "id": "diagrama-semaforo",
+    "descripcion": "Semáforo vertical de tres luces: roja arriba, amarilla en el centro, verde abajo. Limpio, sin fondo de calle.",
+    "referencia": "manual-ansv glosario (orden rojo, amarillo, verde)",
+    "usada_en": [
+      "senalizacion.semaforos"
+    ]
+  },
+  {
+    "id": "diagrama-semaforo-rojo-raya",
+    "descripcion": "Vista de una intersección: semáforo en rojo, paso peatonal (cebra) con su raya de inicio, y una moto detenida ANTES de la raya, sin pisarla.",
+    "referencia": "ley-769 art. 118",
+    "usada_en": [
+      "senalizacion.semaforos"
+    ]
+  },
+  {
+    "id": "agente-de-frente",
+    "descripcion": "Agente de tránsito de pie, de frente al conductor, brazos abajo pegados al cuerpo. Significa: circulación cerrada, detenerse.",
+    "referencia": "ley-769 art. 116",
+    "usada_en": [
+      "senalizacion.agentes-y-senales-manuales"
+    ]
+  },
+  {
+    "id": "agente-de-lado",
+    "descripcion": "Agente de tránsito de perfil (mostrando el costado) al conductor, brazos abajo. Significa: vía libre.",
+    "referencia": "ley-769 art. 116",
+    "usada_en": [
+      "senalizacion.agentes-y-senales-manuales"
+    ]
+  },
+  {
+    "id": "agente-brazos-90",
+    "descripcion": "Agente de tránsito de perfil con los dos brazos extendidos a 90 grados del cuerpo y las manos horizontales. Significa: aviso de cambio de vía libre a cerrada o al revés.",
+    "referencia": "ley-769 art. 116",
+    "usada_en": [
+      "senalizacion.agentes-y-senales-manuales"
+    ]
+  },
+  {
+    "id": "mano-giro-izquierda",
+    "descripcion": "Motociclista sobre su moto, visto desde atrás o en diagonal, con el brazo IZQUIERDO extendido horizontalmente. Significa: giro a la izquierda o cambio de carril.",
+    "referencia": "ley-769 art. 67",
+    "usada_en": [
+      "senalizacion.agentes-y-senales-manuales"
+    ]
+  },
+  {
+    "id": "mano-giro-derecha",
+    "descripcion": "Motociclista sobre su moto con el brazo IZQUIERDO en escuadra y la mano hacia arriba. Significa: giro a la derecha o cambio de carril. (También la pidió banco/ para SEN-005; es la misma imagen.)",
+    "referencia": "ley-769 art. 67",
+    "usada_en": [
+      "senalizacion.agentes-y-senales-manuales"
+    ]
+  },
+  {
+    "id": "mano-reducir-detenerse",
+    "descripcion": "Motociclista sobre su moto con el brazo IZQUIERDO en escuadra y la mano hacia abajo. Significa: reducir la velocidad o detenerse.",
+    "referencia": "ley-769 art. 67",
+    "usada_en": [
+      "senalizacion.agentes-y-senales-manuales"
+    ]
+  },
+  {
+    "id": "diagrama-prelacion-senales",
+    "descripcion": "Escalera o columna de 5 niveles, de mayor a menor prelación: 1 agente de tránsito, 2 señal transitoria (naranja), 3 semáforo, 4 señal vertical, 5 marca en el piso. Con un icono simple en cada nivel.",
+    "referencia": "ley-769 art. 111",
+    "usada_en": [
+      "senalizacion.prelacion-de-senales"
+    ]
+  },
+  {
+    "id": "diagrama-victimas-exceso-velocidad-2020",
+    "descripcion": "Gráfica de barras horizontales: muertos por exceso de velocidad en Colombia en 2020, según actor vial. Moto 69 %, Peatón 17 %, Usuario de vehículo 10 %, Usuario de bicicleta 4 %. La barra de la moto resaltada. Con un icono simple por actor.",
+    "referencia": "manual-ansv pág. 44, gráfica 4 (fuente: ONSV 2021 con datos de Medicina Legal)",
+    "usada_en": [
+      "movilidad.vision-cero-y-siniestros"
+    ]
+  },
+  {
+    "id": "diagrama-sistema-seguro",
+    "descripcion": "Una persona en el centro rodeada por cuatro piezas que encajan como un rompecabezas o un escudo: 'Vías y bermas seguras', 'Velocidades seguras', 'Vehículos seguros' y 'Usuarios seguros'. Debajo, la frase: 'El sistema tolera el error humano'.",
+    "referencia": "ley-2251 art. 2 lit. a; manual-ansv pág. 20",
+    "usada_en": [
+      "movilidad.sistema-seguro"
+    ]
+  },
+  {
+    "id": "diagrama-tipos-seguridad-vial",
+    "descripcion": "Línea de tiempo horizontal con un choque (estrella) en el medio. Antes de salir: 'Preventiva (de clase)', icono de revisión de la moto. Antes del choque: 'Activa: evita el choque', iconos de freno ABS y luz. En el choque: 'Pasiva: reduce las lesiones', iconos de casco y cinturón. Después: 'Paliativa (de clase)', icono de ambulancia. Preventiva y paliativa en un tono más claro o con la etiqueta 'de clase'.",
+    "referencia": "manual-ansv págs. 66 (activa) y 80 (pasiva); apuntes Movilidad 2 (preventiva y paliativa, de clase)",
+    "usada_en": [
+      "movilidad.factores-y-tipos-de-seguridad"
+    ]
+  },
+  {
+    "id": "diagrama-adelantar-ciclista",
+    "descripcion": "Vista desde arriba de un carril: un ciclista pegado a la derecha y una moto adelantándolo por la izquierda, con una cota entre los dos que diga '1,5 m mínimo'.",
+    "referencia": "ley-769 art. 60 par. 3; manual-ansv pág. 50",
+    "usada_en": [
+      "movilidad.actores-vulnerables"
+    ]
+  },
+  {
+    "id": "diagrama-protocolo-pas",
+    "descripcion": "Tres pasos numerados, de izquierda a derecha o de arriba abajo, con flechas: 1 PROTEGER (icono de escudo): 'Lugar seguro, evalúa riesgos, señaliza'. 2 AVISAR (icono de sirena o teléfono): '123 en ciudad, #767 en carretera'. 3 SOCORRER (icono de salvavidas): 'Ayuda según tu capacidad, sin causar más daño'.",
+    "referencia": "manual-ansv pág. 23, gráfica 3",
+    "usada_en": [
+      "movilidad.protocolo-pas"
+    ]
+  },
+  {
+    "id": "diagrama-distancia-seguridad",
+    "descripcion": "Cuatro franjas apiladas, cada una con una moto detrás de un carro en el mismo carril y una cota entre ellos: 'Hasta 30 km/h: 10 m', 'De 30 a 60 km/h: 20 m', 'De 60 a 80 km/h: 25 m', '80 km/h o más: 30 m'. La cota más larga cuanto más alta la velocidad. Nota abajo: 'Con lluvia, piso malo o carga: más distancia'.",
+    "referencia": "ley-769 art. 108; manual-ansv págs. 24–25",
+    "usada_en": [
+      "movilidad.conduccion-preventiva"
+    ]
+  },
+  {
+    "id": "diagrama-regla-3-segundos",
+    "descripcion": "Vía vista de lado o en diagonal con un poste de referencia. Un carro acaba de pasar el poste; detrás, una moto aún lejos del poste. Globos de conteo sobre la moto: '1101', '1102', '1103'. Texto: 'Si llegas al poste antes de terminar de contar, vas muy cerca'.",
+    "referencia": "manual-ansv pág. 96",
+    "usada_en": [
+      "movilidad.conduccion-preventiva",
+      "vehiculo.moto-tecnicas-y-maniobras"
+    ]
+  },
+  {
+    "id": "diagrama-puntos-ciegos-vehiculo-grande",
+    "descripcion": "Vista desde arriba de un bus (o camión) en una vía de dos carriles, con zonas sombreadas donde el conductor no ve: justo adelante, a lo largo de ambos costados y detrás. Una moto dentro de la zona sombreada de un costado (marcada en rojo: 'No te ve') y otra moto atrás, a distancia, fuera de la sombra (marcada en verde: 'Te ve'). No indicar tamaños exactos de las zonas.",
+    "referencia": "manual-ansv págs. 100 y 108; ley-769 art. 94",
+    "usada_en": [
+      "movilidad.conduccion-preventiva"
+    ]
+  },
+  {
+    "id": "diagrama-zonas-observacion",
+    "descripcion": "Vía recta vista desde el puesto del motociclista, dividida en tres franjas hacia adelante: verde lejos ('Proactiva'), amarilla a media distancia ('Activa') y roja muy cerca ('Reactiva'). Etiqueta pequeña: 'de clase'.",
+    "referencia": "apuntes Movilidad 4 (de clase); manual-ansv pág. 100 (mirar lejos)",
+    "usada_en": [
+      "movilidad.conduccion-preventiva"
+    ]
+  },
+  {
+    "id": "diagrama-escala-actitudes",
+    "descripcion": "Tarjeta como la del examen: arriba la afirmación 'Conduzco por el andén cuando no hay peatones'; debajo, cuatro casillas: 'Muy en desacuerdo', 'En desacuerdo', 'De acuerdo', 'Muy de acuerdo'. Las dos primeras con un chulo verde ('acierto') y las dos últimas con una X roja.",
+    "referencia": "manual-ansv pág. 112; res-37125 anexo 60 num. 1.2",
+    "usada_en": [
+      "actitudes.como-funcionan"
+    ]
+  },
+  {
+    "id": "moto-partes",
+    "descripcion": "Moto de calle vista de lado, con etiquetas en las partes que hay que ubicar: tablero (testigos), manigueta del freno delantero, pedal del freno trasero, acelerador (puño derecho), embrague, palanca de cambios, depósito del líquido de frenos, faro, stop, direccionales, espejos, llantas, kit de arrastre, tanque, estribos, escape y placa trasera. Dibujo limpio, sin fondo de calle.",
+    "referencia": "manual-ansv págs. 61, 96–98, 101–102; ley-769 art. 45 (una sola placa, trasera y reflectiva)",
+    "usada_en": [
+      "vehiculo.moto-saberes-esenciales"
+    ]
+  },
+  {
+    "id": "moto-revision-preoperacional",
+    "descripcion": "Moto vista de lado con los 6 puntos de la revisión preoperacional resaltados y numerados: 1 líquidos (aceite, líquido de frenos, combustible), 2 frenos (manigueta, pedal, disco), 3 sistema eléctrico (faro, stop, direccionales, pito), 4 llantas, 5 espejos, 6 kit de arrastre. Un rótulo: 'Con la moto apagada · menos de 10 minutos'.",
+    "referencia": "manual-ansv pág. 65",
+    "usada_en": [
+      "vehiculo.revision-preoperacional"
+    ]
+  },
+  {
+    "id": "moto-kit-de-arrastre",
+    "descripcion": "Detalle del kit de arrastre de la moto: el piñón pequeño a la salida del motor, la cadena y la corona grande en la rueda trasera, con sus nombres. Sin otras piezas.",
+    "referencia": "manual-ansv pág. 65 (nombra el kit de arrastre); sus partes son de clase (apuntes: Normas 1)",
+    "usada_en": [
+      "vehiculo.revision-preoperacional"
+    ]
+  },
+  {
+    "id": "diagrama-seguridad-activa-pasiva",
+    "descripcion": "Dos columnas. Izquierda, 'Seguridad activa: evita el choque (antes)': frenos y ABS, luces, dirección y llantas, suspensión, control de estabilidad. Derecha, 'Seguridad pasiva: reduce las lesiones (durante)': cinturón, airbag, apoyacabezas, habitáculo; y en la moto, el casco. Un icono simple por elemento.",
+    "referencia": "manual-ansv págs. 66, 80–82, 92",
+    "usada_en": [
+      "vehiculo.seguridad-activa-y-pasiva"
+    ]
+  },
+  {
+    "id": "diagrama-labrado-llanta",
+    "descripcion": "Corte transversal de la banda de una llanta: los surcos del labrado, el testigo de desgaste en el fondo de un surco y una regla que mide la profundidad. Rótulos: 'Mínimo moto: 1 mm (NTC 5375)' y 'Aconsejable: más de 3 mm (manual ANSV)'.",
+    "referencia": "manual-ansv pág. 76; NTC 5375:2012 num. 7.9",
+    "usada_en": [
+      "vehiculo.llantas"
+    ]
+  },
+  {
+    "id": "diagrama-desgaste-presion",
+    "descripcion": "Tres bandas de rodamiento vistas de frente, lado a lado: 'Presión correcta' (desgaste parejo), 'Exceso de aire' (gastada en el centro) y 'Falta de aire' (gastada en los bordes).",
+    "referencia": "manual-ansv pág. 76",
+    "usada_en": [
+      "vehiculo.llantas"
+    ]
+  },
+  {
+    "id": "diagrama-kit-carretera",
+    "descripcion": "Los 9 elementos del equipo de prevención y seguridad, dibujados y con su nombre: gato, cruceta, dos triángulos reflectivos, botiquín, extintor, dos tacos, caja de herramientas (alicate, destornilladores, llave de expansión, llaves fijas), llanta de repuesto y linterna.",
+    "referencia": "ley-769 art. 30; manual-ansv pág. 83",
+    "usada_en": [
+      "vehiculo.equipo-de-prevencion"
+    ]
+  },
+  {
+    "id": "diagrama-triangulos-distancia",
+    "descripcion": "Vista desde arriba de una vía: vehículo varado en su carril y un triángulo reflectivo detrás, en el mismo carril, con la cara reflectiva hacia los vehículos que se acercan. Debajo, las distancias: manual ANSV 12 m (vía residencial, 30 km/h), 24 m (arteria, 60 km/h), 44 m (carretera); ley en zona rural: señales entre 50 y 100 m adelante y atrás, con el vehículo fuera de la zona transitable.",
+    "referencia": "manual-ansv pág. 84; ley-769 art. 79",
+    "usada_en": [
+      "vehiculo.equipo-de-prevencion"
+    ]
+  },
+  {
+    "id": "moto-postura-correcta",
+    "descripcion": "Motociclista sentado en la moto, de perfil, con los 7 puntos de la postura numerados: 1 postura (brazos manejan la moto, unos 120°), 2 asiento adelantado (brazos un poco doblados), 3 codos relajados, 4 manos firmes a la altura de los codos o más abajo y muñeca derecha plana, 5 caderas centradas, 6 rodillas contra el tanque, 7 pies firmes en los estribos.",
+    "referencia": "manual-ansv págs. 96–97",
+    "usada_en": [
+      "vehiculo.puesta-en-marcha"
+    ]
+  },
+  {
+    "id": "moto-casco-ajuste",
+    "descripcion": "Cabeza de perfil con el casco bien puesto: la cabeza totalmente dentro del casco, la correa abrochada por debajo de la mandíbula (no sobre el mentón) con un espacio de 1 cm entre la correa y el cuello. Recuadro aparte: casco abatible con la mentonera cerrada. Sin placa pintada en el casco (la Ley 2251 de 2022 prohíbe exigirla).",
+    "referencia": "manual-ansv pág. 93; res-45295 art. 7.4.4; ley-769 art. 96 num. 5",
+    "usada_en": [
+      "vehiculo.moto-proteccion-personal"
+    ]
+  },
+  {
+    "id": "moto-elementos-proteccion",
+    "descripcion": "Motociclista de pie con el equipo completo y cada elemento señalado: casco certificado abrochado (obligatorio), chaleco o chaqueta reflectiva (obligatorio de 18:00 a 6:00 y con poca visibilidad), guantes, chaqueta, rodilleras y botas que cubren el tobillo, sin cordones (recomendados).",
+    "referencia": "manual-ansv págs. 92, 102; ley-769 arts. 94, 96",
+    "usada_en": [
+      "vehiculo.moto-proteccion-personal"
+    ]
+  },
+  {
+    "id": "moto-visibilidad-dia-noche",
+    "descripcion": "Dos escenas lado a lado. 'De día': moto en la vía con la luz delantera y la trasera encendidas. 'De 18:00 a 6:00': conductor y acompañante con chaleco reflectivo visible (no tapado por un morral) y las luces encendidas.",
+    "referencia": "ley-769 arts. 94 y 96 nums. 2 y 4; manual-ansv págs. 74, 95",
+    "usada_en": [
+      "vehiculo.moto-luces-y-visibilidad"
+    ]
+  },
+  {
+    "id": "diagrama-curva-moto",
+    "descripcion": "Curva vista desde arriba con la trayectoria de una moto y tres puntos marcados: inicio (frenos ya sueltos, empieza a inclinar), medio o ápice (hacia donde se dirige la moto) y salida (acelera progresivamente mientras endereza). Una línea punteada muestra la mirada del motociclista hacia el punto de fuga.",
+    "referencia": "manual-ansv págs. 99–100",
+    "usada_en": [
+      "vehiculo.moto-tecnicas-y-maniobras"
+    ]
+  },
+  {
+    "id": "diagrama-maniobras-a2",
+    "descripcion": "Pista de maniobras vista desde arriba: franja angosta de 25 cm de ancho por 4 m de largo; eslalon lento (máximo 30 km/h) con conos cada 3,75 m; eslalon rápido (mínimo 30 km/h) con conos cada 7 m; y un recorrido en ocho. Con las medidas escritas.",
+    "referencia": "manual-ansv pág. 104",
+    "usada_en": [
+      "vehiculo.moto-tecnicas-y-maniobras"
+    ]
+  },
+  {
+    "id": "moto-acompanante-subir",
+    "descripcion": "Acompañante subiendo a la moto por el lado izquierdo: una mano en el hombro del conductor, el pie izquierdo en el reposapiés y la pierna derecha pasando sobre el asiento. El conductor con los dos pies en el suelo y la mano en el freno delantero. El escape, del otro lado, marcado como zona caliente.",
+    "referencia": "manual-ansv pág. 101",
+    "usada_en": [
+      "vehiculo.moto-acompanante"
+    ]
+  },
+  {
+    "id": "moto-acompanante-posicion",
+    "descripcion": "Conductor y acompañante en marcha, de perfil: el acompañante lo más adelante posible sin invadir el puesto del conductor, a horcajadas, con los pies en los reposapiés y los brazos alrededor de la cintura del conductor; el morral lo lleva puesto el acompañante, no va entre los dos; ambos con casco. Recuadro con una X: acompañante agarrado de los hombros del conductor.",
+    "referencia": "manual-ansv págs. 101–103",
+    "usada_en": [
+      "vehiculo.moto-acompanante"
+    ]
+  },
+  {
+    "id": "diagrama-autoridades-transito",
+    "descripcion": "Columna o escalera de 8 niveles, de arriba abajo, con las autoridades de tránsito en el orden del artículo 3: 1 Ministro de Transporte, 2 Gobernadores y alcaldes, 3 Organismos de tránsito, 4 Policía Nacional (Dirección de Tránsito y Transporte), 5 Inspectores de policía y de tránsito y corregidores, 6 Superintendencia de Transporte, 7 Fuerzas Militares (solo donde no hay autoridad de tránsito), 8 Agentes de tránsito y transporte. Un icono simple en cada nivel. Mismo estilo que diagrama-prelacion-senales.",
+    "referencia": "ley-769 art. 3",
+    "usada_en": [
+      "normas.autoridades"
+    ]
+  },
+  {
+    "id": "moto-placa-trasera",
+    "descripcion": "Moto vista desde atrás, con una sola placa en la parte trasera (rectangular, reflectiva). Sin placa adelante. Sin números de placa reales: usar un texto genérico como ABC12D.",
+    "referencia": "ley-769 art. 45",
+    "usada_en": [
+      "normas.documentos"
+    ]
+  },
+  {
+    "id": "diagrama-plazos-rtm",
+    "descripcion": "Dos líneas de tiempo horizontales desde la fecha de matrícula. Arriba, 'Moto' (y vehículo de servicio público): primera revisión técnico-mecánica al cumplir 2 años, luego una marca cada año. Abajo, 'Carro particular': primera revisión a partir del 5.º año, luego cada año. Marcar los años 0 a 7.",
+    "referencia": "ley-769 arts. 51 y 52 (modificado por la Ley 2294 de 2023)",
+    "usada_en": [
+      "normas.documentos"
+    ]
+  },
+  {
+    "id": "diagrama-plazos-comparendo",
+    "descripcion": "Línea de tiempo desde el día del comparendo (día 0). Marcas: 'hasta 5 días: pagas el 50 % + curso'; 'hasta 5 días hábiles: presentarte o pedir audiencia'; 'hasta 20 días: pagas el 75 % + curso'; 'después: 100 % + intereses'. Una rama aparte: 'si no aceptas → audiencia pública → sanción (100 %) o absolución'. Nota al pie: 'con alcohol no hay descuento'.",
+    "referencia": "ley-769 arts. 135, 136 y 152 par. 5",
+    "usada_en": [
+      "normas.comparendo-y-procedimiento"
+    ]
+  },
+  {
+    "id": "senal-SR-30",
+    "descripcion": "Señal reglamentaria SR-30 VELOCIDAD MÁXIMA PERMITIDA, con el número 50 (km/h), fiel al manual.",
+    "referencia": "manual-senalizacion 2024, cap. 2, SR-30 (pág. 84, aprox.)",
+    "usada_en": [
+      "normas.velocidad"
+    ]
+  },
+  {
+    "id": "senal-SP-47",
+    "descripcion": "Señal preventiva SP-47 ZONA ESCOLAR, fiel al manual.",
+    "referencia": "manual-senalizacion 2024, cap. 2, SP-47 (págs. 133–134, aprox.)",
+    "usada_en": [
+      "normas.velocidad"
+    ]
+  },
+  {
+    "id": "diagrama-adelantar-ciclista-1-5m",
+    "descripcion": "Vista desde arriba de un carril: un ciclista a la derecha y un carro adelantándolo por la izquierda, con una cota de 1,5 m entre el ciclista y el costado del carro.",
+    "referencia": "ley-769 art. 60 par. 3 (Ley 2635 de 2026); manual-ansv pág. 50",
+    "usada_en": [
+      "normas.comportamiento-y-prelacion"
+    ]
+  },
+  {
+    "id": "diagrama-prelacion-derecha",
+    "descripcion": "Vista desde arriba de una intersección sin señales ni semáforo. Dos vehículos llegan al mismo tiempo por vías perpendiculares. Resaltar el que viene por la derecha del otro (flecha verde: pasa) y el otro esperando (flecha roja o signo de pare).",
+    "referencia": "ley-769 art. 70",
+    "usada_en": [
+      "normas.comportamiento-y-prelacion"
+    ]
+  },
+  {
+    "id": "diagrama-giro-izquierda-cede",
+    "descripcion": "Vista desde arriba de una intersección. Dos vehículos de frente, en sentidos opuestos: uno sigue derecho (flecha verde, pasa) y el otro quiere girar a la izquierda (flecha punteada, espera).",
+    "referencia": "ley-769 art. 70",
+    "usada_en": [
+      "normas.comportamiento-y-prelacion"
+    ]
+  },
+  {
+    "id": "diagrama-glorieta-prelacion",
+    "descripcion": "Vista desde arriba de una glorieta. Un vehículo circulando dentro (flecha verde, tiene prelación) y otro detenido en una entrada, esperando para entrar.",
+    "referencia": "ley-769 art. 70",
+    "usada_en": [
+      "normas.comportamiento-y-prelacion"
+    ]
+  },
+  {
+    "id": "diagrama-emergencia-orillarse",
+    "descripcion": "Vista desde arriba de una calzada de tres carriles en un mismo sentido. Una ambulancia con luces viene por el carril del medio; los demás vehículos se orillan hacia los carriles de los lados y se detienen, dejando libre el carril del medio.",
+    "referencia": "ley-769 art. 64",
+    "usada_en": [
+      "normas.comportamiento-y-prelacion"
+    ]
+  },
+  {
+    "id": "diagrama-distancia-celular",
+    "descripcion": "Moto en una vía recta con una cota larga: 'A 60 km/h, 10 segundos mirando el celular = unos 167 metros sin mirar la vía'. Puede mostrar el celular en la mano del conductor (tachado) al inicio del tramo.",
+    "referencia": "manual-ansv pág. 37 (autoevaluación de fatiga y distracción); 60 km/h = 16,7 m/s",
+    "usada_en": [
+      "normas.fatiga-y-distraccion"
+    ]
+  },
+  {
+    "id": "diagrama-estacionar-30cm-5m",
+    "descripcion": "Vista desde arriba de una esquina urbana. Un vehículo estacionado paralelo al andén, con una cota de 'máximo 30 cm' entre la llanta y el andén y otra de 'mínimo 5 m' entre el vehículo y la esquina (intersección).",
+    "referencia": "ley-769 arts. 75 y 76 num. 8; manual-ansv págs. 45–46",
+    "usada_en": [
+      "normas.estacionamiento-y-lugares-exclusivos"
+    ]
+  },
+  {
+    "id": "senal-SR-28",
+    "descripcion": "Señal reglamentaria SR-28 PROHIBIDO PARQUEAR, fiel al manual.",
+    "referencia": "manual-senalizacion 2024, cap. 2, SR-28 (pág. 79)",
+    "usada_en": [
+      "normas.estacionamiento-y-lugares-exclusivos"
+    ]
+  },
+  {
+    "id": "senal-SR-28A",
+    "descripcion": "Señal reglamentaria SR-28A PROHIBIDO PARQUEAR O DETENERSE, fiel al manual.",
+    "referencia": "manual-senalizacion 2024, cap. 2, SR-28A (pág. 79)",
+    "usada_en": [
+      "normas.estacionamiento-y-lugares-exclusivos"
+    ]
+  },
+  {
+    "id": "demarcacion-estacionamiento-discapacidad",
+    "descripcion": "Espacio de estacionamiento visto desde arriba, delimitado por un rectángulo, con el símbolo de accesibilidad universal demarcado en el centro, según la figura del manual.",
+    "referencia": "manual-senalizacion 2024, num. 3.16.5.3, fig. 3-26 (pág. 319)",
+    "usada_en": [
+      "normas.estacionamiento-y-lugares-exclusivos"
+    ]
+  },
+  {
+    "id": "moto-ocupar-carril",
+    "descripcion": "Vista desde arriba de una vía de dos carriles en el mismo sentido con carros en fila. A la izquierda de la imagen, una moto ocupando su carril detrás de un carro (marca verde: correcto). A la derecha, una moto pasando entre dos carros que van en sus carriles, por la línea divisoria (marca roja o X: prohibido).",
+    "referencia": "ley-769 arts. 94 y 96 num. 1; manual-ansv pág. 95",
+    "usada_en": [
+      "normas.motociclistas"
+    ]
+  },
+  {
+    "id": "moto-casco-chaleco-acompanante",
+    "descripcion": "Moto con conductor y un solo acompañante, los dos con casco abrochado y chaleco reflectivo, y la luz delantera encendida. Escena de día, para mostrar que la luz va encendida siempre.",
+    "referencia": "ley-769 arts. 94 y 96 nums. 2, 4 y 5",
+    "usada_en": [
+      "normas.motociclistas"
+    ]
+  },
+  {
+    "id": "moto-frenos-controles",
+    "descripcion": "Esquema de la moto con los dos controles de freno y a qué rueda llega cada uno: la manigueta del freno delantero (en el manubrio) a la rueda de adelante y el pedal del freno trasero a la de atrás. Recuadro 'CBS': un solo control frena las dos ruedas. Recuadro 'ABS': la rueda no se bloquea al frenar fuerte.",
+    "referencia": "manual-ansv págs. 61, 94, 98",
+    "usada_en": [
+      "vehiculo.moto-frenos-abs-cbs"
+    ]
+  },
+  {
+    "id": "diagrama-formas-colores-senales",
+    "descripcion": "Cuadro con un ejemplo de cada grupo y su nombre debajo: reglamentaria (círculo blanco con borde rojo), PARE (octágono rojo), CEDA EL PASO (triángulo blanco con borde rojo, punta abajo), SR-38 (rectángulo negro con flecha blanca), preventiva (rombo amarillo y negro), preventiva de usuarios vulnerables (rombo amarillo verde fluorescente), informativa de destino (rectángulo verde con letras blancas), informativa de servicios (rectángulo azul con recuadro blanco), turística (rectángulo marrón), obra (rombo naranja) y evento especial (rombo rosado fluorescente).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): forma y color en num. 2.1.3.3, págs. 35–36, y tabla 2-2, pág. 36; preventivas pág. 103; informativas pág. 146; obra pág. 604; eventos especiales pág. 790",
+    "usada_en": [
+      "senalizacion.senales-tipos-y-colores"
+    ]
+  },
+  {
+    "id": "senal-SR-01",
+    "descripcion": "Octágono rojo con borde blanco y la palabra PARE en letras blancas. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SR-01 PARE; descripción, pág. 63; Fig. 2-13, pág. 55; anexo Banco de señales, pág. 924",
+    "usada_en": [
+      "senalizacion.reglamentarias"
+    ]
+  },
+  {
+    "id": "senal-SR-02",
+    "descripcion": "Triángulo blanco con borde rojo y la punta hacia abajo, con la leyenda CEDA EL PASO. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SR-02 CEDA EL PASO; descripción, pág. 66; Fig. 2-13, pág. 55; anexo Banco de señales, pág. 926",
+    "usada_en": [
+      "senalizacion.reglamentarias"
+    ]
+  },
+  {
+    "id": "senal-SR-49",
+    "descripcion": "Copiar exactamente la figura del manual (pág. 66) antes de dibujar; la descripción en texto no basta. Rectángulo blanco con un círculo rojo que tiene una flecha negra hacia abajo y una flecha roja hacia arriba, y la leyenda PRIORIDAD AL SENTIDO CONTRARIO. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SR-49 PRIORIDAD AL SENTIDO CONTRARIO; descripción, pág. 66; Fig. 2-13, pág. 55; anexo Banco de señales, pág. 927",
+    "usada_en": [
+      "senalizacion.reglamentarias"
+    ]
+  },
+  {
+    "id": "senal-SR-04",
+    "descripcion": "Círculo rojo con una franja horizontal blanca y las palabras NO y PASE en blanco. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SR-04 NO PASE; descripción, pág. 68; Fig. 2-13, pág. 55; anexo Banco de señales, pág. 930",
+    "usada_en": [
+      "senalizacion.reglamentarias"
+    ]
+  },
+  {
+    "id": "senal-SR-06",
+    "descripcion": "Círculo blanco con borde rojo, flecha negra que gira a la izquierda y franja roja diagonal. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SR-06 PROHIBIDO GIRAR A LA IZQUIERDA; descripción, pág. 69; Fig. 2-13, pág. 55; anexo Banco de señales, pág. 931",
+    "usada_en": [
+      "senalizacion.reglamentarias"
+    ]
+  },
+  {
+    "id": "senal-SR-08",
+    "descripcion": "Círculo blanco con borde rojo, flecha negra que gira a la derecha y franja roja diagonal. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SR-08 PROHIBIDO GIRAR A LA DERECHA; descripción, pág. 70; Fig. 2-13, pág. 55; anexo Banco de señales, pág. 932",
+    "usada_en": [
+      "senalizacion.reglamentarias"
+    ]
+  },
+  {
+    "id": "senal-SR-10",
+    "descripcion": "Círculo blanco con borde rojo, flecha negra en forma de U y franja roja diagonal. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SR-10 PROHIBIDO GIRAR EN \"U\"; descripción, pág. 70; Fig. 2-13, pág. 55; anexo Banco de señales, pág. 933",
+    "usada_en": [
+      "senalizacion.reglamentarias"
+    ]
+  },
+  {
+    "id": "senal-SR-26",
+    "descripcion": "Círculo blanco con borde rojo, dos carros negros vistos de frente, uno al lado del otro, y franja roja diagonal. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SR-26 NO ADELANTAR; descripción, pág. 71; Fig. 2-13, pág. 55; anexo Banco de señales, pág. 936",
+    "usada_en": [
+      "senalizacion.reglamentarias"
+    ]
+  },
+  {
+    "id": "senal-SR-50",
+    "descripcion": "Rectángulo blanco con la señal de prohibido girar a la derecha arriba y la leyenda PROHIBIDO GIRAR A LA DERECHA CON LUZ ROJA. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SR-50 PROHIBIDO GIRAR A LA DERECHA CON LUZ ROJA; descripción, pág. 72; Fig. 2-13, pág. 55; anexo Banco de señales, pág. 937",
+    "usada_en": [
+      "senalizacion.reglamentarias"
+    ]
+  },
+  {
+    "id": "senal-SR-23",
+    "descripcion": "Círculo blanco con borde rojo, una motocicleta negra de perfil y franja roja diagonal. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SR-23 PROHIBIDA CIRCULACIÓN DE MOTOCICLETAS; descripción, pág. 75; Fig. 2-13, pág. 56; anexo Banco de señales, pág. 945",
+    "usada_en": [
+      "senalizacion.reglamentarias"
+    ]
+  },
+  {
+    "id": "senal-SR-22",
+    "descripcion": "Círculo blanco con borde rojo, una bicicleta negra y franja roja diagonal. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SR-22 PROHIBIDA CIRCULACIÓN DE BICICLETAS Y MOTOCICLOS; descripción, pág. 75; Fig. 2-13, pág. 56; anexo Banco de señales, pág. 944",
+    "usada_en": [
+      "senalizacion.reglamentarias"
+    ]
+  },
+  {
+    "id": "senal-SR-56",
+    "descripcion": "NOMBRE OFICIAL: SR-56 ZONA PEATONAL. Copiar exactamente la figura del manual (pág. 73); no guiarse por descripciones anteriores. Rectángulo blanco con un círculo rojo vacío arriba y la leyenda PRIORIDAD PEATONAL debajo. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SR-56 ZONA PEATONAL; descripción, pág. 73; Fig. 2-13, pág. 56; anexo Banco de señales, pág. 939",
+    "usada_en": [
+      "senalizacion.reglamentarias"
+    ]
+  },
+  {
+    "id": "senal-SR-29",
+    "descripcion": "Círculo blanco con borde rojo, una corneta negra y franja roja diagonal. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SR-29 PROHIBIDO PITAR; descripción, pág. 79; Fig. 2-13, pág. 57; anexo Banco de señales, pág. 958",
+    "usada_en": [
+      "senalizacion.reglamentarias"
+    ]
+  },
+  {
+    "id": "senal-SR-47",
+    "descripcion": "Círculo blanco con borde rojo, un carro negro dentro de un cuadro con una X y franja roja diagonal. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SR-47 NO BLOQUEAR INTERSECCIÓN; descripción, pág. 81; Fig. 2-13, pág. 57; anexo Banco de señales, pág. 961",
+    "usada_en": [
+      "senalizacion.demarcacion",
+      "senalizacion.reglamentarias"
+    ]
+  },
+  {
+    "id": "senal-SR-30A",
+    "descripcion": "Círculo blanco con borde rojo, el número 50 y debajo la palabra MIN. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SR-30A VELOCIDAD MÍNIMA PERMITIDA; descripción, pág. 84; Fig. 2-13, pág. 57; anexo Banco de señales, pág. 967",
+    "usada_en": [
+      "senalizacion.reglamentarias"
+    ]
+  },
+  {
+    "id": "senal-SR-11",
+    "descripcion": "Círculo blanco con borde rojo y dos flechas negras verticales, una hacia abajo y otra hacia arriba. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SR-11 CIRCULACIÓN EN AMBOS SENTIDOS; descripción, pág. 81; Fig. 2-13, pág. 57; anexo Banco de señales, pág. 963",
+    "usada_en": [
+      "senalizacion.reglamentarias"
+    ]
+  },
+  {
+    "id": "senal-SR-48",
+    "descripcion": "Rectángulo blanco con borde negro, el símbolo de una prohibición en gris cruzado por franjas diagonales negras y la leyenda FIN PROHIBICIÓN. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SR-48 FIN PROHIBICIÓN; descripción, pág. 87; Fig. 2-13, pág. 58; anexo Banco de señales, pág. 973",
+    "usada_en": [
+      "senalizacion.reglamentarias"
+    ]
+  },
+  {
+    "id": "senal-SR-03",
+    "descripcion": "Círculo blanco con borde rojo y una flecha negra vertical hacia arriba. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SR-03 DIRECCIÓN OBLIGADA O SIGA DE FRENTE; descripción, pág. 88; Fig. 2-13, pág. 58; anexo Banco de señales, pág. 975",
+    "usada_en": [
+      "senalizacion.reglamentarias"
+    ]
+  },
+  {
+    "id": "senal-SR-38",
+    "descripcion": "Rectángulo negro con borde blanco y una flecha blanca horizontal de una sola punta. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SR-38 SENTIDO ÚNICO DE CIRCULACIÓN; descripción, pág. 91; Fig. 2-13, pág. 58; anexo Banco de señales, pág. 983",
+    "usada_en": [
+      "senalizacion.reglamentarias"
+    ]
+  },
+  {
+    "id": "senal-SR-39",
+    "descripcion": "Rectángulo negro con borde blanco y una flecha blanca horizontal con punta en los dos extremos. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SR-39 CIRCULACIÓN EN AMBOS SENTIDOS; descripción, pág. 91; Fig. 2-13, pág. 58; anexo Banco de señales, pág. 984",
+    "usada_en": [
+      "senalizacion.reglamentarias"
+    ]
+  },
+  {
+    "id": "senal-SR-35",
+    "descripcion": "Círculo blanco con borde rojo y dos círculos negros pequeños, como dos faros. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SR-35 CIRCULACIÓN CON LUCES BAJAS; descripción, pág. 90; Fig. 2-13, pág. 58; anexo Banco de señales, pág. 981",
+    "usada_en": [
+      "senalizacion.reglamentarias"
+    ]
+  },
+  {
+    "id": "senal-SR-36",
+    "descripcion": "Círculo blanco con borde rojo y una barra horizontal negra en el centro. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SR-36 RETÉN; descripción, pág. 90; Fig. 2-13, pág. 58; anexo Banco de señales, pág. 982",
+    "usada_en": [
+      "senalizacion.reglamentarias"
+    ]
+  },
+  {
+    "id": "senal-SR-44",
+    "descripcion": "Círculo blanco con borde rojo, dos carros negros en el mismo carril, uno detrás del otro, separados por una marca en forma de punta de flecha y entre líneas de carril segmentadas. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SR-44 CONSERVAR ESPACIAMIENTO; descripción, pág. 92; Fig. 2-13, pág. 58; anexo Banco de señales, pág. 985",
+    "usada_en": [
+      "senalizacion.reglamentarias"
+    ]
+  },
+  {
+    "id": "senal-SR-58",
+    "descripcion": "Círculo blanco con borde rojo y un bus articulado negro de perfil. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SR-58 CARRIL EXCLUSIVO; descripción, pág. 93; Fig. 2-13, pág. 59; anexo Banco de señales, pág. 988",
+    "usada_en": [
+      "senalizacion.reglamentarias"
+    ]
+  },
+  {
+    "id": "senal-SR-59",
+    "descripcion": "Círculo blanco con borde rojo, un carro y un ciclista negros separados por una flecha de doble punta con la medida 1,5 m. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SR-59 DISTANCIA LATERAL DE SEGURIDAD CON CICLISTAS; descripción, pág. 94; Fig. 2-13, pág. 59; anexo Banco de señales, pág. 990",
+    "usada_en": [
+      "senalizacion.reglamentarias"
+    ]
+  },
+  {
+    "id": "senal-SR-40",
+    "descripcion": "Círculo blanco con borde rojo, un bus negro visto de frente y dos personas negras. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SR-40 ZONA EXCLUSIVA DE PARADERO; descripción, pág. 95; Fig. 2-13, pág. 59; anexo Banco de señales, pág. 993",
+    "usada_en": [
+      "senalizacion.reglamentarias"
+    ]
+  },
+  {
+    "id": "senal-SRM-01",
+    "descripcion": "Círculo blanco con borde rojo y una motocicleta negra de perfil, sin franja diagonal. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SRM-01 SOLO MOTOCICLETAS; descripción, pág. 586; num. 6.3.4.3, pág. 586; anexo Banco de señales, pág. 1256",
+    "usada_en": [
+      "senalizacion.infraestructura",
+      "senalizacion.reglamentarias"
+    ]
+  },
+  {
+    "id": "senal-SP-01",
+    "descripcion": "Rombo amarillo con una flecha negra que sube y gira en ángulo recto a la izquierda. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SP-01 CURVA CERRADA A LA IZQUIERDA; descripción, pág. 109; Fig. 2-26, pág. 97; anexo Banco de señales, pág. 997",
+    "usada_en": [
+      "senalizacion.preventivas"
+    ]
+  },
+  {
+    "id": "senal-SP-03",
+    "descripcion": "Rombo amarillo con una flecha negra que sube y se curva suavemente a la izquierda. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SP-03 CURVA PRONUNCIADA A LA IZQUIERDA; descripción, pág. 109; Fig. 2-26, pág. 97; anexo Banco de señales, pág. 999",
+    "usada_en": [
+      "senalizacion.preventivas"
+    ]
+  },
+  {
+    "id": "senal-SP-05",
+    "descripcion": "Rombo amarillo con una flecha negra en zigzag de ángulos rectos, primero a la izquierda y luego a la derecha. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SP-05 CURVA Y CONTRA-CURVA CERRADA PRIMERA A LA IZQUIERDA; descripción, pág. 110; Fig. 2-26, pág. 97; anexo Banco de señales, pág. 1001",
+    "usada_en": [
+      "senalizacion.preventivas"
+    ]
+  },
+  {
+    "id": "senal-SP-75",
+    "descripcion": "Rectángulo vertical amarillo con un chevrón negro en forma de punta de flecha. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SP-75 DELINEADOR DE CURVA HORIZONTAL; descripción, pág. 108; Fig. 2-26, pág. 97; anexo Banco de señales, pág. 996",
+    "usada_en": [
+      "senalizacion.preventivas"
+    ]
+  },
+  {
+    "id": "senal-SP-27",
+    "descripcion": "Rombo amarillo con un camión negro bajando por una pendiente y el porcentaje 10 % debajo. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SP-27 PENDIENTE FUERTE DE DESCENSO; descripción, pág. 114; Fig. 2-26, pág. 98; anexo Banco de señales, pág. 1010",
+    "usada_en": [
+      "senalizacion.preventivas"
+    ]
+  },
+  {
+    "id": "senal-SP-24",
+    "descripcion": "Rombo amarillo con una línea negra ondulada, como tres pequeñas lomas seguidas. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SP-24 SUPERFICIE RIZADA; descripción, pág. 115; Fig. 2-26, pág. 98; anexo Banco de señales, pág. 1013",
+    "usada_en": [
+      "senalizacion.preventivas"
+    ]
+  },
+  {
+    "id": "senal-SP-25",
+    "descripcion": "Rombo amarillo con una loma negra en el centro de una línea horizontal. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SP-25 PROXIMIDAD A RESALTO; descripción, pág. 116; Fig. 2-26, pág. 98; anexo Banco de señales, pág. 1014",
+    "usada_en": [
+      "senalizacion.infraestructura",
+      "senalizacion.preventivas"
+    ]
+  },
+  {
+    "id": "senal-SP-44",
+    "descripcion": "Rombo amarillo con un carro negro y, debajo, dos huellas de llanta negras en forma de S. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SP-44 SUPERFICIE DESLIZANTE; descripción, pág. 141; Fig. 2-26, pág. 102; anexo Banco de señales, pág. 1088",
+    "usada_en": [
+      "senalizacion.preventivas"
+    ]
+  },
+  {
+    "id": "senal-SP-71",
+    "descripcion": "Rombo amarillo con un carro negro que lanza piedras pequeñas hacia atrás con sus ruedas. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SP-71 PROYECCIÓN DE GRAVILLA; descripción, pág. 142; Fig. 2-26, pág. 102; anexo Banco de señales, pág. 1090",
+    "usada_en": [
+      "senalizacion.preventivas"
+    ]
+  },
+  {
+    "id": "senal-SP-28",
+    "descripcion": "Rombo amarillo con dos líneas negras verticales que se acercan entre sí por los dos lados. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SP-28 REDUCCIÓN DE CALZADA A AMBOS LADOS; descripción, pág. 119; Fig. 2-26, pág. 98; anexo Banco de señales, pág. 1022",
+    "usada_en": [
+      "senalizacion.preventivas"
+    ]
+  },
+  {
+    "id": "senal-SP-36",
+    "descripcion": "Rombo amarillo con dos líneas negras verticales que se estrechan en el centro, con marcas cortas hacia afuera en los extremos. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SP-36 PUENTE ANGOSTO; descripción, pág. 121; Fig. 2-26, pág. 99; anexo Banco de señales, pág. 1028",
+    "usada_en": [
+      "senalizacion.preventivas"
+    ]
+  },
+  {
+    "id": "senal-SP-11",
+    "descripcion": "Rombo amarillo con una cruz negra gruesa. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SP-11 INTERSECCIÓN DE VÍAS; descripción, pág. 123; Fig. 2-26, pág. 99; anexo Banco de señales, pág. 1034",
+    "usada_en": [
+      "senalizacion.preventivas"
+    ]
+  },
+  {
+    "id": "senal-SP-14",
+    "descripcion": "Rombo amarillo con una T negra. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SP-14 INTERSECCIÓN EN \"T\"; descripción, pág. 124; Fig. 2-26, pág. 99; anexo Banco de señales, pág. 1037",
+    "usada_en": [
+      "senalizacion.preventivas"
+    ]
+  },
+  {
+    "id": "senal-SP-20",
+    "descripcion": "Rombo amarillo con tres flechas negras curvas que forman un círculo. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SP-20 GLORIETA; descripción, pág. 126; Fig. 2-26, pág. 100; anexo Banco de señales, pág. 1043",
+    "usada_en": [
+      "senalizacion.preventivas"
+    ]
+  },
+  {
+    "id": "senal-SP-52",
+    "descripcion": "Rombo amarillo con una X negra sobre un tramo de vía férrea. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SP-52 CRUCE FERROVIARIO A NIVEL SIN BARRERA; descripción, pág. 127; Fig. 2-26, pág. 100; anexo Banco de señales, pág. 1046",
+    "usada_en": [
+      "senalizacion.preventivas"
+    ]
+  },
+  {
+    "id": "senal-SP-54",
+    "descripcion": "Dos franjas blancas con borde negro cruzadas en X, con la palabra FERROCARRIL. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SP-54 CRUZ DE SAN ANDRÉS; descripción, pág. 128; Fig. 2-26, pág. 100; anexo Banco de señales, pág. 1050",
+    "usada_en": [
+      "senalizacion.preventivas"
+    ]
+  },
+  {
+    "id": "senal-SP-23",
+    "descripcion": "Rombo amarillo con un semáforo negro con sus luces roja, amarilla y verde. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SP-23 PROXIMIDAD DE SEMÁFORO; descripción, pág. 130; Fig. 2-26, pág. 100; anexo Banco de señales, pág. 1052",
+    "usada_en": [
+      "senalizacion.preventivas"
+    ]
+  },
+  {
+    "id": "senal-SP-29",
+    "descripcion": "Rombo amarillo con una señal de PARE roja en el centro y una flecha negra hacia arriba encima. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SP-29 PROXIMIDAD A SEÑAL DE \"PARE\"; descripción, pág. 130; Fig. 2-26, pág. 100; anexo Banco de señales, pág. 1053",
+    "usada_en": [
+      "senalizacion.preventivas"
+    ]
+  },
+  {
+    "id": "senal-SP-33",
+    "descripcion": "Rombo amarillo con un triángulo de CEDA EL PASO, blanco con borde rojo, y una flecha negra hacia arriba encima. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SP-33 PROXIMIDAD DE SEÑAL \"CEDA EL PASO\"; descripción, pág. 131; Fig. 2-26, pág. 100; anexo Banco de señales, pág. 1054",
+    "usada_en": [
+      "senalizacion.preventivas"
+    ]
+  },
+  {
+    "id": "senal-SP-39",
+    "descripcion": "Rombo amarillo con dos flechas negras verticales, una hacia abajo y otra hacia arriba. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SP-39 DOS SENTIDOS DE TRÁNSITO; descripción, pág. 131; Fig. 2-26, pág. 100; anexo Banco de señales, pág. 1055",
+    "usada_en": [
+      "senalizacion.preventivas"
+    ]
+  },
+  {
+    "id": "senal-SP-46",
+    "descripcion": "Rombo amarillo verde fluorescente con un peatón negro caminando. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SP-46 ZONA DE PEATONES; descripción, pág. 133; Fig. 2-26, pág. 101; anexo Banco de señales, pág. 1060",
+    "usada_en": [
+      "senalizacion.preventivas"
+    ]
+  },
+  {
+    "id": "senal-SP-46A",
+    "descripcion": "Rombo amarillo verde fluorescente con un peatón negro caminando sobre las franjas de una cebra. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SP-46A PROXIMIDAD DE CRUCE PEATONAL; descripción, pág. 133; Fig. 2-26, pág. 101; anexo Banco de señales, pág. 1061",
+    "usada_en": [
+      "senalizacion.preventivas"
+    ]
+  },
+  {
+    "id": "senal-SP-48",
+    "descripcion": "Rombo amarillo verde fluorescente con un niño negro pateando una pelota. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SP-48 NIÑOS JUGANDO; descripción, pág. 136; Fig. 2-26, pág. 101; anexo Banco de señales, pág. 1066",
+    "usada_en": [
+      "senalizacion.preventivas"
+    ]
+  },
+  {
+    "id": "senal-SP-49",
+    "descripcion": "Rombo amarillo con la silueta negra de un oso hormiguero, como ejemplo de animal en la vía. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SP-49 PRESENCIA DE ANIMALES EN LA VÍA; descripción, pág. 137; Fig. 2-26, pág. 101; anexo Banco de señales, pág. 1067",
+    "usada_en": [
+      "senalizacion.preventivas"
+    ]
+  },
+  {
+    "id": "senal-SP-59",
+    "descripcion": "Rombo amarillo verde fluorescente con una bicicleta negra, y debajo una placa con un carro, un ciclista y la medida 1,5 m entre ellos. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SP-59 CICLISTAS EN LA VÍA; descripción, pág. 139; Fig. 2-26, pág. 102; anexo Banco de señales, pág. 1081",
+    "usada_en": [
+      "senalizacion.preventivas"
+    ]
+  },
+  {
+    "id": "senal-SP-42",
+    "descripcion": "Rombo amarillo con un talud del que caen piedras negras sobre la vía, junto a un carro. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SP-42 ZONA DE DESPRENDIMIENTO DE ROCAS; descripción, pág. 141; Fig. 2-26, pág. 102; anexo Banco de señales, pág. 1087",
+    "usada_en": [
+      "senalizacion.preventivas"
+    ]
+  },
+  {
+    "id": "senal-SP-73",
+    "descripcion": "Rombo amarillo con una palmera negra doblada por el viento y líneas que indican el viento. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SP-73 RÁFAGAS DE VIENTO LATERAL; descripción, pág. 142; Fig. 2-26, pág. 102; anexo Banco de señales, pág. 1092",
+    "usada_en": [
+      "senalizacion.preventivas"
+    ]
+  },
+  {
+    "id": "senal-SP-77",
+    "descripcion": "Rombo amarillo con la palabra NIEBLA en negro. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SP-77 ZONA DE NIEBLA; descripción, pág. 143; Fig. 2-26, pág. 102; anexo Banco de señales, pág. 1094",
+    "usada_en": [
+      "senalizacion.preventivas"
+    ]
+  },
+  {
+    "id": "senal-SI-05",
+    "descripcion": "Dos rectángulos verdes con borde blanco; en cada uno un destino con una flecha blanca hacia arriba y otro destino con una flecha blanca hacia la derecha. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SI-05 Señales de dirección; descripción, pág. 171; Fig. 2-54, pág. 171; ejemplo \"Dirección\" en Fig. 2-36, pág. 145",
+    "usada_en": [
+      "senalizacion.informativas-y-transitorias"
+    ]
+  },
+  {
+    "id": "senal-SI-06",
+    "descripcion": "Rectángulo verde con borde blanco y tres nombres de lugares en blanco, cada uno con su distancia en kilómetros a la derecha. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SI-06 SEÑAL DE CONFIRMACIÓN; descripción, pág. 174; Fig. 2-58, pág. 174; ejemplo \"Confirmación\" en Fig. 2-36, pág. 145; anexo Banco de señales, pág. 1110",
+    "usada_en": [
+      "senalizacion.informativas-y-transitorias"
+    ]
+  },
+  {
+    "id": "senal-SI-01",
+    "descripcion": "Escudo blanco con borde negro, el número 45 en negro grande y una letra A debajo. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SI-01 RUTA NACIONAL; descripción, pág. 174; Fig. 2-59, pág. 175; anexo Banco de señales, pág. 1114",
+    "usada_en": [
+      "senalizacion.informativas-y-transitorias"
+    ]
+  },
+  {
+    "id": "senal-SI-26",
+    "descripcion": "Rectángulo verde con borde blanco y el nombre de una avenida y su número de carrera en letras blancas. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SI-26 NOMBRE DE CALLES Y NOMENCLATURA URBANA; descripción, pág. 175; Fig. 2-60, pág. 175; ejemplo en Fig. 2-36, pág. 145; anexo Banco de señales, pág. 1118",
+    "usada_en": [
+      "senalizacion.informativas-y-transitorias"
+    ]
+  },
+  {
+    "id": "senal-SI-04",
+    "descripcion": "Placa verde, alta y angosta, con las letras Pr y el número 63 en vertical, y debajo una placa pequeña con el código de la ruta. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SI-04 POSTES DE REFERENCIA; descripción, pág. 177; Fig. 2-62, pág. 177; ejemplo en Fig. 2-36, pág. 145; anexo Banco de señales, pág. 1119",
+    "usada_en": [
+      "senalizacion.informativas-y-transitorias"
+    ]
+  },
+  {
+    "id": "senal-SI-16",
+    "descripcion": "Rectángulo azul con un recuadro blanco y una cruz roja en el centro. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SI-16 PRIMEROS AUXILIOS; descripción, pág. 190; Fig. 2-66, pág. 183; anexo Banco de señales, pág. 1134",
+    "usada_en": [
+      "senalizacion.informativas-y-transitorias"
+    ]
+  },
+  {
+    "id": "senal-SI-16A",
+    "descripcion": "Rectángulo azul con un recuadro blanco y una letra H negra. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SI-16A HOSPITAL; descripción, pág. 191; Fig. 2-66, pág. 183; anexo Banco de señales, pág. 1135",
+    "usada_en": [
+      "senalizacion.informativas-y-transitorias"
+    ]
+  },
+  {
+    "id": "senal-SI-22",
+    "descripcion": "Rectángulo azul con un recuadro blanco y un surtidor de combustible negro. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SI-22 ESTACIÓN DE SERVICIO; descripción, pág. 193; Fig. 2-66, pág. 183; anexo Banco de señales, pág. 1142",
+    "usada_en": [
+      "senalizacion.informativas-y-transitorias"
+    ]
+  },
+  {
+    "id": "senal-SI-23",
+    "descripcion": "Rectángulo azul con un recuadro blanco y una llanta negra vista de frente. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SI-23 MONTALLANTAS; descripción, pág. 193; Fig. 2-66, pág. 183; anexo Banco de señales, pág. 1145",
+    "usada_en": [
+      "senalizacion.informativas-y-transitorias"
+    ]
+  },
+  {
+    "id": "senal-SI-08",
+    "descripcion": "Rectángulo azul con un recuadro blanco y un bus negro de perfil. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SI-08 PARADERO DE BUSES; descripción, pág. 187; Fig. 2-66, pág. 182; anexo Banco de señales, pág. 1125",
+    "usada_en": [
+      "senalizacion.informativas-y-transitorias"
+    ]
+  },
+  {
+    "id": "senal-SI-35",
+    "descripcion": "Rectángulo azul con una cámara que emite ondas, un carro, un camión y una moto en blanco, y la palabra INICIO abajo. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SI-35 SISTEMA PARA DETECCIÓN ELECTRÓNICA DE INFRACCIONES; descripción, pág. 198; pág. 198; anexo Banco de señales, pág. 1158",
+    "usada_en": [
+      "senalizacion.informativas-y-transitorias"
+    ]
+  },
+  {
+    "id": "senal-SIM-06",
+    "descripcion": "Cuadrado azul con una letra P blanca arriba y una motocicleta blanca de perfil abajo. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SIM-06 PARQUEADERO PARA MOTOS; descripción, pág. 589; Fig. 6-65, pág. 587; anexo Banco de señales, pág. 1263",
+    "usada_en": [
+      "senalizacion.informativas-y-transitorias"
+    ]
+  },
+  {
+    "id": "senal-SIM-03",
+    "descripcion": "Rectángulo verde con dos motos blancas arriba de una línea, dos carros blancos abajo y la leyenda ZONA ESPERA MOTOS. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SIM-03 ZONA DE ESPERA ADELANTADA DE MOTOS EN INTERSECCIÓN; descripción, pág. 588; Fig. 6-65, pág. 587; anexo Banco de señales, pág. 1260",
+    "usada_en": [
+      "senalizacion.informativas-y-transitorias"
+    ]
+  },
+  {
+    "id": "senal-ST-02",
+    "descripcion": "Cuadrado marrón con borde blanco, un sol, una palmera y olas en blanco. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): ST-02 PLAYA; descripción, pág. 205; Fig. 2-73, pág. 203; anexo Banco de señales, pág. 1163",
+    "usada_en": [
+      "senalizacion.informativas-y-transitorias"
+    ]
+  },
+  {
+    "id": "diagrama-zonas-obra",
+    "descripcion": "Vista desde arriba de una vía con un carril cerrado por obra, en orden de avance: zona de prevención (señales naranjas), zona de transición (conos o delineadores que desvían al carril abierto), área de seguridad (espacio vacío), área de obras (trabajadores y máquina) y fin de la zona de obra. Rotular cada zona y la zona de tránsito por donde siguen los vehículos.",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): num. 7.2, págs. 598–600, Figura 7-1 (pág. 599)",
+    "usada_en": [
+      "senalizacion.informativas-y-transitorias"
+    ]
+  },
+  {
+    "id": "senal-SPO-01",
+    "descripcion": "Rombo naranja fluorescente con un trabajador negro cavando con una pala, y debajo una placa naranja con la leyenda A XXX m. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SPO-01 TRABAJO EN LA VÍA; descripción, pág. 618; pág. 618; anexo Banco de señales, pág. 1338",
+    "usada_en": [
+      "senalizacion.informativas-y-transitorias"
+    ]
+  },
+  {
+    "id": "senal-SPO-03",
+    "descripcion": "Rombo naranja fluorescente con una persona negra que sostiene una bandera con un brazo y extiende el otro. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SPO-03 AUXILIAR DE TRÁNSITO; descripción, pág. 620; pág. 620; anexo Banco de señales, pág. 1340",
+    "usada_en": [
+      "senalizacion.informativas-y-transitorias"
+    ]
+  },
+  {
+    "id": "senal-SPPO-01",
+    "descripcion": "Rombo naranja con una flecha negra que sube y gira en ángulo recto a la izquierda. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SPPO-01 CURVA CERRADA A LA IZQUIERDA (preventiva propia de obra); descripción, pág. 610; Fig. 7-5, pág. 610; anexo Banco de señales, pág. 1269",
+    "usada_en": [
+      "senalizacion.informativas-y-transitorias"
+    ]
+  },
+  {
+    "id": "senal-SRO-01",
+    "descripcion": "Círculo blanco con borde rojo, una franja roja diagonal y la leyenda VIA CERRADA en negro. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SRO-01 VÍA CERRADA; descripción, pág. 609; pág. 609; anexo Banco de señales, pág. 1265",
+    "usada_en": [
+      "senalizacion.informativas-y-transitorias"
+    ]
+  },
+  {
+    "id": "senal-SRO-02",
+    "descripcion": "Círculo blanco con borde rojo, una flecha negra horizontal hacia la derecha y la palabra DESVIO en negro. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SRO-02 DESVÍO; descripción, pág. 609; pág. 609; anexo Banco de señales, pág. 1266",
+    "usada_en": [
+      "senalizacion.informativas-y-transitorias"
+    ]
+  },
+  {
+    "id": "senal-SRO-03",
+    "descripcion": "Círculo blanco con borde rojo y la leyenda UNO A UNO en negro, en tres líneas. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SRO-03 UNO A UNO; descripción, pág. 609; pág. 609; anexo Banco de señales, pág. 1267",
+    "usada_en": [
+      "senalizacion.informativas-y-transitorias"
+    ]
+  },
+  {
+    "id": "senal-SRO-04",
+    "descripcion": "Paleta de mano con dos caras: una octagonal roja con la palabra PARE en blanco y otra circular verde con la palabra SIGA en blanco. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SRO-04 PARE/SIGA; descripción, pág. 661; Fig. 7-23, pág. 662 (paleta de 45 cm)",
+    "usada_en": [
+      "senalizacion.informativas-y-transitorias"
+    ]
+  },
+  {
+    "id": "senal-SIO-02",
+    "descripcion": "Rectángulo naranja con borde negro y la leyenda INICIO DE OBRA en negro. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SIO-02 INICIO DE OBRA; descripción, pág. 626; pág. 626; anexo Banco de señales, pág. 1345",
+    "usada_en": [
+      "senalizacion.informativas-y-transitorias"
+    ]
+  },
+  {
+    "id": "senal-SIO-03",
+    "descripcion": "Rectángulo naranja con borde negro y la leyenda FIN DE OBRA en negro. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): SIO-03 FIN DE OBRA; descripción, pág. 627; pág. 627; anexo Banco de señales, pág. 1346",
+    "usada_en": [
+      "senalizacion.informativas-y-transitorias"
+    ]
+  },
+  {
+    "id": "senal-PEE-01",
+    "descripcion": "Rombo rosado fluorescente con borde negro y la leyenda SINIESTRO VIAL en negro. Fiel al dibujo del manual (forma, colores, orla y pictograma).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): PEE-01 SINIESTRO VIAL; descripción, pág. 792; Fig. 8-1, pág. 791; anexo Banco de señales, pág. 1371",
+    "usada_en": [
+      "senalizacion.informativas-y-transitorias"
+    ]
+  },
+  {
+    "id": "demarcacion-lineas-centrales",
+    "descripcion": "Cuatro tramos cortos de una vía de doble sentido, cada uno rotulado: línea central amarilla segmentada (se puede adelantar), continua (no se adelanta), doble continua (nadie adelanta) y mixta continua + segmentada (adelanta solo quien tiene la segmentada de su lado). Con una moto en cada carril y flechas de sentido.",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): num. 3.9.4 y 3.10, págs. 283–289, tablas 3-7a a 3-7d",
+    "usada_en": [
+      "senalizacion.demarcacion"
+    ]
+  },
+  {
+    "id": "demarcacion-lineas-carril",
+    "descripcion": "Calzada de un solo sentido con tres carriles separados por líneas blancas segmentadas que pasan a ser continuas en los últimos metros antes de la línea de detención de un cruce; flechas de giro pintadas en los carriles a 2 m de la línea de detención.",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): num. 3.11, págs. 289–290 (continuas 15–20 m antes en cruces con PARE o CEDA EL PASO, 12–15 m en cruces con semáforo); flechas, pág. 310",
+    "usada_en": [
+      "senalizacion.demarcacion"
+    ]
+  },
+  {
+    "id": "demarcacion-achurados",
+    "descripcion": "Isla pintada en la calzada: área limitada por líneas continuas con franjas diagonales amarillas a 30° o 45°, entre dos flujos; opcional un ejemplo en V blanco donde un carril se separa.",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): num. 3.17.1, págs. 327–328, Figura 3-38",
+    "usada_en": [
+      "senalizacion.demarcacion"
+    ]
+  },
+  {
+    "id": "demarcacion-linea-detencion-ceda",
+    "descripcion": "Dos accesos a un cruce lado a lado: a la izquierda, línea de detención blanca continua y ancha con la leyenda PARE pintada antes; a la derecha, línea de CEDA EL PASO blanca segmentada (trazos de 80 cm y espacios de 40 cm) con el triángulo de CEDA EL PASO pintado antes.",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): num. 3.15, págs. 303–304, Figura 3-10; num. 3.18.1 y 3.18.2, págs. 330–333, Figuras 3-40 a 3-42",
+    "usada_en": [
+      "senalizacion.demarcacion"
+    ]
+  },
+  {
+    "id": "demarcacion-paso-cebra",
+    "descripcion": "Paso cebra entre dos andenes: franjas blancas paralelas al sentido de los carros (40–50 cm de ancho, separadas 40–100 cm), línea de detención blanca a 1,2 m antes de la cebra y una moto detenida antes de la línea.",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): num. 3.18.5.1, págs. 336–337, Figura 3-45",
+    "usada_en": [
+      "senalizacion.demarcacion"
+    ]
+  },
+  {
+    "id": "demarcacion-antibloqueo",
+    "descripcion": "Cruce visto desde arriba con un rectángulo amarillo pintado en el centro y dos diagonales amarillas en X que salen de sus vértices; un carro y una moto esperan antes del rectángulo; la señal SR-47 a un lado, antes del cruce. Opcional: variante en cuadrícula.",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): num. 3.18.4, págs. 334–335, Figura 3-44; señal SR-47, pág. 81",
+    "usada_en": [
+      "senalizacion.demarcacion"
+    ]
+  },
+  {
+    "id": "demarcacion-sardineles",
+    "descripcion": "Calle en perspectiva con tramos de sardinel de color: rojo frente a un hidrante (con tachas azules en el carril) y a la entrada de una estación de bomberos; azul frente a un hospital; y en un paradero de buses, rojo (aproximación), amarillo (donde para el bus) y rojo (salida).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): num. 3.9.3, pág. 283; num. 3.23, págs. 359–360; paraderos num. 3.20.1, pág. 353; hidrantes num. 3.25, pág. 361",
+    "usada_en": [
+      "senalizacion.demarcacion"
+    ]
+  },
+  {
+    "id": "demarcacion-zona-espera-motos",
+    "descripcion": "Acceso a un cruce con semáforo visto desde arriba: paso cebra, línea de detención de las motos, cajón de unos 4 m con el símbolo de una moto en cada carril y, detrás, la línea de detención de los carros; motos esperando en el cajón y carros detrás; un carril exclusivo de motos llega al cajón.",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): num. 6.3.3, págs. 582–583, Figura 6-61",
+    "usada_en": [
+      "senalizacion.demarcacion"
+    ]
+  },
+  {
+    "id": "demarcacion-motovia",
+    "descripcion": "Calzada de varios carriles con un carril exclusivo para motos: líneas blancas de carril con una línea azul paralela por el lado interior del carril de motos, el símbolo MOTO pintado en el carril y tachas por fuera de las líneas.",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): num. 6.3.3, págs. 580–582, Figuras 6-58 a 6-60",
+    "usada_en": [
+      "senalizacion.demarcacion",
+      "senalizacion.infraestructura"
+    ]
+  },
+  {
+    "id": "diagrama-partes-via",
+    "descripcion": "Corte transversal rotulado de dos vías: (1) carretera de doble calzada: cuneta, berma, línea de borde, carriles, calzada y separador central; (2) calle urbana: andén, sardinel y calzada con dos carriles y línea central amarilla. Indicar con una llave que calzada + bermas = corona.",
+    "referencia": "Ley 769 de 2002, art. 2 (definiciones); Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025), glosario págs. 868–879 (berma, calzada, carril, corona, separador)",
+    "usada_en": [
+      "senalizacion.la-via"
+    ]
+  },
+  {
+    "id": "diagrama-ciclo-infraestructura",
+    "descripcion": "Dos vistas desde arriba lado a lado: ciclorruta separada de la calzada por un bordillo o separador físico, y ciclobanda al nivel de la calzada separada solo con demarcación, pavimento verde y tachones; un carril de carros con una moto al lado, fuera de la ciclo-infraestructura.",
+    "referencia": "Manual ANSV 2026, pág. 59; Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025), glosario pág. 870 (ciclobanda, ciclorruta)",
+    "usada_en": [
+      "senalizacion.infraestructura"
+    ]
+  },
+  {
+    "id": "diagrama-resaltos",
+    "descripcion": "Vista de lado de dos resaltos con su nombre: parabólico o circular (loma redondeada, caras amarillas con triángulos blancos bordeados de negro) y trapezoidal o pompeyano (rampas de máximo 15 % y parte plana a la altura del andén, con una cebra encima).",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): num. 5.5.1.1 y 5.5.1.2, págs. 490–492, Figuras 5-30 y 5-31; demarcación del pompeyano, pág. 338, Figura 3-47",
+    "usada_en": [
+      "senalizacion.infraestructura"
+    ]
+  },
+  {
+    "id": "diagrama-dispositivos-via",
+    "descripcion": "Ilustración con el nombre de cada dispositivo: tacha u ojo de gato (con reflectivo), estoperol (domo de 10 cm, sin reflectivo), boya (domo sobre base cuadrada), tachón (pirámide baja, máximo 6 cm), bordillo traspasable y, en vertical, un delineador tubular amarillo con tres franjas reflectivas blancas y un marcador de obstáculo con franjas amarillas y negras.",
+    "referencia": "Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025): num. 5.3.4, págs. 455–460 (Figuras 5-1 a 5-5); delineador tubular, pág. 475; marcador de obstáculo, pág. 480, Figura 5-23",
+    "usada_en": [
+      "senalizacion.infraestructura"
+    ]
+  },
+  {
+    "id": "diagrama-glorieta",
+    "descripcion": "Glorieta vista desde arriba: isleta central, flechas del sentido de giro alrededor de la isleta, cuatro entradas con la señal CEDA EL PASO (SR-02) y su línea segmentada; un vehículo dentro de la glorieta y otro esperando en una entrada.",
+    "referencia": "Ley 769, arts. 2 (glorieta) y 70 (prelación del que está dentro); Manual de Señalización Vial 2024 (versión con fe de erratas, oct. 2025), SR-02 en ramales de entrada, pág. 66; SP-20, pág. 126",
+    "usada_en": [
+      "senalizacion.infraestructura"
+    ]
+  }
+]

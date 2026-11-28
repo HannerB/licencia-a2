@@ -1,19 +1,24 @@
-/.phpunit.cache
-/node_modules
-/public/build
-/public/hot
-/public/storage
-/storage/*.key
-/vendor
+# Datos privados: nunca al repositorio público
+CLAUDE.local.md
 .env
-.env.backup
-.env.production
-.phpunit.result.cache
-Homestead.json
-Homestead.yaml
-auth.json
-npm-debug.log
-yarn-error.log
-/.fleet
-/.idea
-/.vscode
+*.env.local
+deploy/publicar.local.sh
+
+# Base de datos y datos de usuarios
+data/
+data-local/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Lo que se genera al armar la página
+app/dist/
+
+# Herramientas
+node_modules/
+.claude/settings.local.json
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

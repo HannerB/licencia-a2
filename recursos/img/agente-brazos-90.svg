@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 260" width="240" height="260" role="img" aria-label="Agente de tránsito de perfil, mostrando el costado, con los dos brazos extendidos a 90 grados y las manos horizontales">
+  <rect x="0" y="0" width="240" height="260" rx="16" fill="#ffffff"/>
+  <rect x="1" y="1" width="238" height="258" rx="15" fill="none" stroke="#e4e4e4" stroke-width="2"/>
+
+  <circle cx="120" cy="46" r="20" fill="#2b2f38"/>
+  <path d="M138 44 q10 2 10 8 q0 4 -8 4" fill="#2b2f38"/>
+  <rect x="102" y="26" width="36" height="12" rx="5" fill="#15171c"/>
+
+  <rect x="102" y="68" width="36" height="84" rx="10" fill="#e2a82f"/>
+  <rect x="102" y="68" width="36" height="18" fill="#2b2f38" opacity="0.15"/>
+
+  <line x1="120" y1="86" x2="60" y2="86" stroke="#2b2f38" stroke-width="11" stroke-linecap="round"/>
+  <line x1="120" y1="86" x2="180" y2="86" stroke="#2b2f38" stroke-width="11" stroke-linecap="round"/>
+  <rect x="42" y="80" width="20" height="12" rx="5" fill="#2b2f38"/>
+  <rect x="178" y="80" width="20" height="12" rx="5" fill="#2b2f38"/>
+
+  <line x1="110" y1="150" x2="110" y2="222" stroke="#15171c" stroke-width="15" stroke-linecap="round"/>
+  <line x1="130" y1="150" x2="130" y2="222" stroke="#15171c" stroke-width="15" stroke-linecap="round"/>
+  <ellipse cx="120" cy="228" rx="16" ry="6" fill="#0b0c0f"/>
+
+  <text x="120" y="250" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#5a5f6b">de perfil, brazos a 90° = <tspan fill="#e2a82f" font-weight="700">aviso</tspan></text>
+</svg>

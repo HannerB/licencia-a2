@@ -1,0 +1,110 @@
+[
+  {
+    "id": "diagrama-autoridades-transito",
+    "descripcion": "Columna o escalera de 8 niveles, de arriba abajo, con las autoridades de tránsito en el orden del artículo 3: 1 Ministro de Transporte, 2 Gobernadores y alcaldes, 3 Organismos de tránsito, 4 Policía Nacional (Dirección de Tránsito y Transporte), 5 Inspectores de policía y de tránsito y corregidores, 6 Superintendencia de Transporte, 7 Fuerzas Militares (solo donde no hay autoridad de tránsito), 8 Agentes de tránsito y transporte. Un icono simple en cada nivel. Mismo estilo que diagrama-prelacion-senales.",
+    "referencia": "ley-769 art. 3",
+    "usada_en": ["normas.autoridades"]
+  },
+  {
+    "id": "moto-placa-trasera",
+    "descripcion": "Moto vista desde atrás, con una sola placa en la parte trasera (rectangular, reflectiva). Sin placa adelante. Sin números de placa reales: usar un texto genérico como ABC12D.",
+    "referencia": "ley-769 art. 45",
+    "usada_en": ["normas.documentos"]
+  },
+  {
+    "id": "diagrama-plazos-rtm",
+    "descripcion": "Dos líneas de tiempo horizontales desde la fecha de matrícula. Arriba, 'Moto' (y vehículo de servicio público): primera revisión técnico-mecánica al cumplir 2 años, luego una marca cada año. Abajo, 'Carro particular': primera revisión a partir del 5.º año, luego cada año. Marcar los años 0 a 7.",
+    "referencia": "ley-769 arts. 51 y 52 (modificado por la Ley 2294 de 2023)",
+    "usada_en": ["normas.documentos"]
+  },
+  {
+    "id": "diagrama-plazos-comparendo",
+    "descripcion": "Línea de tiempo desde el día del comparendo (día 0). Marcas: 'hasta 5 días: pagas el 50 % + curso'; 'hasta 5 días hábiles: presentarte o pedir audiencia'; 'hasta 20 días: pagas el 75 % + curso'; 'después: 100 % + intereses'. Una rama aparte: 'si no aceptas → audiencia pública → sanción (100 %) o absolución'. Nota al pie: 'con alcohol no hay descuento'.",
+    "referencia": "ley-769 arts. 135, 136 y 152 par. 5",
+    "usada_en": ["normas.comparendo-y-procedimiento"]
+  },
+  {
+    "id": "senal-SR-30",
+    "descripcion": "Señal reglamentaria SR-30 VELOCIDAD MÁXIMA PERMITIDA, con el número 50 (km/h), fiel al manual.",
+    "referencia": "manual-senalizacion 2024, cap. 2, SR-30 (pág. 84, aprox.)",
+    "usada_en": ["normas.velocidad"]
+  },
+  {
+    "id": "senal-SP-47",
+    "descripcion": "Señal preventiva SP-47 ZONA ESCOLAR, fiel al manual.",
+    "referencia": "manual-senalizacion 2024, cap. 2, SP-47 (págs. 133–134, aprox.)",
+    "usada_en": ["normas.velocidad"]
+  },
+  {
+    "id": "diagrama-adelantar-ciclista-1-5m",
+    "descripcion": "Vista desde arriba de un carril: un ciclista a la derecha y un carro adelantándolo por la izquierda, con una cota de 1,5 m entre el ciclista y el costado del carro.",
+    "referencia": "ley-769 art. 60 par. 3 (Ley 2635 de 2026); manual-ansv pág. 50",
+    "usada_en": ["normas.comportamiento-y-prelacion"]
+  },
+  {
+    "id": "diagrama-prelacion-derecha",
+    "descripcion": "Vista desde arriba de una intersección sin señales ni semáforo. Dos vehículos llegan al mismo tiempo por vías perpendiculares. Resaltar el que viene por la derecha del otro (flecha verde: pasa) y el otro esperando (flecha roja o signo de pare).",
+    "referencia": "ley-769 art. 70",
+    "usada_en": ["normas.comportamiento-y-prelacion"]
+  },
+  {
+    "id": "diagrama-giro-izquierda-cede",
+    "descripcion": "Vista desde arriba de una intersección. Dos vehículos de frente, en sentidos opuestos: uno sigue derecho (flecha verde, pasa) y el otro quiere girar a la izquierda (flecha punteada, espera).",
+    "referencia": "ley-769 art. 70",
+    "usada_en": ["normas.comportamiento-y-prelacion"]
+  },
+  {
+    "id": "diagrama-glorieta-prelacion",
+    "descripcion": "Vista desde arriba de una glorieta. Un vehículo circulando dentro (flecha verde, tiene prelación) y otro detenido en una entrada, esperando para entrar.",
+    "referencia": "ley-769 art. 70",
+    "usada_en": ["normas.comportamiento-y-prelacion"]
+  },
+  {
+    "id": "diagrama-emergencia-orillarse",
+    "descripcion": "Vista desde arriba de una calzada de tres carriles en un mismo sentido. Una ambulancia con luces viene por el carril del medio; los demás vehículos se orillan hacia los carriles de los lados y se detienen, dejando libre el carril del medio.",
+    "referencia": "ley-769 art. 64",
+    "usada_en": ["normas.comportamiento-y-prelacion"]
+  },
+  {
+    "id": "diagrama-distancia-celular",
+    "descripcion": "Moto en una vía recta con una cota larga: 'A 60 km/h, 10 segundos mirando el celular = unos 167 metros sin mirar la vía'. Puede mostrar el celular en la mano del conductor (tachado) al inicio del tramo.",
+    "referencia": "manual-ansv pág. 37 (autoevaluación de fatiga y distracción); 60 km/h = 16,7 m/s",
+    "usada_en": ["normas.fatiga-y-distraccion"]
+  },
+  {
+    "id": "diagrama-estacionar-30cm-5m",
+    "descripcion": "Vista desde arriba de una esquina urbana. Un vehículo estacionado paralelo al andén, con una cota de 'máximo 30 cm' entre la llanta y el andén y otra de 'mínimo 5 m' entre el vehículo y la esquina (intersección).",
+    "referencia": "ley-769 arts. 75 y 76 num. 8; manual-ansv págs. 45–46",
+    "usada_en": ["normas.estacionamiento-y-lugares-exclusivos"]
+  },
+  {
+    "id": "senal-SR-28",
+    "descripcion": "Señal reglamentaria SR-28 PROHIBIDO PARQUEAR, fiel al manual.",
+    "referencia": "manual-senalizacion 2024, cap. 2, SR-28 (pág. 79)",
+    "usada_en": ["normas.estacionamiento-y-lugares-exclusivos"]
+  },
+  {
+    "id": "senal-SR-28A",
+    "descripcion": "Señal reglamentaria SR-28A PROHIBIDO PARQUEAR O DETENERSE, fiel al manual.",
+    "referencia": "manual-senalizacion 2024, cap. 2, SR-28A (pág. 79)",
+    "usada_en": ["normas.estacionamiento-y-lugares-exclusivos"]
+  },
+  {
+    "id": "demarcacion-estacionamiento-discapacidad",
+    "descripcion": "Espacio de estacionamiento visto desde arriba, delimitado por un rectángulo, con el símbolo de accesibilidad universal demarcado en el centro, según la figura del manual.",
+    "referencia": "manual-senalizacion 2024, num. 3.16.5.3, fig. 3-26 (pág. 319)",
+    "usada_en": ["normas.estacionamiento-y-lugares-exclusivos"]
+  },
+  {
+    "id": "moto-ocupar-carril",
+    "descripcion": "Vista desde arriba de una vía de dos carriles en el mismo sentido con carros en fila. A la izquierda de la imagen, una moto ocupando su carril detrás de un carro (marca verde: correcto). A la derecha, una moto pasando entre dos carros que van en sus carriles, por la línea divisoria (marca roja o X: prohibido).",
+    "referencia": "ley-769 arts. 94 y 96 num. 1; manual-ansv pág. 95",
+    "usada_en": ["normas.motociclistas"]
+  },
+  {
+    "id": "moto-casco-chaleco-acompanante",
+    "descripcion": "Moto con conductor y un solo acompañante, los dos con casco abrochado y chaleco reflectivo, y la luz delantera encendida. Escena de día, para mostrar que la luz va encendida siempre.",
+    "referencia": "ley-769 arts. 94 y 96 nums. 2, 4 y 5",
+    "usada_en": ["normas.motociclistas"]
+  }
+]

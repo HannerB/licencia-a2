@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 260" width="380" height="260" role="img" aria-label="Dos tipos de resalto vistos de lado: parabólico o circular con caras amarillas y triángulos blancos, y trapezoidal o pompeyano con rampas y parte plana con una cebra encima">
+  <rect x="0" y="0" width="380" height="260" rx="16" fill="#ffffff"/>
+  <rect x="1" y="1" width="378" height="258" rx="15" fill="none" stroke="#e4e4e4" stroke-width="2"/>
+
+  <line x1="20" y1="120" x2="340" y2="120" stroke="#2b2f38" stroke-width="4"/>
+  <path d="M40 120 Q90 60 140 120" fill="#f2c230" stroke="#15171c" stroke-width="2"/>
+  <polygon points="75,100 85,85 95,100" fill="#ffffff" stroke="#15171c" stroke-width="1.5"/>
+  <polygon points="105,100 115,85 125,100" fill="#ffffff" stroke="#15171c" stroke-width="1.5"/>
+  <text x="90" y="145" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="11" fill="#15171c">Parabólico / circular</text>
+
+  <path d="M220 120 L235 90 L295 90 L310 120 Z" fill="#f2c230" stroke="#15171c" stroke-width="2"/>
+  <g fill="#ffffff"><rect x="240" y="90" width="8" height="10"/><rect x="256" y="90" width="8" height="10"/><rect x="272" y="90" width="8" height="10"/><rect x="288" y="90" width="8" height="10"/></g>
+  <text x="265" y="145" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="11" fill="#15171c">Trapezoidal / pompeyano</text>
+  <text x="265" y="163" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#5a5f6b">rampas máx. 15%, cebra encima</text>
+</svg>

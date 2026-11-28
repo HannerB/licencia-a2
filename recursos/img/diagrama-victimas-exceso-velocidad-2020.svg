@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 260" width="380" height="260" role="img" aria-label="Muertos por exceso de velocidad en Colombia en 2020 según actor vial: moto 69 por ciento, peatón 17 por ciento, usuario de vehículo 10 por ciento, usuario de bicicleta 4 por ciento">
+  <rect x="0" y="0" width="380" height="260" rx="16" fill="#ffffff"/>
+  <rect x="1" y="1" width="378" height="258" rx="15" fill="none" stroke="#e4e4e4" stroke-width="2"/>
+
+  <g font-family="IBM Plex Mono, monospace" font-size="13">
+    <circle cx="30" cy="40" r="11" fill="none" stroke="#15171c" stroke-width="3"/>
+    <text x="55" y="30" fill="#15171c">Moto</text>
+    <rect x="55" y="36" width="260" height="20" rx="4" fill="#c81e2b"/>
+    <text x="325" y="51" fill="#c81e2b" font-weight="700">69 %</text>
+
+    <circle cx="30" cy="100" r="11" fill="none" stroke="#5a5f6b" stroke-width="3"/>
+    <text x="55" y="90" fill="#15171c">Peatón</text>
+    <rect x="55" y="96" width="64" height="20" rx="4" fill="#9aa0ad"/>
+    <text x="128" y="111" fill="#5a5f6b" font-weight="700">17 %</text>
+
+    <circle cx="30" cy="160" r="11" fill="none" stroke="#5a5f6b" stroke-width="3"/>
+    <text x="55" y="150" fill="#15171c">Usuario de vehículo</text>
+    <rect x="55" y="156" width="38" height="20" rx="4" fill="#9aa0ad"/>
+    <text x="102" y="171" fill="#5a5f6b" font-weight="700">10 %</text>
+
+    <circle cx="30" cy="220" r="11" fill="none" stroke="#5a5f6b" stroke-width="3"/>
+    <text x="55" y="210" fill="#15171c">Usuario de bicicleta</text>
+    <rect x="55" y="216" width="15" height="20" rx="4" fill="#9aa0ad"/>
+    <text x="79" y="231" fill="#5a5f6b" font-weight="700">4 %</text>
+  </g>
+</svg>

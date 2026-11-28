@@ -1,0 +1,44 @@
+[
+  {
+    "id": "EJ-ACT-001",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "normas.velocidad",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Si voy tarde, acelerar un poco más de la cuenta en la moto no es un gran problema.",
+    "conducta": "riesgosa",
+    "fundamento": {
+      "regla": "Aumentar la velocidad para ganar tiempo es una conducta riesgosa, aunque parezca un exceso pequeño.",
+      "explicacion": "Aceptar esta frase (\"de acuerdo\" o \"muy de acuerdo\") normaliza un riesgo real: a mayor velocidad, menor tiempo de reacción y mayor gravedad de un posible siniestro. Lo seguro es estar en desacuerdo con la frase.",
+      "fuentes": [{ "doc": "manual-ansv", "ref": "págs. 42–44" }]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "EJ-ACT-002",
+    "version": 1,
+    "nucleo": "actitudes",
+    "tema": "vehiculo.moto-proteccion-personal",
+    "tipo": "actitud",
+    "situacion": null,
+    "enunciado": "Siempre debo exigirle casco a la persona que lleve de acompañante en mi moto, sin excepción.",
+    "conducta": "segura",
+    "fundamento": {
+      "regla": "El casco es obligatorio tanto para el conductor como para el acompañante, sin excepciones.",
+      "explicacion": "Estar de acuerdo o muy de acuerdo con esta frase refleja la conducta segura y además la norma: el artículo 96 exige casco a los dos ocupantes de la moto.",
+      "fuentes": [{ "doc": "ley-769", "ref": "art. 96" }]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 1
+  }
+]

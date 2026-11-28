@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" width="360" height="280" role="img" aria-label="Corte de la banda de una llanta con los surcos del labrado, el testigo de desgaste y una regla midiendo la profundidad">
+  <rect x="0" y="0" width="360" height="280" rx="16" fill="#ffffff"/>
+  <rect x="1" y="1" width="358" height="278" rx="15" fill="none" stroke="#e4e4e4" stroke-width="2"/>
+
+  <path d="M40 120 l30 -30 h20 l-15 30 h30 l-15 -30 h20 l30 30 h20 l-15 30 h30 l-15 -30 h30 v70 h-220 z"
+        fill="#2b2f38"/>
+  <rect x="40" y="190" width="240" height="30" fill="#2b2f38"/>
+
+  <rect x="118" y="178" width="12" height="12" fill="#e2a82f"/>
+  <text x="124" y="205" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#ffffff">testigo</text>
+
+  <line x1="300" y1="90" x2="300" y2="190" stroke="#15171c" stroke-width="2"/>
+  <line x1="292" y1="90" x2="308" y2="90" stroke="#15171c" stroke-width="2"/>
+  <line x1="292" y1="190" x2="308" y2="190" stroke="#15171c" stroke-width="2"/>
+  <text x="312" y="145" font-family="IBM Plex Mono, monospace" font-size="12" fill="#15171c">profundidad</text>
+
+  <g font-family="IBM Plex Mono, monospace" font-size="13" fill="#15171c">
+    <text x="30" y="245" font-weight="700">Mínimo moto: 1 mm (NTC 5375)</text>
+    <text x="30" y="265" fill="#2f9e58" font-weight="700">Aconsejable: más de 3 mm (manual ANSV)</text>
+  </g>
+</svg>

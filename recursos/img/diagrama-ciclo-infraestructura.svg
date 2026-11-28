@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260" role="img" aria-label="Ciclorruta separada de la calzada por un bordillo, y ciclobanda al nivel de la calzada separada solo con demarcación y pavimento verde; un carril de carros con una moto, fuera de la ciclo-infraestructura">
+  <rect x="0" y="0" width="400" height="260" rx="16" fill="#ffffff"/>
+  <rect x="1" y="1" width="398" height="258" rx="15" fill="none" stroke="#e4e4e4" stroke-width="2"/>
+
+  <text x="100" y="26" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="13" fill="#15171c">Ciclorruta</text>
+  <rect x="20" y="36" width="160" height="40" fill="#2f9e58"/>
+  <rect x="20" y="76" width="160" height="10" fill="#9aa0ad"/>
+  <rect x="20" y="86" width="160" height="70" fill="#2b2f38"/>
+  <circle cx="140" cy="110" r="11" fill="none" stroke="#15171c" stroke-width="4"/>
+  <circle cx="140" cy="80" r="11" fill="none" stroke="#15171c" stroke-width="4" opacity="0"/>
+  <text x="100" y="175" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#5a5f6b">bordillo separa físicamente</text>
+
+  <text x="300" y="26" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="13" fill="#15171c">Ciclobanda</text>
+  <rect x="220" y="36" width="160" height="120" fill="#2b2f38"/>
+  <rect x="220" y="36" width="160" height="40" fill="#2f9e58" opacity="0.85"/>
+  <line x1="220" y1="76" x2="380" y2="76" stroke="#ffffff" stroke-width="3" stroke-dasharray="10 8"/>
+  <circle cx="340" cy="56" r="4" fill="#e2e6ea"/><circle cx="300" cy="56" r="4" fill="#e2e6ea"/><circle cx="260" cy="56" r="4" fill="#e2e6ea"/>
+  <text x="300" y="175" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#5a5f6b">solo demarcación y pavimento verde</text>
+
+  <circle cx="340" cy="115" r="11" fill="none" stroke="#15171c" stroke-width="4"/>
+  <text x="340" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#5a5f6b">moto: fuera, en su carril</text>
+</svg>

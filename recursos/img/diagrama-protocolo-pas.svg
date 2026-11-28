@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260" width="420" height="260" role="img" aria-label="Protocolo PAS en tres pasos: Proteger, Avisar, Socorrer">
+  <rect x="0" y="0" width="420" height="260" rx="16" fill="#ffffff"/>
+  <rect x="1" y="1" width="418" height="258" rx="15" fill="none" stroke="#e4e4e4" stroke-width="2"/>
+
+  <g text-anchor="middle" font-family="Arial, sans-serif">
+    <circle cx="70" cy="70" r="40" fill="#faecd3" stroke="#c9871f" stroke-width="3"/>
+    <path d="M70 46 l22 10 v22 q0 24 -22 32 q-22 -8 -22 -32 v-22 z" fill="none" stroke="#c9871f" stroke-width="4"/>
+    <text x="70" y="40" font-weight="800" font-size="16" fill="#15171c">1. PROTEGER</text>
+    <text x="70" y="130" font-size="12" fill="#5a5f6b">Lugar seguro,</text>
+    <text x="70" y="146" font-size="12" fill="#5a5f6b">evalúa riesgos,</text>
+    <text x="70" y="162" font-size="12" fill="#5a5f6b">señaliza</text>
+
+    <circle cx="210" cy="70" r="40" fill="#faecd3" stroke="#c9871f" stroke-width="3"/>
+    <circle cx="210" cy="70" r="14" fill="none" stroke="#c9871f" stroke-width="4"/>
+    <line x1="210" y1="56" x2="210" y2="48" stroke="#c9871f" stroke-width="4"/>
+    <path d="M196 80 q14 16 28 0" fill="none" stroke="#c9871f" stroke-width="4"/>
+    <text x="210" y="40" font-weight="800" font-size="16" fill="#15171c">2. AVISAR</text>
+    <text x="210" y="130" font-size="12" fill="#5a5f6b">123 en ciudad</text>
+    <text x="210" y="146" font-size="12" fill="#5a5f6b">#767 en</text>
+    <text x="210" y="162" font-size="12" fill="#5a5f6b">carretera</text>
+
+    <circle cx="350" cy="70" r="40" fill="#faecd3" stroke="#c9871f" stroke-width="3"/>
+    <circle cx="350" cy="70" r="20" fill="none" stroke="#c9871f" stroke-width="5"/>
+    <circle cx="350" cy="70" r="8" fill="none" stroke="#c9871f" stroke-width="3"/>
+    <text x="350" y="40" font-weight="800" font-size="16" fill="#15171c">3. SOCORRER</text>
+    <text x="350" y="130" font-size="12" fill="#5a5f6b">Ayuda según</text>
+    <text x="350" y="146" font-size="12" fill="#5a5f6b">tu capacidad,</text>
+    <text x="350" y="162" font-size="12" fill="#5a5f6b">sin más daño</text>
+
+    <path d="M116 70 L148 70" stroke="#15171c" stroke-width="4" marker-end="url(#f1)"/>
+    <path d="M256 70 L288 70" stroke="#15171c" stroke-width="4" marker-end="url(#f1)"/>
+  </g>
+  <defs>
+    <marker id="f1" markerWidth="10" markerHeight="10" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#15171c"/></marker>
+  </defs>
+  <text x="210" y="195" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#15171c">Siempre en este orden</text>
+</svg>

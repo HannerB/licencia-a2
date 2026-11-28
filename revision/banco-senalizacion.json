@@ -1,0 +1,2312 @@
+[
+  {
+    "id": "SEN-001",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 111: agentes antes que semáforos. Orden de la regla correcto.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-002",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 118, luz roja: 'El giro a la derecha, cuando la luz está en rojo está permitido, respetando la prelación del peatón. La prohibición de este giro se indicará con señalización especial'. Distractor C invierte bien la regla.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-003",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 118 par. 1: amarillo intermitente para vías con prelación; rojo intermitente = PARE.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-004",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 116: 'La espalda o el frente indican que está cerrada la circulación y el conductor deberá detenerse'. La imagen pedida (agente-de-frente) describe bien la posición; veredicto de la imagen cuando exista el archivo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-005",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Art. 67: brazo izquierdo en escuadra con la mano hacia arriba = derecha. La situación (direccionales dañadas) cumple la condición del artículo: señales manuales solo en emergencia. Sugerencia menor, no obligatoria: marcar moto=true no procede porque la regla es general; está bien en false. Imagen mano-giro-derecha: descripción correcta; veredicto cuando exista el archivo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-006",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 118: 'se entenderá extendida a dos metros de distancia del semáforo'.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-007",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 118: 'si un vehículo ya está en la intersección en luz amarilla mantendrá la prelación hasta culminar el cruce'.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-008",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 118 par. 1 (rojo intermitente = PARE) y art. 131 D.4 ('un semáforo intermitente en rojo'). 30 SMDLV.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-009",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Manual ANSV glosario pág. 123: 'rojo, amarillo y verde'. Sugerencia: poner 'glosario, pág. 123' en la ref. Imagen diagrama-semaforo aprobada.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-010",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 116: 'Los flancos indican que la vía está libre'. Imagen agente-de-lado aprobada.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-011",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 116. Imagen agente-brazos-90 corregida y aprobada (v2); la pregunta puede entrar al simulador.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-012",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 116: 'bastones luminosos y de prendas reflectivas'.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-013",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 67: izquierda = brazo izquierdo extendido horizontalmente. Imagen aprobada.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-014",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 67: reducir/detener = escuadra con la mano hacia abajo. Imagen aprobada.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-015",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 67 par. 1: 60 m en carreteras o vías rápidas.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-016",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 67 par. 2, textual.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-017",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 131 C.31: 'No acatar las señales o requerimientos impartidos por los agentes de tránsito'.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-018",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 131 C.7.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-019",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 111: transitorias antes que semáforos.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-020",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 111: verticales antes que horizontales.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-021",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 111, orden completo. Imagen diagrama-prelacion-senales aprobada.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-009",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "v2 aprobada: solo cambió la ref de la fuente a 'glosario, pág. 123'.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-022",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 118: 'Verde: Significa vía libre'.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-023",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 118 y C.32.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-024",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 118, textual.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-025",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 116: 'La espalda o el frente'.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-026",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 116: flancos = libre.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-027",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 116: previniendo el cambio.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-028",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 116, último inciso.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-029",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Art. 110: transitorias 'pueden ser reglamentarias, preventivas o informativas y serán de color naranja'.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-002",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-003",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-006",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-007",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-009",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-014",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-018",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-019",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-020",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-023",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-024",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Aprobada. La explicación cita el art. 66 (no detenerse sobre un paso peatonal) y la fuente el art. 118 (no invadir la raya): ambos aplican; conviene añadir el art. 66 a las fuentes.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-025",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-026",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-027",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-028",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-029",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-030",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-031",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-032",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-033",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-034",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Aprobada. Ojo: la opción A dice que 'tres' es el número del manual de 2024; la explicación lo aclara bien.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-035",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-036",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-037",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-038",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-039",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-040",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-041",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-042",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-043",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-044",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-045",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-046",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-047",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-048",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-049",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-050",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-051",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-052",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-053",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-054",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-055",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-056",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-057",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-058",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-059",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-060",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-061",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-062",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-063",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-064",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra Ley 769 (arts. 2, 110, 114–118) y manual de señalización 2024; fundamento por opción y distractores plausibles; largo de opciones parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-024",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-065",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-066",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-067",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-068",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-069",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-070",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-071",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-072",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-073",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-074",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-075",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-076",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-077",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-078",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-079",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-080",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-081",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-082",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-083",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-084",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-085",
+    "version": 1,
+    "veredicto": "corregir",
+    "nota": "La regla define motociclo como «vehículo de pedales con motor auxiliar». Ninguna fuente lo dice: la Ley 769 no define motociclo en el art. 2 compilado, y la Res. 20223040045295 lo pone en la categoría A2 (más de 125 cc) y lo distingue del ciclomotor (moped). Quitar el paréntesis y dejar: la SR-22 (dibujo de bicicleta) prohíbe bicicletas y motociclos; la señal propia de la motocicleta es la SR-23. La respuesta B sigue siendo válida.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-086",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-087",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-088",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-089",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-090",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-091",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-092",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-093",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-094",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-095",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-096",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-097",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-098",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-099",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-100",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-101",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-102",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-103",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-104",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-105",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-106",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-107",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-108",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-109",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-110",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-111",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-112",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-113",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-114",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-115",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Dato verificado contra la ficha aprobada senalizacion.reglamentarias, el manual de señalización 2024 y el art. 131 (C.2, C.3, C.30, D.3, D.4, D.6); fundamento por opción, distractores plausibles, largo parejo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-085",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Regla sin la definición no sustentada de motociclo; B sigue siendo correcta.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-118",
+    "version": 1,
+    "veredicto": "corregir",
+    "nota": "Ambigua: si la preventiva va acompañada de una reglamentaria (caso que la propia regla admite), la velocidad la fija esa reglamentaria, así que B también es defendible. Reescribir el enunciado («si no hay una reglamentaria que la acompañe…») o cambiar B.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-120",
+    "version": 1,
+    "veredicto": "corregir",
+    "nota": "La correcta es mucho más larga que los distractores (regla 5); igualar largo y detalle.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-121",
+    "version": 1,
+    "veredicto": "corregir",
+    "nota": "La correcta es mucho más larga que los distractores (regla 5); igualar largo y detalle.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-124",
+    "version": 1,
+    "veredicto": "corregir",
+    "nota": "Distractores poco plausibles como leyenda de una SP-27 («ZONA ESCOLAR», «CEDA EL PASO»). Sugerencia: «USE CAMBIOS BAJOS» / «SALIDA DE EMERGENCIA», que suenan a leyenda de pendiente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-125",
+    "version": 1,
+    "veredicto": "corregir",
+    "nota": "La correcta es mucho más larga que los distractores (regla 5); igualar largo y detalle.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-128",
+    "version": 1,
+    "veredicto": "corregir",
+    "nota": "La correcta es mucho más larga que los distractores (regla 5); igualar largo y detalle.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-129",
+    "version": 1,
+    "veredicto": "corregir",
+    "nota": "La correcta es mucho más larga que los distractores (regla 5); igualar largo y detalle.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-130",
+    "version": 1,
+    "veredicto": "corregir",
+    "nota": "La correcta es mucho más larga que los distractores (regla 5); igualar largo y detalle.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-133",
+    "version": 1,
+    "veredicto": "corregir",
+    "nota": "La correcta es mucho más larga que los distractores (regla 5); igualar largo y detalle.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-134",
+    "version": 1,
+    "veredicto": "corregir",
+    "nota": "La correcta es mucho más larga que los distractores (regla 5); igualar largo y detalle.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-136",
+    "version": 1,
+    "veredicto": "corregir",
+    "nota": "Distractor B («a 5 km») poco plausible. Sugerencia: «Que el cruce con el tren está a unos 300 m», que compite con la SP-52.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-137",
+    "version": 1,
+    "veredicto": "corregir",
+    "nota": "La correcta es mucho más larga que los distractores (regla 5); igualar largo y detalle.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-138",
+    "version": 1,
+    "veredicto": "corregir",
+    "nota": "La correcta es mucho más larga que los distractores (regla 5); igualar largo y detalle.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-139",
+    "version": 1,
+    "veredicto": "corregir",
+    "nota": "La correcta es mucho más larga que los distractores (regla 5); igualar largo y detalle.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-140",
+    "version": 1,
+    "veredicto": "corregir",
+    "nota": "La correcta es mucho más larga que los distractores (regla 5); igualar largo y detalle.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-141",
+    "version": 1,
+    "veredicto": "corregir",
+    "nota": "La correcta es mucho más larga que los distractores (regla 5); igualar largo y detalle.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-144",
+    "version": 1,
+    "veredicto": "corregir",
+    "nota": "La correcta es mucho más larga que los distractores (regla 5); igualar largo y detalle.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-145",
+    "version": 1,
+    "veredicto": "corregir",
+    "nota": "La correcta es mucho más larga que los distractores (regla 5); igualar largo y detalle.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-116",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Versión corregida en el mismo número (largo parejo, SEN-118 desambiguada, distractores de SEN-124 y SEN-136 plausibles). Datos conformes a la ficha aprobada senalizacion.preventivas y al manual págs. 96–143; letra correcta coherente con la explicación en las 34.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-117",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Versión corregida en el mismo número (largo parejo, SEN-118 desambiguada, distractores de SEN-124 y SEN-136 plausibles). Datos conformes a la ficha aprobada senalizacion.preventivas y al manual págs. 96–143; letra correcta coherente con la explicación en las 34.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-118",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Versión corregida en el mismo número (largo parejo, SEN-118 desambiguada, distractores de SEN-124 y SEN-136 plausibles). Datos conformes a la ficha aprobada senalizacion.preventivas y al manual págs. 96–143; letra correcta coherente con la explicación en las 34.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-119",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Versión corregida en el mismo número (largo parejo, SEN-118 desambiguada, distractores de SEN-124 y SEN-136 plausibles). Datos conformes a la ficha aprobada senalizacion.preventivas y al manual págs. 96–143; letra correcta coherente con la explicación en las 34.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-120",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Versión corregida en el mismo número (largo parejo, SEN-118 desambiguada, distractores de SEN-124 y SEN-136 plausibles). Datos conformes a la ficha aprobada senalizacion.preventivas y al manual págs. 96–143; letra correcta coherente con la explicación en las 34.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-121",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Versión corregida en el mismo número (largo parejo, SEN-118 desambiguada, distractores de SEN-124 y SEN-136 plausibles). Datos conformes a la ficha aprobada senalizacion.preventivas y al manual págs. 96–143; letra correcta coherente con la explicación en las 34.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-122",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Versión corregida en el mismo número (largo parejo, SEN-118 desambiguada, distractores de SEN-124 y SEN-136 plausibles). Datos conformes a la ficha aprobada senalizacion.preventivas y al manual págs. 96–143; letra correcta coherente con la explicación en las 34.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-123",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Versión corregida en el mismo número (largo parejo, SEN-118 desambiguada, distractores de SEN-124 y SEN-136 plausibles). Datos conformes a la ficha aprobada senalizacion.preventivas y al manual págs. 96–143; letra correcta coherente con la explicación en las 34.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-124",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Versión corregida en el mismo número (largo parejo, SEN-118 desambiguada, distractores de SEN-124 y SEN-136 plausibles). Datos conformes a la ficha aprobada senalizacion.preventivas y al manual págs. 96–143; letra correcta coherente con la explicación en las 34.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-125",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Versión corregida en el mismo número (largo parejo, SEN-118 desambiguada, distractores de SEN-124 y SEN-136 plausibles). Datos conformes a la ficha aprobada senalizacion.preventivas y al manual págs. 96–143; letra correcta coherente con la explicación en las 34.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-126",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Versión corregida en el mismo número (largo parejo, SEN-118 desambiguada, distractores de SEN-124 y SEN-136 plausibles). Datos conformes a la ficha aprobada senalizacion.preventivas y al manual págs. 96–143; letra correcta coherente con la explicación en las 34.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-127",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Versión corregida en el mismo número (largo parejo, SEN-118 desambiguada, distractores de SEN-124 y SEN-136 plausibles). Datos conformes a la ficha aprobada senalizacion.preventivas y al manual págs. 96–143; letra correcta coherente con la explicación en las 34.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-128",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Versión corregida en el mismo número (largo parejo, SEN-118 desambiguada, distractores de SEN-124 y SEN-136 plausibles). Datos conformes a la ficha aprobada senalizacion.preventivas y al manual págs. 96–143; letra correcta coherente con la explicación en las 34.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-129",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Versión corregida en el mismo número (largo parejo, SEN-118 desambiguada, distractores de SEN-124 y SEN-136 plausibles). Datos conformes a la ficha aprobada senalizacion.preventivas y al manual págs. 96–143; letra correcta coherente con la explicación en las 34.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-130",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Versión corregida en el mismo número (largo parejo, SEN-118 desambiguada, distractores de SEN-124 y SEN-136 plausibles). Datos conformes a la ficha aprobada senalizacion.preventivas y al manual págs. 96–143; letra correcta coherente con la explicación en las 34.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-131",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Versión corregida en el mismo número (largo parejo, SEN-118 desambiguada, distractores de SEN-124 y SEN-136 plausibles). Datos conformes a la ficha aprobada senalizacion.preventivas y al manual págs. 96–143; letra correcta coherente con la explicación en las 34.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-132",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Versión corregida en el mismo número (largo parejo, SEN-118 desambiguada, distractores de SEN-124 y SEN-136 plausibles). Datos conformes a la ficha aprobada senalizacion.preventivas y al manual págs. 96–143; letra correcta coherente con la explicación en las 34.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-133",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Versión corregida en el mismo número (largo parejo, SEN-118 desambiguada, distractores de SEN-124 y SEN-136 plausibles). Datos conformes a la ficha aprobada senalizacion.preventivas y al manual págs. 96–143; letra correcta coherente con la explicación en las 34.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-134",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Versión corregida en el mismo número (largo parejo, SEN-118 desambiguada, distractores de SEN-124 y SEN-136 plausibles). Datos conformes a la ficha aprobada senalizacion.preventivas y al manual págs. 96–143; letra correcta coherente con la explicación en las 34.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-135",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Versión corregida en el mismo número (largo parejo, SEN-118 desambiguada, distractores de SEN-124 y SEN-136 plausibles). Datos conformes a la ficha aprobada senalizacion.preventivas y al manual págs. 96–143; letra correcta coherente con la explicación en las 34.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-136",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Versión corregida en el mismo número (largo parejo, SEN-118 desambiguada, distractores de SEN-124 y SEN-136 plausibles). Datos conformes a la ficha aprobada senalizacion.preventivas y al manual págs. 96–143; letra correcta coherente con la explicación en las 34.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-137",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Versión corregida en el mismo número (largo parejo, SEN-118 desambiguada, distractores de SEN-124 y SEN-136 plausibles). Datos conformes a la ficha aprobada senalizacion.preventivas y al manual págs. 96–143; letra correcta coherente con la explicación en las 34.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-138",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Versión corregida en el mismo número (largo parejo, SEN-118 desambiguada, distractores de SEN-124 y SEN-136 plausibles). Datos conformes a la ficha aprobada senalizacion.preventivas y al manual págs. 96–143; letra correcta coherente con la explicación en las 34.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-139",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Versión corregida en el mismo número (largo parejo, SEN-118 desambiguada, distractores de SEN-124 y SEN-136 plausibles). Datos conformes a la ficha aprobada senalizacion.preventivas y al manual págs. 96–143; letra correcta coherente con la explicación en las 34.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-140",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Versión corregida en el mismo número (largo parejo, SEN-118 desambiguada, distractores de SEN-124 y SEN-136 plausibles). Datos conformes a la ficha aprobada senalizacion.preventivas y al manual págs. 96–143; letra correcta coherente con la explicación en las 34.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-141",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Versión corregida en el mismo número (largo parejo, SEN-118 desambiguada, distractores de SEN-124 y SEN-136 plausibles). Datos conformes a la ficha aprobada senalizacion.preventivas y al manual págs. 96–143; letra correcta coherente con la explicación en las 34.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-142",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Versión corregida en el mismo número (largo parejo, SEN-118 desambiguada, distractores de SEN-124 y SEN-136 plausibles). Datos conformes a la ficha aprobada senalizacion.preventivas y al manual págs. 96–143; letra correcta coherente con la explicación en las 34.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-143",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Versión corregida en el mismo número (largo parejo, SEN-118 desambiguada, distractores de SEN-124 y SEN-136 plausibles). Datos conformes a la ficha aprobada senalizacion.preventivas y al manual págs. 96–143; letra correcta coherente con la explicación en las 34.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-144",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Versión corregida en el mismo número (largo parejo, SEN-118 desambiguada, distractores de SEN-124 y SEN-136 plausibles). Datos conformes a la ficha aprobada senalizacion.preventivas y al manual págs. 96–143; letra correcta coherente con la explicación en las 34.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-145",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Versión corregida en el mismo número (largo parejo, SEN-118 desambiguada, distractores de SEN-124 y SEN-136 plausibles). Datos conformes a la ficha aprobada senalizacion.preventivas y al manual págs. 96–143; letra correcta coherente con la explicación en las 34.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-146",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Versión corregida en el mismo número (largo parejo, SEN-118 desambiguada, distractores de SEN-124 y SEN-136 plausibles). Datos conformes a la ficha aprobada senalizacion.preventivas y al manual págs. 96–143; letra correcta coherente con la explicación en las 34.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-147",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Versión corregida en el mismo número (largo parejo, SEN-118 desambiguada, distractores de SEN-124 y SEN-136 plausibles). Datos conformes a la ficha aprobada senalizacion.preventivas y al manual págs. 96–143; letra correcta coherente con la explicación en las 34.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-148",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Versión corregida en el mismo número (largo parejo, SEN-118 desambiguada, distractores de SEN-124 y SEN-136 plausibles). Datos conformes a la ficha aprobada senalizacion.preventivas y al manual págs. 96–143; letra correcta coherente con la explicación en las 34.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-149",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Versión corregida en el mismo número (largo parejo, SEN-118 desambiguada, distractores de SEN-124 y SEN-136 plausibles). Datos conformes a la ficha aprobada senalizacion.preventivas y al manual págs. 96–143; letra correcta coherente con la explicación en las 34.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-150",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.informativas-y-transitorias y al manual de señalización 2024 (verificados sur/oeste pág. 177, máximo tres destinos, 9 m de canalización); arts. 110 y 111. Fundamento por opción, distractores plausibles, largo parejo, letra correcta coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-151",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.informativas-y-transitorias y al manual de señalización 2024 (verificados sur/oeste pág. 177, máximo tres destinos, 9 m de canalización); arts. 110 y 111. Fundamento por opción, distractores plausibles, largo parejo, letra correcta coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-152",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.informativas-y-transitorias y al manual de señalización 2024 (verificados sur/oeste pág. 177, máximo tres destinos, 9 m de canalización); arts. 110 y 111. Fundamento por opción, distractores plausibles, largo parejo, letra correcta coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-153",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.informativas-y-transitorias y al manual de señalización 2024 (verificados sur/oeste pág. 177, máximo tres destinos, 9 m de canalización); arts. 110 y 111. Fundamento por opción, distractores plausibles, largo parejo, letra correcta coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-154",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.informativas-y-transitorias y al manual de señalización 2024 (verificados sur/oeste pág. 177, máximo tres destinos, 9 m de canalización); arts. 110 y 111. Fundamento por opción, distractores plausibles, largo parejo, letra correcta coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-155",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.informativas-y-transitorias y al manual de señalización 2024 (verificados sur/oeste pág. 177, máximo tres destinos, 9 m de canalización); arts. 110 y 111. Fundamento por opción, distractores plausibles, largo parejo, letra correcta coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-156",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.informativas-y-transitorias y al manual de señalización 2024 (verificados sur/oeste pág. 177, máximo tres destinos, 9 m de canalización); arts. 110 y 111. Fundamento por opción, distractores plausibles, largo parejo, letra correcta coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-157",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.informativas-y-transitorias y al manual de señalización 2024 (verificados sur/oeste pág. 177, máximo tres destinos, 9 m de canalización); arts. 110 y 111. Fundamento por opción, distractores plausibles, largo parejo, letra correcta coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-158",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.informativas-y-transitorias y al manual de señalización 2024 (verificados sur/oeste pág. 177, máximo tres destinos, 9 m de canalización); arts. 110 y 111. Fundamento por opción, distractores plausibles, largo parejo, letra correcta coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-159",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.informativas-y-transitorias y al manual de señalización 2024 (verificados sur/oeste pág. 177, máximo tres destinos, 9 m de canalización); arts. 110 y 111. Fundamento por opción, distractores plausibles, largo parejo, letra correcta coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-160",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.informativas-y-transitorias y al manual de señalización 2024 (verificados sur/oeste pág. 177, máximo tres destinos, 9 m de canalización); arts. 110 y 111. Fundamento por opción, distractores plausibles, largo parejo, letra correcta coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-161",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.informativas-y-transitorias y al manual de señalización 2024 (verificados sur/oeste pág. 177, máximo tres destinos, 9 m de canalización); arts. 110 y 111. Fundamento por opción, distractores plausibles, largo parejo, letra correcta coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-162",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.informativas-y-transitorias y al manual de señalización 2024 (verificados sur/oeste pág. 177, máximo tres destinos, 9 m de canalización); arts. 110 y 111. Fundamento por opción, distractores plausibles, largo parejo, letra correcta coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-163",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.informativas-y-transitorias y al manual de señalización 2024 (verificados sur/oeste pág. 177, máximo tres destinos, 9 m de canalización); arts. 110 y 111. Fundamento por opción, distractores plausibles, largo parejo, letra correcta coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-164",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.informativas-y-transitorias y al manual de señalización 2024 (verificados sur/oeste pág. 177, máximo tres destinos, 9 m de canalización); arts. 110 y 111. Fundamento por opción, distractores plausibles, largo parejo, letra correcta coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-165",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.informativas-y-transitorias y al manual de señalización 2024 (verificados sur/oeste pág. 177, máximo tres destinos, 9 m de canalización); arts. 110 y 111. Fundamento por opción, distractores plausibles, largo parejo, letra correcta coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-166",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.informativas-y-transitorias y al manual de señalización 2024 (verificados sur/oeste pág. 177, máximo tres destinos, 9 m de canalización); arts. 110 y 111. Fundamento por opción, distractores plausibles, largo parejo, letra correcta coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-167",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.informativas-y-transitorias y al manual de señalización 2024 (verificados sur/oeste pág. 177, máximo tres destinos, 9 m de canalización); arts. 110 y 111. Fundamento por opción, distractores plausibles, largo parejo, letra correcta coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-168",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.informativas-y-transitorias y al manual de señalización 2024 (verificados sur/oeste pág. 177, máximo tres destinos, 9 m de canalización); arts. 110 y 111. Fundamento por opción, distractores plausibles, largo parejo, letra correcta coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-169",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.informativas-y-transitorias y al manual de señalización 2024 (verificados sur/oeste pág. 177, máximo tres destinos, 9 m de canalización); arts. 110 y 111. Fundamento por opción, distractores plausibles, largo parejo, letra correcta coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-170",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.informativas-y-transitorias y al manual de señalización 2024 (verificados sur/oeste pág. 177, máximo tres destinos, 9 m de canalización); arts. 110 y 111. Fundamento por opción, distractores plausibles, largo parejo, letra correcta coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-171",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.informativas-y-transitorias y al manual de señalización 2024 (verificados sur/oeste pág. 177, máximo tres destinos, 9 m de canalización); arts. 110 y 111. Fundamento por opción, distractores plausibles, largo parejo, letra correcta coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-172",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.informativas-y-transitorias y al manual de señalización 2024 (verificados sur/oeste pág. 177, máximo tres destinos, 9 m de canalización); arts. 110 y 111. Fundamento por opción, distractores plausibles, largo parejo, letra correcta coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-173",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.informativas-y-transitorias y al manual de señalización 2024 (verificados sur/oeste pág. 177, máximo tres destinos, 9 m de canalización); arts. 110 y 111. Fundamento por opción, distractores plausibles, largo parejo, letra correcta coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-174",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.informativas-y-transitorias y al manual de señalización 2024 (verificados sur/oeste pág. 177, máximo tres destinos, 9 m de canalización); arts. 110 y 111. Fundamento por opción, distractores plausibles, largo parejo, letra correcta coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-175",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.informativas-y-transitorias y al manual de señalización 2024 (verificados sur/oeste pág. 177, máximo tres destinos, 9 m de canalización); arts. 110 y 111. Fundamento por opción, distractores plausibles, largo parejo, letra correcta coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-176",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.informativas-y-transitorias y al manual de señalización 2024 (verificados sur/oeste pág. 177, máximo tres destinos, 9 m de canalización); arts. 110 y 111. Fundamento por opción, distractores plausibles, largo parejo, letra correcta coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-177",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.informativas-y-transitorias y al manual de señalización 2024 (verificados sur/oeste pág. 177, máximo tres destinos, 9 m de canalización); arts. 110 y 111. Fundamento por opción, distractores plausibles, largo parejo, letra correcta coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-178",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.demarcacion y al manual (verificados: 15–20 m y 12–15 m antes de cruces, 11 m en hidrantes, tachas azules/rojas); D.5 y art. 76 (num. 5 y 9) en la ley compilada. Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-179",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.demarcacion y al manual (verificados: 15–20 m y 12–15 m antes de cruces, 11 m en hidrantes, tachas azules/rojas); D.5 y art. 76 (num. 5 y 9) en la ley compilada. Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-180",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.demarcacion y al manual (verificados: 15–20 m y 12–15 m antes de cruces, 11 m en hidrantes, tachas azules/rojas); D.5 y art. 76 (num. 5 y 9) en la ley compilada. Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-181",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.demarcacion y al manual (verificados: 15–20 m y 12–15 m antes de cruces, 11 m en hidrantes, tachas azules/rojas); D.5 y art. 76 (num. 5 y 9) en la ley compilada. Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-182",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.demarcacion y al manual (verificados: 15–20 m y 12–15 m antes de cruces, 11 m en hidrantes, tachas azules/rojas); D.5 y art. 76 (num. 5 y 9) en la ley compilada. Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-183",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.demarcacion y al manual (verificados: 15–20 m y 12–15 m antes de cruces, 11 m en hidrantes, tachas azules/rojas); D.5 y art. 76 (num. 5 y 9) en la ley compilada. Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-184",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.demarcacion y al manual (verificados: 15–20 m y 12–15 m antes de cruces, 11 m en hidrantes, tachas azules/rojas); D.5 y art. 76 (num. 5 y 9) en la ley compilada. Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-185",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.demarcacion y al manual (verificados: 15–20 m y 12–15 m antes de cruces, 11 m en hidrantes, tachas azules/rojas); D.5 y art. 76 (num. 5 y 9) en la ley compilada. Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-186",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.demarcacion y al manual (verificados: 15–20 m y 12–15 m antes de cruces, 11 m en hidrantes, tachas azules/rojas); D.5 y art. 76 (num. 5 y 9) en la ley compilada. Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-187",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.demarcacion y al manual (verificados: 15–20 m y 12–15 m antes de cruces, 11 m en hidrantes, tachas azules/rojas); D.5 y art. 76 (num. 5 y 9) en la ley compilada. Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-188",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.demarcacion y al manual (verificados: 15–20 m y 12–15 m antes de cruces, 11 m en hidrantes, tachas azules/rojas); D.5 y art. 76 (num. 5 y 9) en la ley compilada. Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-189",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.demarcacion y al manual (verificados: 15–20 m y 12–15 m antes de cruces, 11 m en hidrantes, tachas azules/rojas); D.5 y art. 76 (num. 5 y 9) en la ley compilada. Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-190",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.demarcacion y al manual (verificados: 15–20 m y 12–15 m antes de cruces, 11 m en hidrantes, tachas azules/rojas); D.5 y art. 76 (num. 5 y 9) en la ley compilada. Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-191",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.demarcacion y al manual (verificados: 15–20 m y 12–15 m antes de cruces, 11 m en hidrantes, tachas azules/rojas); D.5 y art. 76 (num. 5 y 9) en la ley compilada. Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-192",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.demarcacion y al manual (verificados: 15–20 m y 12–15 m antes de cruces, 11 m en hidrantes, tachas azules/rojas); D.5 y art. 76 (num. 5 y 9) en la ley compilada. Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-193",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.demarcacion y al manual (verificados: 15–20 m y 12–15 m antes de cruces, 11 m en hidrantes, tachas azules/rojas); D.5 y art. 76 (num. 5 y 9) en la ley compilada. Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-194",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.demarcacion y al manual (verificados: 15–20 m y 12–15 m antes de cruces, 11 m en hidrantes, tachas azules/rojas); D.5 y art. 76 (num. 5 y 9) en la ley compilada. Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-195",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.demarcacion y al manual (verificados: 15–20 m y 12–15 m antes de cruces, 11 m en hidrantes, tachas azules/rojas); D.5 y art. 76 (num. 5 y 9) en la ley compilada. Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-196",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.demarcacion y al manual (verificados: 15–20 m y 12–15 m antes de cruces, 11 m en hidrantes, tachas azules/rojas); D.5 y art. 76 (num. 5 y 9) en la ley compilada. Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-197",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.demarcacion y al manual (verificados: 15–20 m y 12–15 m antes de cruces, 11 m en hidrantes, tachas azules/rojas); D.5 y art. 76 (num. 5 y 9) en la ley compilada. Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-198",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.demarcacion y al manual (verificados: 15–20 m y 12–15 m antes de cruces, 11 m en hidrantes, tachas azules/rojas); D.5 y art. 76 (num. 5 y 9) en la ley compilada. Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-199",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.demarcacion y al manual (verificados: 15–20 m y 12–15 m antes de cruces, 11 m en hidrantes, tachas azules/rojas); D.5 y art. 76 (num. 5 y 9) en la ley compilada. Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-200",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.demarcacion y al manual (verificados: 15–20 m y 12–15 m antes de cruces, 11 m en hidrantes, tachas azules/rojas); D.5 y art. 76 (num. 5 y 9) en la ley compilada. Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-201",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.demarcacion y al manual (verificados: 15–20 m y 12–15 m antes de cruces, 11 m en hidrantes, tachas azules/rojas); D.5 y art. 76 (num. 5 y 9) en la ley compilada. Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-202",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.demarcacion y al manual (verificados: 15–20 m y 12–15 m antes de cruces, 11 m en hidrantes, tachas azules/rojas); D.5 y art. 76 (num. 5 y 9) en la ley compilada. Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-203",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.demarcacion y al manual (verificados: 15–20 m y 12–15 m antes de cruces, 11 m en hidrantes, tachas azules/rojas); D.5 y art. 76 (num. 5 y 9) en la ley compilada. Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-204",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.demarcacion y al manual (verificados: 15–20 m y 12–15 m antes de cruces, 11 m en hidrantes, tachas azules/rojas); D.5 y art. 76 (num. 5 y 9) en la ley compilada. Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-205",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.demarcacion y al manual (verificados: 15–20 m y 12–15 m antes de cruces, 11 m en hidrantes, tachas azules/rojas); D.5 y art. 76 (num. 5 y 9) en la ley compilada. Fundamento por opción, largo parejo, letra coherente. Observación no bloqueante: la fuente «manual-senalizacion pág. 130» parece errada; los sardineles están en págs. 353 y 359–361.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-206",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.demarcacion y al manual (verificados: 15–20 m y 12–15 m antes de cruces, 11 m en hidrantes, tachas azules/rojas); D.5 y art. 76 (num. 5 y 9) en la ley compilada. Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-207",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.demarcacion y al manual (verificados: 15–20 m y 12–15 m antes de cruces, 11 m en hidrantes, tachas azules/rojas); D.5 y art. 76 (num. 5 y 9) en la ley compilada. Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-208",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.demarcacion y al manual (verificados: 15–20 m y 12–15 m antes de cruces, 11 m en hidrantes, tachas azules/rojas); D.5 y art. 76 (num. 5 y 9) en la ley compilada. Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-209",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.demarcacion y al manual (verificados: 15–20 m y 12–15 m antes de cruces, 11 m en hidrantes, tachas azules/rojas); D.5 y art. 76 (num. 5 y 9) en la ley compilada. Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-210",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.demarcacion y al manual (verificados: 15–20 m y 12–15 m antes de cruces, 11 m en hidrantes, tachas azules/rojas); D.5 y art. 76 (num. 5 y 9) en la ley compilada. Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-211",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.demarcacion y al manual (verificados: 15–20 m y 12–15 m antes de cruces, 11 m en hidrantes, tachas azules/rojas); D.5 y art. 76 (num. 5 y 9) en la ley compilada. Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-212",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.demarcacion y al manual (verificados: 15–20 m y 12–15 m antes de cruces, 11 m en hidrantes, tachas azules/rojas); D.5 y art. 76 (num. 5 y 9) en la ley compilada. Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-205",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Fuente del manual corregida (págs. 353, 359–361).",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-213",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.la-via y a la ley compilada: art. 2 (definiciones), art. 68 y parágrafos 1–2, art. 73, art. 105 (clasificación, peatón y sus excepciones), art. 131 D.3, D.5 y D.6 con texto de la Ley 2435/2024. Fundamento por opción, largo parejo, letra coherente. «Plataforma» marcada como dato de clase sin respaldo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-214",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.la-via y a la ley compilada: art. 2 (definiciones), art. 68 y parágrafos 1–2, art. 73, art. 105 (clasificación, peatón y sus excepciones), art. 131 D.3, D.5 y D.6 con texto de la Ley 2435/2024. Fundamento por opción, largo parejo, letra coherente. «Plataforma» marcada como dato de clase sin respaldo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-215",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.la-via y a la ley compilada: art. 2 (definiciones), art. 68 y parágrafos 1–2, art. 73, art. 105 (clasificación, peatón y sus excepciones), art. 131 D.3, D.5 y D.6 con texto de la Ley 2435/2024. Fundamento por opción, largo parejo, letra coherente. «Plataforma» marcada como dato de clase sin respaldo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-216",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.la-via y a la ley compilada: art. 2 (definiciones), art. 68 y parágrafos 1–2, art. 73, art. 105 (clasificación, peatón y sus excepciones), art. 131 D.3, D.5 y D.6 con texto de la Ley 2435/2024. Fundamento por opción, largo parejo, letra coherente. «Plataforma» marcada como dato de clase sin respaldo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-217",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.la-via y a la ley compilada: art. 2 (definiciones), art. 68 y parágrafos 1–2, art. 73, art. 105 (clasificación, peatón y sus excepciones), art. 131 D.3, D.5 y D.6 con texto de la Ley 2435/2024. Fundamento por opción, largo parejo, letra coherente. «Plataforma» marcada como dato de clase sin respaldo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-218",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.la-via y a la ley compilada: art. 2 (definiciones), art. 68 y parágrafos 1–2, art. 73, art. 105 (clasificación, peatón y sus excepciones), art. 131 D.3, D.5 y D.6 con texto de la Ley 2435/2024. Fundamento por opción, largo parejo, letra coherente. «Plataforma» marcada como dato de clase sin respaldo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-219",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.la-via y a la ley compilada: art. 2 (definiciones), art. 68 y parágrafos 1–2, art. 73, art. 105 (clasificación, peatón y sus excepciones), art. 131 D.3, D.5 y D.6 con texto de la Ley 2435/2024. Fundamento por opción, largo parejo, letra coherente. «Plataforma» marcada como dato de clase sin respaldo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-220",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.la-via y a la ley compilada: art. 2 (definiciones), art. 68 y parágrafos 1–2, art. 73, art. 105 (clasificación, peatón y sus excepciones), art. 131 D.3, D.5 y D.6 con texto de la Ley 2435/2024. Fundamento por opción, largo parejo, letra coherente. «Plataforma» marcada como dato de clase sin respaldo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-221",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.la-via y a la ley compilada: art. 2 (definiciones), art. 68 y parágrafos 1–2, art. 73, art. 105 (clasificación, peatón y sus excepciones), art. 131 D.3, D.5 y D.6 con texto de la Ley 2435/2024. Fundamento por opción, largo parejo, letra coherente. «Plataforma» marcada como dato de clase sin respaldo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-222",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.la-via y a la ley compilada: art. 2 (definiciones), art. 68 y parágrafos 1–2, art. 73, art. 105 (clasificación, peatón y sus excepciones), art. 131 D.3, D.5 y D.6 con texto de la Ley 2435/2024. Fundamento por opción, largo parejo, letra coherente. «Plataforma» marcada como dato de clase sin respaldo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-223",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.la-via y a la ley compilada: art. 2 (definiciones), art. 68 y parágrafos 1–2, art. 73, art. 105 (clasificación, peatón y sus excepciones), art. 131 D.3, D.5 y D.6 con texto de la Ley 2435/2024. Fundamento por opción, largo parejo, letra coherente. «Plataforma» marcada como dato de clase sin respaldo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-224",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.la-via y a la ley compilada: art. 2 (definiciones), art. 68 y parágrafos 1–2, art. 73, art. 105 (clasificación, peatón y sus excepciones), art. 131 D.3, D.5 y D.6 con texto de la Ley 2435/2024. Fundamento por opción, largo parejo, letra coherente. «Plataforma» marcada como dato de clase sin respaldo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-225",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.la-via y a la ley compilada: art. 2 (definiciones), art. 68 y parágrafos 1–2, art. 73, art. 105 (clasificación, peatón y sus excepciones), art. 131 D.3, D.5 y D.6 con texto de la Ley 2435/2024. Fundamento por opción, largo parejo, letra coherente. «Plataforma» marcada como dato de clase sin respaldo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-226",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.la-via y a la ley compilada: art. 2 (definiciones), art. 68 y parágrafos 1–2, art. 73, art. 105 (clasificación, peatón y sus excepciones), art. 131 D.3, D.5 y D.6 con texto de la Ley 2435/2024. Fundamento por opción, largo parejo, letra coherente. «Plataforma» marcada como dato de clase sin respaldo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-227",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.la-via y a la ley compilada: art. 2 (definiciones), art. 68 y parágrafos 1–2, art. 73, art. 105 (clasificación, peatón y sus excepciones), art. 131 D.3, D.5 y D.6 con texto de la Ley 2435/2024. Fundamento por opción, largo parejo, letra coherente. «Plataforma» marcada como dato de clase sin respaldo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-228",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.la-via y a la ley compilada: art. 2 (definiciones), art. 68 y parágrafos 1–2, art. 73, art. 105 (clasificación, peatón y sus excepciones), art. 131 D.3, D.5 y D.6 con texto de la Ley 2435/2024. Fundamento por opción, largo parejo, letra coherente. «Plataforma» marcada como dato de clase sin respaldo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-229",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.la-via y a la ley compilada: art. 2 (definiciones), art. 68 y parágrafos 1–2, art. 73, art. 105 (clasificación, peatón y sus excepciones), art. 131 D.3, D.5 y D.6 con texto de la Ley 2435/2024. Fundamento por opción, largo parejo, letra coherente. «Plataforma» marcada como dato de clase sin respaldo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-230",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.la-via y a la ley compilada: art. 2 (definiciones), art. 68 y parágrafos 1–2, art. 73, art. 105 (clasificación, peatón y sus excepciones), art. 131 D.3, D.5 y D.6 con texto de la Ley 2435/2024. Fundamento por opción, largo parejo, letra coherente. «Plataforma» marcada como dato de clase sin respaldo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-231",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.la-via y a la ley compilada: art. 2 (definiciones), art. 68 y parágrafos 1–2, art. 73, art. 105 (clasificación, peatón y sus excepciones), art. 131 D.3, D.5 y D.6 con texto de la Ley 2435/2024. Fundamento por opción, largo parejo, letra coherente. «Plataforma» marcada como dato de clase sin respaldo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-232",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.la-via y a la ley compilada: art. 2 (definiciones), art. 68 y parágrafos 1–2, art. 73, art. 105 (clasificación, peatón y sus excepciones), art. 131 D.3, D.5 y D.6 con texto de la Ley 2435/2024. Fundamento por opción, largo parejo, letra coherente. «Plataforma» marcada como dato de clase sin respaldo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-233",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.la-via y a la ley compilada: art. 2 (definiciones), art. 68 y parágrafos 1–2, art. 73, art. 105 (clasificación, peatón y sus excepciones), art. 131 D.3, D.5 y D.6 con texto de la Ley 2435/2024. Fundamento por opción, largo parejo, letra coherente. «Plataforma» marcada como dato de clase sin respaldo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-234",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.la-via y a la ley compilada: art. 2 (definiciones), art. 68 y parágrafos 1–2, art. 73, art. 105 (clasificación, peatón y sus excepciones), art. 131 D.3, D.5 y D.6 con texto de la Ley 2435/2024. Fundamento por opción, largo parejo, letra coherente. «Plataforma» marcada como dato de clase sin respaldo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-235",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.la-via y a la ley compilada: art. 2 (definiciones), art. 68 y parágrafos 1–2, art. 73, art. 105 (clasificación, peatón y sus excepciones), art. 131 D.3, D.5 y D.6 con texto de la Ley 2435/2024. Fundamento por opción, largo parejo, letra coherente. «Plataforma» marcada como dato de clase sin respaldo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-236",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.la-via y a la ley compilada: art. 2 (definiciones), art. 68 y parágrafos 1–2, art. 73, art. 105 (clasificación, peatón y sus excepciones), art. 131 D.3, D.5 y D.6 con texto de la Ley 2435/2024. Fundamento por opción, largo parejo, letra coherente. «Plataforma» marcada como dato de clase sin respaldo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-237",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.la-via y a la ley compilada: art. 2 (definiciones), art. 68 y parágrafos 1–2, art. 73, art. 105 (clasificación, peatón y sus excepciones), art. 131 D.3, D.5 y D.6 con texto de la Ley 2435/2024. Fundamento por opción, largo parejo, letra coherente. «Plataforma» marcada como dato de clase sin respaldo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-238",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.la-via y a la ley compilada: art. 2 (definiciones), art. 68 y parágrafos 1–2, art. 73, art. 105 (clasificación, peatón y sus excepciones), art. 131 D.3, D.5 y D.6 con texto de la Ley 2435/2024. Fundamento por opción, largo parejo, letra coherente. «Plataforma» marcada como dato de clase sin respaldo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-239",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.la-via y a la ley compilada: art. 2 (definiciones), art. 68 y parágrafos 1–2, art. 73, art. 105 (clasificación, peatón y sus excepciones), art. 131 D.3, D.5 y D.6 con texto de la Ley 2435/2024. Fundamento por opción, largo parejo, letra coherente. «Plataforma» marcada como dato de clase sin respaldo.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-240",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.infraestructura, al manual de señalización (dispositivos, resaltos, rampas, motovías) y a la ley compilada (arts. 2, 58, 66, 70, 74, 120, 131 C.9 y D.5). Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-241",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.infraestructura, al manual de señalización (dispositivos, resaltos, rampas, motovías) y a la ley compilada (arts. 2, 58, 66, 70, 74, 120, 131 C.9 y D.5). Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-242",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.infraestructura, al manual de señalización (dispositivos, resaltos, rampas, motovías) y a la ley compilada (arts. 2, 58, 66, 70, 74, 120, 131 C.9 y D.5). Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-243",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.infraestructura, al manual de señalización (dispositivos, resaltos, rampas, motovías) y a la ley compilada (arts. 2, 58, 66, 70, 74, 120, 131 C.9 y D.5). Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-244",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.infraestructura, al manual de señalización (dispositivos, resaltos, rampas, motovías) y a la ley compilada (arts. 2, 58, 66, 70, 74, 120, 131 C.9 y D.5). Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-245",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.infraestructura, al manual de señalización (dispositivos, resaltos, rampas, motovías) y a la ley compilada (arts. 2, 58, 66, 70, 74, 120, 131 C.9 y D.5). Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-246",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.infraestructura, al manual de señalización (dispositivos, resaltos, rampas, motovías) y a la ley compilada (arts. 2, 58, 66, 70, 74, 120, 131 C.9 y D.5). Fundamento por opción, largo parejo, letra coherente. La contradicción manual ANSV (ciclista no obligado) vs art. 94 queda señalada en la pregunta, como exige la regla del proyecto.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-247",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.infraestructura, al manual de señalización (dispositivos, resaltos, rampas, motovías) y a la ley compilada (arts. 2, 58, 66, 70, 74, 120, 131 C.9 y D.5). Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-248",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.infraestructura, al manual de señalización (dispositivos, resaltos, rampas, motovías) y a la ley compilada (arts. 2, 58, 66, 70, 74, 120, 131 C.9 y D.5). Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-249",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.infraestructura, al manual de señalización (dispositivos, resaltos, rampas, motovías) y a la ley compilada (arts. 2, 58, 66, 70, 74, 120, 131 C.9 y D.5). Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-250",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.infraestructura, al manual de señalización (dispositivos, resaltos, rampas, motovías) y a la ley compilada (arts. 2, 58, 66, 70, 74, 120, 131 C.9 y D.5). Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-251",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.infraestructura, al manual de señalización (dispositivos, resaltos, rampas, motovías) y a la ley compilada (arts. 2, 58, 66, 70, 74, 120, 131 C.9 y D.5). Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-252",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.infraestructura, al manual de señalización (dispositivos, resaltos, rampas, motovías) y a la ley compilada (arts. 2, 58, 66, 70, 74, 120, 131 C.9 y D.5). Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-253",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.infraestructura, al manual de señalización (dispositivos, resaltos, rampas, motovías) y a la ley compilada (arts. 2, 58, 66, 70, 74, 120, 131 C.9 y D.5). Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-254",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.infraestructura, al manual de señalización (dispositivos, resaltos, rampas, motovías) y a la ley compilada (arts. 2, 58, 66, 70, 74, 120, 131 C.9 y D.5). Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-255",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.infraestructura, al manual de señalización (dispositivos, resaltos, rampas, motovías) y a la ley compilada (arts. 2, 58, 66, 70, 74, 120, 131 C.9 y D.5). Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-256",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.infraestructura, al manual de señalización (dispositivos, resaltos, rampas, motovías) y a la ley compilada (arts. 2, 58, 66, 70, 74, 120, 131 C.9 y D.5). Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-257",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.infraestructura, al manual de señalización (dispositivos, resaltos, rampas, motovías) y a la ley compilada (arts. 2, 58, 66, 70, 74, 120, 131 C.9 y D.5). Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-258",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.infraestructura, al manual de señalización (dispositivos, resaltos, rampas, motovías) y a la ley compilada (arts. 2, 58, 66, 70, 74, 120, 131 C.9 y D.5). Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-259",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.infraestructura, al manual de señalización (dispositivos, resaltos, rampas, motovías) y a la ley compilada (arts. 2, 58, 66, 70, 74, 120, 131 C.9 y D.5). Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-260",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.infraestructura, al manual de señalización (dispositivos, resaltos, rampas, motovías) y a la ley compilada (arts. 2, 58, 66, 70, 74, 120, 131 C.9 y D.5). Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-261",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.infraestructura, al manual de señalización (dispositivos, resaltos, rampas, motovías) y a la ley compilada (arts. 2, 58, 66, 70, 74, 120, 131 C.9 y D.5). Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-262",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.infraestructura, al manual de señalización (dispositivos, resaltos, rampas, motovías) y a la ley compilada (arts. 2, 58, 66, 70, 74, 120, 131 C.9 y D.5). Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-263",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.infraestructura, al manual de señalización (dispositivos, resaltos, rampas, motovías) y a la ley compilada (arts. 2, 58, 66, 70, 74, 120, 131 C.9 y D.5). Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-264",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.infraestructura, al manual de señalización (dispositivos, resaltos, rampas, motovías) y a la ley compilada (arts. 2, 58, 66, 70, 74, 120, 131 C.9 y D.5). Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-265",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.infraestructura, al manual de señalización (dispositivos, resaltos, rampas, motovías) y a la ley compilada (arts. 2, 58, 66, 70, 74, 120, 131 C.9 y D.5). Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-266",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.infraestructura, al manual de señalización (dispositivos, resaltos, rampas, motovías) y a la ley compilada (arts. 2, 58, 66, 70, 74, 120, 131 C.9 y D.5). Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-267",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.infraestructura, al manual de señalización (dispositivos, resaltos, rampas, motovías) y a la ley compilada (arts. 2, 58, 66, 70, 74, 120, 131 C.9 y D.5). Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-268",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.infraestructura, al manual de señalización (dispositivos, resaltos, rampas, motovías) y a la ley compilada (arts. 2, 58, 66, 70, 74, 120, 131 C.9 y D.5). Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-269",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.infraestructura, al manual de señalización (dispositivos, resaltos, rampas, motovías) y a la ley compilada (arts. 2, 58, 66, 70, 74, 120, 131 C.9 y D.5). Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-270",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.infraestructura, al manual de señalización (dispositivos, resaltos, rampas, motovías) y a la ley compilada (arts. 2, 58, 66, 70, 74, 120, 131 C.9 y D.5). Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-271",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.infraestructura, al manual de señalización (dispositivos, resaltos, rampas, motovías) y a la ley compilada (arts. 2, 58, 66, 70, 74, 120, 131 C.9 y D.5). Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-272",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.infraestructura, al manual de señalización (dispositivos, resaltos, rampas, motovías) y a la ley compilada (arts. 2, 58, 66, 70, 74, 120, 131 C.9 y D.5). Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-273",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.infraestructura, al manual de señalización (dispositivos, resaltos, rampas, motovías) y a la ley compilada (arts. 2, 58, 66, 70, 74, 120, 131 C.9 y D.5). Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-274",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.infraestructura, al manual de señalización (dispositivos, resaltos, rampas, motovías) y a la ley compilada (arts. 2, 58, 66, 70, 74, 120, 131 C.9 y D.5). Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-275",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.infraestructura, al manual de señalización (dispositivos, resaltos, rampas, motovías) y a la ley compilada (arts. 2, 58, 66, 70, 74, 120, 131 C.9 y D.5). Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-276",
+    "version": 1,
+    "veredicto": "aprobada",
+    "nota": "Conforme a la ficha aprobada senalizacion.infraestructura, al manual de señalización (dispositivos, resaltos, rampas, motovías) y a la ley compilada (arts. 2, 58, 66, 70, 74, 120, 131 C.9 y D.5). Fundamento por opción, largo parejo, letra coherente.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-004",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Ajuste de explicación por letra (regla de 25 caracteres); datos sin cambio respecto a la versión aprobada.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-005",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Ajuste de explicación por letra (regla de 25 caracteres); datos sin cambio respecto a la versión aprobada.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-008",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Ajuste de explicación por letra (regla de 25 caracteres); datos sin cambio respecto a la versión aprobada.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-010",
+    "version": 2,
+    "veredicto": "corregir",
+    "nota": "Error de contenido en la explicación: dice «A: correcta, el agente de frente (o de espalda)... indica que la vía está libre. B: esa es la señal del agente de perfil, de circulación cerrada». Es al revés (art. 116): de frente o de espalda = circulación cerrada; de perfil (costado) = vía libre. La opción correcta A y la regla están bien; corregir solo la explicación de A y B.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-011",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Ajuste de explicación por letra (regla de 25 caracteres); datos sin cambio respecto a la versión aprobada.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-012",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Ajuste de explicación por letra (regla de 25 caracteres); datos sin cambio respecto a la versión aprobada.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-013",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Ajuste de explicación por letra (regla de 25 caracteres); datos sin cambio respecto a la versión aprobada.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-015",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Ajuste de explicación por letra (regla de 25 caracteres); datos sin cambio respecto a la versión aprobada.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-016",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Ajuste de explicación por letra (regla de 25 caracteres); datos sin cambio respecto a la versión aprobada.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-017",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Ajuste de explicación por letra (regla de 25 caracteres); datos sin cambio respecto a la versión aprobada.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-021",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Ajuste de explicación por letra (regla de 25 caracteres); datos sin cambio respecto a la versión aprobada.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-022",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Ajuste de explicación por letra (regla de 25 caracteres); datos sin cambio respecto a la versión aprobada.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-036",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Ajuste de explicación por letra (regla de 25 caracteres); datos sin cambio respecto a la versión aprobada.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-053",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Ajuste de explicación por letra (regla de 25 caracteres); datos sin cambio respecto a la versión aprobada.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-060",
+    "version": 2,
+    "veredicto": "aprobada",
+    "nota": "Ajuste de explicación por letra (regla de 25 caracteres); datos sin cambio respecto a la versión aprobada.",
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "SEN-010",
+    "version": 3,
+    "veredicto": "aprobada",
+    "nota": "Corrección verificada: distractores con la conducta real / opción como caso / explicación conforme al art. 116 / art. 79 citado.",
+    "fecha": "2026-11-28"
+  }
+]

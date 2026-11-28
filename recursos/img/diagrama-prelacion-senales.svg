@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 340" width="330" height="340" role="img" aria-label="Escalera de prelación de señales: 1 agente de tránsito, 2 señal transitoria, 3 semáforo, 4 señal vertical, 5 marca en el piso, de mayor a menor importancia">
+  <rect x="0" y="0" width="330" height="340" rx="16" fill="#ffffff"/>
+  <rect x="1" y="1" width="328" height="338" rx="15" fill="none" stroke="#e4e4e4" stroke-width="2"/>
+
+  <!-- fila 1: agente -->
+  <rect x="10" y="20" width="305" height="50" rx="10" fill="#f4f5f7" stroke="#e4e4e4" stroke-width="1.5"/>
+  <circle cx="34" cy="45" r="16" fill="#e2a82f"/>
+  <text x="34" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#15171c">1</text>
+  <circle cx="78" cy="36" r="6" fill="#2b2f38"/>
+  <rect x="73" y="42" width="10" height="16" rx="3" fill="#2b2f38"/>
+  <text x="104" y="50" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#15171c">Agente de tránsito</text>
+
+  <!-- fila 2: transitoria -->
+  <rect x="10" y="78" width="273" height="50" rx="10" fill="#f4f5f7" stroke="#e4e4e4" stroke-width="1.5"/>
+  <circle cx="34" cy="103" r="16" fill="#e2a82f"/>
+  <text x="34" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#15171c">2</text>
+  <rect x="70" y="95" width="16" height="16" fill="#e2772e" transform="rotate(45 78 103)"/>
+  <text x="104" y="108" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#15171c">Señal transitoria</text>
+
+  <!-- fila 3: semáforo -->
+  <rect x="10" y="136" width="241" height="50" rx="10" fill="#f4f5f7" stroke="#e4e4e4" stroke-width="1.5"/>
+  <circle cx="34" cy="161" r="16" fill="#e2a82f"/>
+  <text x="34" y="166" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#15171c">3</text>
+  <circle cx="78" cy="148" r="5" fill="#c81e2b"/>
+  <circle cx="78" cy="161" r="5" fill="#f2c230"/>
+  <circle cx="78" cy="174" r="5" fill="#2f9e58"/>
+  <text x="104" y="166" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#15171c">Semáforo</text>
+
+  <!-- fila 4: vertical -->
+  <rect x="10" y="194" width="209" height="50" rx="10" fill="#f4f5f7" stroke="#e4e4e4" stroke-width="1.5"/>
+  <circle cx="34" cy="219" r="16" fill="#e2a82f"/>
+  <text x="34" y="224" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#15171c">4</text>
+  <line x1="78" y1="228" x2="78" y2="238" stroke="#5a5f6b" stroke-width="3"/>
+  <circle cx="78" cy="214" r="9" fill="#ffffff" stroke="#c81e2b" stroke-width="3"/>
+  <text x="104" y="224" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#15171c">Señal vertical</text>
+
+  <!-- fila 5: horizontal -->
+  <rect x="10" y="252" width="177" height="50" rx="10" fill="#f4f5f7" stroke="#e4e4e4" stroke-width="1.5"/>
+  <circle cx="34" cy="277" r="16" fill="#e2a82f"/>
+  <text x="34" y="282" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#15171c">5</text>
+  <line x1="68" y1="277" x2="88" y2="277" stroke="#15171c" stroke-width="4" stroke-dasharray="6 4"/>
+  <text x="104" y="282" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#15171c">Marca en el piso</text>
+</svg>

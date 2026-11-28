@@ -1,0 +1,553 @@
+{
+  "nota": "Índice provisional de fichas del espacio de conocimiento (28/11/2026). Lo mantiene coordinación (licencia-52). Las preguntas usan estos id en su campo 'tema'. Si hace falta una ficha nueva, pídela a coordinación. Páginas del manual ANSV = numeración del PDF (coincide con la impresa).",
+  "fichas": [
+    {
+      "id": "movilidad.vision-cero-y-siniestros",
+      "titulo": "Visión Cero y siniestros viales",
+      "nucleo": "movilidad",
+      "orden": 1,
+      "moto": false,
+      "estado": "lista",
+      "alcance": "Visión Cero (todas las muertes en el tránsito son evitables); accidente vs. siniestro; cifras de siniestralidad en Colombia y el mundo.",
+      "base": [
+        "manual-ansv págs. 8–10, 20",
+        "apuntes: Movilidad 2"
+      ]
+    },
+    {
+      "id": "movilidad.sistema-seguro",
+      "titulo": "Sistema seguro y responsabilidad compartida",
+      "nucleo": "movilidad",
+      "orden": 2,
+      "moto": false,
+      "estado": "lista",
+      "alcance": "Enfoque de sistema seguro y responsabilidad compartida (Ley 2251 de 2022); la ANSV y su papel.",
+      "base": [
+        "ley-2251 art. 2",
+        "manual-ansv págs. 19, 33",
+        "apuntes: Movilidad 2"
+      ]
+    },
+    {
+      "id": "movilidad.actores-vulnerables",
+      "titulo": "Actores viales vulnerables",
+      "nucleo": "movilidad",
+      "orden": 3,
+      "moto": true,
+      "estado": "lista",
+      "alcance": "Peatón, ciclista y motociclista; niños, adultos mayores y personas con discapacidad; qué es vulnerabilidad; cómo protegerlos al conducir.",
+      "base": [
+        "manual-ansv",
+        "ley-769 arts. 57–59, 63",
+        "apuntes: Movilidad 2"
+      ]
+    },
+    {
+      "id": "movilidad.factores-y-tipos-de-seguridad",
+      "titulo": "Factores y tipos de seguridad vial",
+      "nucleo": "movilidad",
+      "orden": 4,
+      "moto": false,
+      "estado": "lista",
+      "alcance": "Factor humano, vehículo, vía y entorno; seguridad preventiva, activa, pasiva y paliativa.",
+      "base": [
+        "manual-ansv",
+        "apuntes: Movilidad 2"
+      ]
+    },
+    {
+      "id": "movilidad.movilidad-sostenible",
+      "titulo": "Movilidad sostenible",
+      "nucleo": "movilidad",
+      "orden": 5,
+      "moto": false,
+      "estado": "lista",
+      "alcance": "Qué es, carro compartido, transporte público, bicicleta y caminata, contaminación.",
+      "base": [
+        "manual-ansv págs. 21–22"
+      ]
+    },
+    {
+      "id": "movilidad.protocolo-pas",
+      "titulo": "Protocolo PAS: Proteger, Avisar, Socorrer",
+      "nucleo": "movilidad",
+      "orden": 6,
+      "moto": false,
+      "estado": "lista",
+      "alcance": "Qué hacer en un siniestro con heridos: el orden P-A-S y qué incluye cada paso.",
+      "base": [
+        "manual-ansv págs. 22–23"
+      ]
+    },
+    {
+      "id": "movilidad.conduccion-preventiva",
+      "titulo": "Conducción preventiva (defensiva)",
+      "nucleo": "movilidad",
+      "orden": 7,
+      "moto": true,
+      "estado": "lista",
+      "alcance": "Reglas del manejo preventivo, observación y zonas, distancia de seguridad, puntos ciegos y espejos, anticipar errores de otros.",
+      "base": [
+        "manual-ansv págs. 24–32",
+        "apuntes: Movilidad 4"
+      ]
+    },
+    {
+      "id": "movilidad.conduccion-eficiente",
+      "titulo": "Conducción eficiente",
+      "nucleo": "movilidad",
+      "orden": 8,
+      "moto": true,
+      "estado": "lista",
+      "alcance": "Ahorro de combustible, estrés, aceleración y frenado suaves.",
+      "base": [
+        "manual-ansv págs. 24–32"
+      ]
+    },
+    {
+      "id": "normas.leyes-y-codigo",
+      "titulo": "Las normas de tránsito y el Código Nacional de Tránsito",
+      "nucleo": "normas",
+      "orden": 1,
+      "moto": false,
+      "estado": "lista",
+      "alcance": "Ley 769 de 2002 (qué regula, a quiénes, principios, estructura), Ley 336 de 1996, Decreto 1079 de 2015, Ley 2251 de 2022, Ley 2283 de 2023.",
+      "base": [
+        "ley-769 art. 1",
+        "apuntes: Normas 2, Señalización 2 y 5"
+      ]
+    },
+    {
+      "id": "normas.autoridades",
+      "titulo": "Autoridades de tránsito",
+      "nucleo": "normas",
+      "orden": 2,
+      "moto": false,
+      "estado": "lista",
+      "alcance": "Lista del artículo 3 en su orden; el Ministerio como autoridad suprema; organismos de apoyo; ANSV vs. Ministerio.",
+      "base": [
+        "ley-769 arts. 1, 3",
+        "manual-ansv pág. 10",
+        "apuntes: Normas 2, Señalización 2"
+      ]
+    },
+    {
+      "id": "normas.documentos",
+      "titulo": "Documentos obligatorios",
+      "nucleo": "normas",
+      "orden": 3,
+      "moto": true,
+      "estado": "lista",
+      "alcance": "Licencia de conducción (categorías, la A2, cómo se obtiene), licencia de tránsito, placas, SOAT, revisión técnico-mecánica (moto: primera a los 2 años).",
+      "base": [
+        "manual-ansv págs. 11–19",
+        "ley-769"
+      ]
+    },
+    {
+      "id": "normas.infracciones-y-multas",
+      "titulo": "Infracciones, multas y suspensión de la licencia",
+      "nucleo": "normas",
+      "orden": 4,
+      "moto": false,
+      "estado": "lista",
+      "alcance": "Clasificación A–G, valor en UVB, gradualidad, reincidencia, suspensión y cancelación, infracciones más frecuentes.",
+      "base": [
+        "ley-769 arts. 26, 124, 130, 131",
+        "manual-ansv pág. 34",
+        "apuntes: Normas 2, Señalización 1"
+      ]
+    },
+    {
+      "id": "normas.comparendo-y-procedimiento",
+      "titulo": "El comparendo y tus derechos",
+      "nucleo": "normas",
+      "orden": 5,
+      "moto": false,
+      "estado": "lista",
+      "alcance": "Procedimiento del comparendo, audiencia y descuentos, inmovilización y 60 minutos para subsanar, retiro de vehículos, retención de documentos, derecho a grabar.",
+      "base": [
+        "ley-769 arts. 125, 127, 135, 136, 140",
+        "res-45295 art. 8.5.3",
+        "apuntes: Normas 1–2"
+      ]
+    },
+    {
+      "id": "normas.alcohol-y-sustancias",
+      "titulo": "Alcohol y otras sustancias",
+      "nucleo": "normas",
+      "orden": 6,
+      "moto": false,
+      "estado": "lista",
+      "alcance": "Ley 1696, grados y tabla de sanciones, negarse a la prueba, cómo se hace la prueba, medicamentos y drogas, consecuencias penales.",
+      "base": [
+        "ley-769 arts. 131 F, 152",
+        "res-1844",
+        "manual-ansv págs. 38–41",
+        "apuntes: Normas 3–4"
+      ]
+    },
+    {
+      "id": "normas.velocidad",
+      "titulo": "Límites de velocidad",
+      "nucleo": "normas",
+      "orden": 7,
+      "moto": false,
+      "estado": "lista",
+      "alcance": "50 km/h urbano, 30 en zonas escolares y residenciales, 90 en carretera, 120 en doble calzada sin pasos peatonales, 80 para carga; velocidad y riesgo.",
+      "base": [
+        "ley-769 arts. 106, 107",
+        "manual-ansv págs. 42–44"
+      ]
+    },
+    {
+      "id": "normas.comportamiento-y-prelacion",
+      "titulo": "Comportamiento en la vía y prelación",
+      "nucleo": "normas",
+      "orden": 8,
+      "moto": false,
+      "estado": "lista",
+      "alcance": "Autorregulación, comportamiento (art. 55), prelación en intersecciones y glorietas, vehículos de emergencia, retroceso, adelantamiento (1,5 m a ciclistas), uso de carriles, pasajeros y niños.",
+      "base": [
+        "ley-769 arts. 55, 60, 64, 66, 68, 69, 70, 82",
+        "manual-ansv págs. 33–34",
+        "apuntes: Normas 4, Taller 4"
+      ]
+    },
+    {
+      "id": "normas.fatiga-y-distraccion",
+      "titulo": "Fatiga, distracción y alimentación",
+      "nucleo": "normas",
+      "orden": 9,
+      "moto": false,
+      "estado": "lista",
+      "alcance": "Fatiga y microsueños, distracciones, celular, alimentación.",
+      "base": [
+        "manual-ansv págs. 35–37",
+        "ley-769 art. 131 C.38"
+      ]
+    },
+    {
+      "id": "normas.estacionamiento-y-lugares-exclusivos",
+      "titulo": "Estacionamiento y lugares exclusivos",
+      "nucleo": "normas",
+      "orden": 10,
+      "moto": false,
+      "estado": "lista",
+      "alcance": "Dónde está prohibido estacionar, reglas de estacionamiento, lugares exclusivos o preferenciales (discapacidad, ciclorrutas, transporte masivo).",
+      "base": [
+        "ley-769 arts. 76, 77",
+        "manual-ansv págs. 45–51"
+      ]
+    },
+    {
+      "id": "normas.motociclistas",
+      "titulo": "Normas para motociclistas",
+      "nucleo": "normas",
+      "orden": 11,
+      "moto": true,
+      "estado": "lista",
+      "alcance": "Artículos 94 y 96: carril, casco del conductor y del acompañante, prenda reflectiva, un solo acompañante, luces siempre encendidas, no adelantar entre vehículos; infracción C.24.",
+      "base": [
+        "ley-769 arts. 94, 96, 131 C.24"
+      ]
+    },
+    {
+      "id": "senalizacion.senales-tipos-y-colores",
+      "titulo": "Las señales de tránsito: tipos y colores",
+      "nucleo": "senalizacion",
+      "orden": 1,
+      "moto": false,
+      "estado": "lista",
+      "alcance": "Qué son, para qué sirven, los tipos (agentes, verticales, horizontales, luminosas, sonoras), las categorías de las verticales y sus colores y formas.",
+      "base": [
+        "ley-769 art. 110",
+        "manual-senalizacion tablas 2-1 y 2-2",
+        "manual-ansv págs. 52–57",
+        "apuntes: Señalización 1"
+      ]
+    },
+    {
+      "id": "senalizacion.reglamentarias",
+      "titulo": "Señales reglamentarias",
+      "nucleo": "senalizacion",
+      "orden": 2,
+      "moto": false,
+      "estado": "lista",
+      "alcance": "Las más importantes (PARE, ceda el paso, sentido único SR-38, no bloquear SR-47, prohibiciones de giro, estacionamiento y velocidad…) con imagen.",
+      "base": [
+        "manual-senalizacion cap. 2",
+        "apuntes: Señalización 1"
+      ]
+    },
+    {
+      "id": "senalizacion.preventivas",
+      "titulo": "Señales preventivas",
+      "nucleo": "senalizacion",
+      "orden": 3,
+      "moto": false,
+      "estado": "lista",
+      "alcance": "Las más comunes (curvas, intersecciones, zona escolar, peatones, resaltos…) con imagen.",
+      "base": [
+        "manual-senalizacion cap. 2"
+      ]
+    },
+    {
+      "id": "senalizacion.informativas-y-transitorias",
+      "titulo": "Señales informativas y de obra",
+      "nucleo": "senalizacion",
+      "orden": 4,
+      "moto": false,
+      "estado": "lista",
+      "alcance": "Informativas (destino, servicios, turísticas) y transitorias o de obra (naranja).",
+      "base": [
+        "manual-senalizacion cap. 2 y señales de obra",
+        "ley-769 art. 110"
+      ]
+    },
+    {
+      "id": "senalizacion.prelacion-de-senales",
+      "titulo": "Qué señal obedecer primero",
+      "nucleo": "senalizacion",
+      "orden": 5,
+      "moto": false,
+      "estado": "lista",
+      "alcance": "Orden del artículo 111: agente, transitorias, semáforo, verticales, horizontales.",
+      "base": [
+        "ley-769 art. 111",
+        "apuntes: Señalización 2"
+      ]
+    },
+    {
+      "id": "senalizacion.agentes-y-senales-manuales",
+      "titulo": "Señales del agente y señales con el brazo",
+      "nucleo": "senalizacion",
+      "orden": 6,
+      "moto": true,
+      "estado": "lista",
+      "alcance": "Posiciones del agente (art. 116); direccionales y señales con el brazo izquierdo (art. 67), con 30 m en zona urbana y 60 m en carretera.",
+      "base": [
+        "ley-769 arts. 67, 116",
+        "apuntes: Señalización 1 y 5"
+      ]
+    },
+    {
+      "id": "senalizacion.semaforos",
+      "titulo": "El semáforo",
+      "nucleo": "senalizacion",
+      "orden": 7,
+      "moto": false,
+      "estado": "lista",
+      "alcance": "Rojo, amarillo, verde, intermitentes y giro a la derecha en rojo (art. 118); infracción D.4.",
+      "base": [
+        "ley-769 arts. 118, 131 D.4",
+        "apuntes: Señalización 1"
+      ]
+    },
+    {
+      "id": "senalizacion.demarcacion",
+      "titulo": "Las marcas en el piso",
+      "nucleo": "senalizacion",
+      "orden": 8,
+      "moto": true,
+      "estado": "lista",
+      "alcance": "Líneas blancas y amarillas, continuas y discontinuas, colores rojo y azul, sardineles, zona antibloqueo, paso peatonal, carril exclusivo de motos.",
+      "base": [
+        "manual-senalizacion cap. 3 (págs. 283, 334–335, 359–360)",
+        "apuntes: Señalización 2"
+      ]
+    },
+    {
+      "id": "senalizacion.la-via",
+      "titulo": "La vía: partes y clasificación",
+      "nucleo": "senalizacion",
+      "orden": 9,
+      "moto": false,
+      "estado": "lista",
+      "alcance": "Calzada, carril, berma, separador, glorieta (art. 2); clasificación de las vías para la prelación (art. 105).",
+      "base": [
+        "ley-769 arts. 2, 105",
+        "apuntes: Señalización 2"
+      ]
+    },
+    {
+      "id": "senalizacion.infraestructura",
+      "titulo": "Infraestructura vial",
+      "nucleo": "senalizacion",
+      "orden": 10,
+      "moto": false,
+      "estado": "lista",
+      "alcance": "Elementos de la infraestructura y cómo usarlos: ciclorrutas, reductores de velocidad, pasos peatonales, glorietas, etc.",
+      "base": [
+        "manual-ansv págs. 58–60"
+      ]
+    },
+    {
+      "id": "vehiculo.moto-saberes-esenciales",
+      "titulo": "La moto: lo esencial",
+      "nucleo": "vehiculo",
+      "orden": 1,
+      "moto": true,
+      "estado": "lista",
+      "alcance": "Saberes esenciales específicos para usuarios de motocicleta.",
+      "base": [
+        "manual-ansv págs. 61–64"
+      ]
+    },
+    {
+      "id": "vehiculo.revision-preoperacional",
+      "titulo": "Revisión preoperacional de la moto",
+      "nucleo": "vehiculo",
+      "orden": 2,
+      "moto": true,
+      "estado": "lista",
+      "alcance": "Qué revisar antes de salir: niveles, frenos, cadena, llantas, luces, fugas.",
+      "base": [
+        "manual-ansv pág. 65",
+        "apuntes: Normas 1, Taller 2"
+      ]
+    },
+    {
+      "id": "vehiculo.seguridad-activa-y-pasiva",
+      "titulo": "Seguridad activa y pasiva del vehículo",
+      "nucleo": "vehiculo",
+      "orden": 3,
+      "moto": false,
+      "estado": "lista",
+      "alcance": "Sistemas que evitan el choque (frenos, luces, dirección, suspensión…) y los que reducen las lesiones.",
+      "base": [
+        "manual-ansv págs. 66–82",
+        "apuntes: Movilidad 2"
+      ]
+    },
+    {
+      "id": "vehiculo.llantas",
+      "titulo": "Llantas",
+      "nucleo": "vehiculo",
+      "orden": 4,
+      "moto": true,
+      "estado": "lista",
+      "alcance": "Labrado mínimo (moto 1 mm), presión y PSI, revisión.",
+      "base": [
+        "manual-ansv pág. 76",
+        "otra: NTC 5375:2012",
+        "apuntes: Taller 2"
+      ]
+    },
+    {
+      "id": "vehiculo.motor-aceite-y-combustible",
+      "titulo": "Motor, aceite y combustible",
+      "nucleo": "vehiculo",
+      "orden": 5,
+      "moto": true,
+      "estado": "lista",
+      "alcance": "Funciones del aceite, nivel y cantidad, por qué no andar en reserva.",
+      "base": [
+        "manual-ansv",
+        "apuntes: Taller 2"
+      ]
+    },
+    {
+      "id": "vehiculo.equipo-de-prevencion",
+      "titulo": "Equipo de prevención y seguridad",
+      "nucleo": "vehiculo",
+      "orden": 6,
+      "moto": true,
+      "estado": "lista",
+      "alcance": "El kit de carretera (art. 30), infracción C.11 y qué pasa con la moto.",
+      "base": [
+        "ley-769 art. 30",
+        "manual-ansv págs. 83–85",
+        "apuntes: Normas 1"
+      ]
+    },
+    {
+      "id": "vehiculo.puesta-en-marcha",
+      "titulo": "Postura y puesta en marcha",
+      "nucleo": "vehiculo",
+      "orden": 7,
+      "moto": false,
+      "estado": "lista",
+      "alcance": "Postura correcta, cinturón donde aplica, cómo poner en marcha el motor y el vehículo.",
+      "base": [
+        "manual-ansv págs. 86–91"
+      ]
+    },
+    {
+      "id": "vehiculo.moto-proteccion-personal",
+      "titulo": "Elementos de protección del motociclista",
+      "nucleo": "vehiculo",
+      "orden": 8,
+      "moto": true,
+      "estado": "lista",
+      "alcance": "Casco y demás elementos de protección personal.",
+      "base": [
+        "manual-ansv págs. 92–93",
+        "ley-769 arts. 94, 96"
+      ]
+    },
+    {
+      "id": "vehiculo.moto-frenos-abs-cbs",
+      "titulo": "Frenos de la moto: ABS y CBS",
+      "nucleo": "vehiculo",
+      "orden": 9,
+      "moto": true,
+      "estado": "lista",
+      "alcance": "Qué son el ABS y el CBS y cómo frenar.",
+      "base": [
+        "manual-ansv pág. 94"
+      ]
+    },
+    {
+      "id": "vehiculo.moto-luces-y-visibilidad",
+      "titulo": "Luces y visibilidad en moto",
+      "nucleo": "vehiculo",
+      "orden": 10,
+      "moto": true,
+      "estado": "lista",
+      "alcance": "Luces siempre encendidas, prendas reflectivas, hacerse ver.",
+      "base": [
+        "manual-ansv pág. 94",
+        "ley-769 arts. 94, 96"
+      ]
+    },
+    {
+      "id": "vehiculo.moto-tecnicas-y-maniobras",
+      "titulo": "Técnicas y maniobras en moto",
+      "nucleo": "vehiculo",
+      "orden": 11,
+      "moto": true,
+      "estado": "lista",
+      "alcance": "Técnicas básicas de conducción, curvas, frenado, maniobras.",
+      "base": [
+        "manual-ansv págs. 95–100, 104"
+      ]
+    },
+    {
+      "id": "vehiculo.moto-acompanante",
+      "titulo": "Conducir con acompañante",
+      "nucleo": "vehiculo",
+      "orden": 12,
+      "moto": true,
+      "estado": "lista",
+      "alcance": "Recomendaciones y reglas para llevar a una persona en la moto.",
+      "base": [
+        "manual-ansv págs. 101–103",
+        "ley-769 art. 96"
+      ]
+    },
+    {
+      "id": "actitudes.como-funcionan",
+      "titulo": "Cómo son las preguntas de actitudes",
+      "nucleo": "actitudes",
+      "orden": 1,
+      "moto": false,
+      "estado": "lista",
+      "alcance": "Formato de las 12 preguntas de actitud, la escala de 4 niveles, cómo se califican y el criterio: elegir siempre lo más seguro.",
+      "base": [
+        "manual-ansv págs. 111–112",
+        "res-37125 anexo 60"
+      ]
+    }
+  ]
+}

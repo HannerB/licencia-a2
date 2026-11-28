@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320" role="img" aria-label="Esquema de la moto: la manigueta del freno delantero frena la rueda de adelante, el pedal del freno trasero frena la de atrás; recuadros explican CBS (un control frena las dos ruedas) y ABS (la rueda no se bloquea)">
+  <rect x="0" y="0" width="400" height="320" rx="16" fill="#ffffff"/>
+  <rect x="1" y="1" width="398" height="318" rx="15" fill="none" stroke="#e4e4e4" stroke-width="2"/>
+
+  <circle cx="90" cy="110" r="36" fill="none" stroke="#15171c" stroke-width="6"/>
+  <circle cx="290" cy="110" r="36" fill="none" stroke="#15171c" stroke-width="6"/>
+  <polyline points="90,110 90,80 130,65 250,65 290,80 290,110" fill="none" stroke="#15171c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <line x1="290" y1="80" x2="300" y2="40" stroke="#15171c" stroke-width="5"/>
+  <circle cx="306" cy="34" r="7" fill="#c81e2b"/>
+  <line x1="306" y1="34" x2="330" y2="34" stroke="#c81e2b" stroke-width="7" stroke-linecap="round"/>
+  <text x="340" y="38" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#c81e2b">manigueta</text>
+  <path d="M310 40 Q 250 90 150 95" fill="none" stroke="#c81e2b" stroke-width="3" stroke-dasharray="5 4" marker-end="url(#fF)"/>
+
+  <rect x="70" y="118" width="18" height="10" rx="2" fill="#2f9e58"/>
+  <text x="15" y="125" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#2f9e58">pedal</text>
+  <path d="M75 120 Q 85 115 90 112" fill="none" stroke="#2f9e58" stroke-width="3" marker-end="url(#fG2)"/>
+  <defs>
+    <marker id="fF" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto"><path d="M0,0 L8,5 L0,10 Z" fill="#c81e2b"/></marker>
+    <marker id="fG2" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto"><path d="M0,0 L8,5 L0,10 Z" fill="#2f9e58"/></marker>
+  </defs>
+
+  <rect x="20" y="220" width="170" height="80" rx="10" fill="#faecd3" stroke="#c9871f" stroke-width="2"/>
+  <text x="105" y="244" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="16" fill="#c9871f">CBS</text>
+  <text x="105" y="264" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#15171c">un solo control frena</text>
+  <text x="105" y="280" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#15171c">las dos ruedas</text>
+
+  <rect x="210" y="220" width="170" height="80" rx="10" fill="#e4f5ea" stroke="#2f9e58" stroke-width="2"/>
+  <text x="295" y="244" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="16" fill="#2f9e58">ABS</text>
+  <text x="295" y="264" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#15171c">la rueda no se bloquea</text>
+  <text x="295" y="280" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#15171c">al frenar fuerte</text>
+</svg>

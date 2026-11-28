@@ -1,0 +1,13 @@
+services:
+  licencia:
+    build: .
+    container_name: licencia-a2
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      PORT: "3000"
+      DATA_DIR: /data
+    ports:
+      - "127.0.0.1:4030:3000"
+    volumes:
+      - ./data:/data

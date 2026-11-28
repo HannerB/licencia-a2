@@ -1,0 +1,2378 @@
+[
+  {
+    "id": "MOV-001",
+    "version": 2,
+    "nucleo": "movilidad",
+    "tema": "movilidad.vision-cero-y-siniestros",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Qué reconoce el proyecto \"Visión Cero\"?",
+    "opciones": {
+      "A": "Que todas las muertes y lesiones graves en el tránsito son evitables.",
+      "B": "Que los choques nunca se pueden evitar, solo reducir su gravedad.",
+      "C": "Que las muertes en el tránsito son un costo inevitable de la movilidad."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "Visión Cero parte de una idea ética: ninguna muerte en la vía es \"normal\" ni el precio inevitable de moverse.",
+      "explicacion": "A: correcta, es la idea central de Visión Cero: ninguna muerte es inevitable. B: dice justo lo contrario de lo que afirma Visión Cero. C: trata las muertes como un costo normal, que es exactamente lo que Visión Cero rechaza.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 20"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "MOV-002",
+    "version": 3,
+    "nucleo": "movilidad",
+    "tema": "movilidad.vision-cero-y-siniestros",
+    "tipo": "conocimiento",
+    "situacion": "Alguien dice que Visión Cero promete que nunca habrá un choque.",
+    "enunciado": "¿Es correcto?",
+    "opciones": {
+      "A": "Sí, ese es exactamente el objetivo.",
+      "B": "No: la meta es que no haya muertes ni heridos graves.",
+      "C": "No, Visión Cero no tiene ninguna meta concreta."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "La meta de Visión Cero es cero muertos y cero heridos graves, no cero choques.",
+      "explicacion": "B: correcta, la meta es evitar muertes y heridos graves, no eliminar todo choque. A: confunde la meta real con la eliminación total de choques, algo que Visión Cero no promete. C: Visión Cero sí tiene una meta concreta y medible: cero muertos y cero heridos graves.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 20"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "MOV-003",
+    "version": 3,
+    "nucleo": "movilidad",
+    "tema": "movilidad.vision-cero-y-siniestros",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "Para lograr Visión Cero hay que gestionar cuatro cosas. ¿Cuáles?",
+    "opciones": {
+      "A": "Educación, multas, señales y semáforos.",
+      "B": "Policía, ambulancias, hospitales y seguros.",
+      "C": "Vías, vehículos, velocidades y usuarios seguros."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "Visión Cero se logra con una gestión integral de vías, vehículos, velocidades y usuarios seguros.",
+      "explicacion": "C: correcta, son los cuatro elementos que exige gestionar el enfoque. A: educación, multas, señales y semáforos son herramientas, no los cuatro elementos del enfoque. B: policía, ambulancias, hospitales y seguros actúan después del siniestro, no son los cuatro pilares de la prevención.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 20"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "MOV-004",
+    "version": 2,
+    "nucleo": "movilidad",
+    "tema": "movilidad.vision-cero-y-siniestros",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "Para el examen, ¿cuál es el término correcto para lo que pasa en la vía y tiene causas que se pueden prever y evitar?",
+    "opciones": {
+      "A": "Siniestro vial.",
+      "B": "Accidente, porque siempre es involuntario.",
+      "C": "Incidente de tránsito."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "En tránsito se habla de \"siniestro vial\": un hecho con causas identificables (velocidad, distracción, alcohol) que se puede prever y evitar.",
+      "explicacion": "A: correcta, es el término técnico para un hecho con causas previsibles y evitables. B: \"accidente\" sugiere que fue inevitable, cuando casi siempre tiene una causa identificable. C: \"incidente de tránsito\" no es el término que usa la norma para este hecho.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "págs. 9, 20"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "MOV-005",
+    "version": 3,
+    "nucleo": "movilidad",
+    "tema": "movilidad.vision-cero-y-siniestros",
+    "tipo": "conocimiento",
+    "situacion": "Un conductor dice: \"fue un accidente, nadie quiso que pasara, así que no se pudo evitar\".",
+    "enunciado": "Según el enfoque de Visión Cero, ¿qué tiene de equivocado ese razonamiento?",
+    "opciones": {
+      "A": "Nada, es exactamente la idea de Visión Cero.",
+      "B": "Confunde involuntario con inevitable: no es lo mismo.",
+      "C": "Está mal porque todos los choques son intencionales."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "Que un siniestro sea involuntario (nadie quiere chocar) no quiere decir que fuera inevitable.",
+      "explicacion": "B: correcta, que nadie haya querido el choque no significa que no se pudiera prever y evitar. A: repite el error del razonamiento, confundiendo involuntario con inevitable. C: la mayoría de los siniestros no son intencionales; el problema del razonamiento no está ahí.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "págs. 9, 20"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "MOV-006",
+    "version": 2,
+    "nucleo": "movilidad",
+    "tema": "movilidad.vision-cero-y-siniestros",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "Según el manual de la ANSV, ¿cuántas personas mueren al año en siniestros viales en el mundo, y qué lugar ocupa esta causa de muerte?",
+    "opciones": {
+      "A": "500.000 personas; es la causa número 20.",
+      "B": "3 millones de personas; es la primera causa de muerte en general.",
+      "C": "Cerca de 1,3 millones de personas; es la 8.ª causa de muerte en el mundo."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "En el mundo mueren cerca de 1,3 millones de personas al año en siniestros viales; es la 8.ª causa de muerte.",
+      "explicacion": "C: correcta, es la cifra y el lugar que cita el manual de la ANSV. A: 500.000 y el puesto 20 subestiman mucho la cifra real. B: 3 millones y \"primera causa\" exageran la cifra y el lugar real que ocupan los siniestros viales.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 9"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "MOV-007",
+    "version": 2,
+    "nucleo": "movilidad",
+    "tema": "movilidad.vision-cero-y-siniestros",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "En el mundo, los siniestros viales son la primera causa de muerte en un grupo de edad. ¿Cuál?",
+    "opciones": {
+      "A": "Entre los 5 y los 29 años.",
+      "B": "Entre los 30 y los 50 años.",
+      "C": "Mayores de 65 años."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "Los siniestros viales son la primera causa de muerte entre los 5 y los 29 años en el mundo.",
+      "explicacion": "A: correcta, es el grupo de edad que señala la OMS para esta causa de muerte. B: 30 a 50 años no es el rango que cita la fuente para esta primera causa de muerte. C: los mayores de 65 años tampoco son el grupo señalado; mueren más por otras causas.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 9"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "MOV-008",
+    "version": 2,
+    "nucleo": "movilidad",
+    "tema": "movilidad.vision-cero-y-siniestros",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Qué porcentaje de los muertos en siniestros viales en Colombia en 2025 fueron usuarios vulnerables (peatones, ciclistas y motociclistas)?",
+    "opciones": {
+      "A": "El 50 %, igual que el promedio mundial.",
+      "B": "El 89,22 %, mucho más que el 50 % mundial.",
+      "C": "El 37 %, cifra de otro dato distinto."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "En Colombia los usuarios vulnerables son el 89,22 % de los muertos (2025); en el mundo son el 50 %. No hay que cruzar esas dos cifras.",
+      "explicacion": "B: correcta, el 89,22 % es la proporción real en Colombia en 2025, mucho más alta que el promedio mundial del 50 %. A: confunde la cifra de Colombia con la del mundo; no son la misma proporción. C: el 37 % corresponde a otra estadística (muertes por exceso de velocidad en 2020), no a esta.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 9"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "MOV-009",
+    "version": 3,
+    "nucleo": "movilidad",
+    "tema": "movilidad.vision-cero-y-siniestros",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "En Colombia, ¿quién es el actor vial que MÁS MUERE en los siniestros, según las cifras de 2025?",
+    "opciones": {
+      "A": "El peatón, el más vulnerable pero no el que más muere.",
+      "B": "El ciclista, tampoco el grupo con más muertes.",
+      "C": "El motociclista, con más del 60 % de los muertos."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "\"Quién muere más\" y \"quién es el más vulnerable\" son dos preguntas distintas: el motociclista es el que más muere en Colombia; el peatón es el más vulnerable, por no tener ninguna protección.",
+      "explicacion": "C: correcta, el motociclista es quien más muere en las cifras colombianas de 2025. A: el peatón es el más vulnerable por no tener protección, pero no es quien más muere en las cifras. B: el ciclista tampoco es el grupo con más muertes en Colombia.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 9"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "MOV-010",
+    "version": 3,
+    "nucleo": "movilidad",
+    "tema": "movilidad.vision-cero-y-siniestros",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "Según el estudio de hipótesis de causas de la ANSV, ¿a qué se asocia más del 90 % de los siniestros viales?",
+    "opciones": {
+      "A": "Al comportamiento humano.",
+      "B": "Al mal estado de las vías.",
+      "C": "A fallas mecánicas de los vehículos."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "Más del 90 % de los siniestros se asocian al comportamiento humano, no al vehículo ni a la vía.",
+      "explicacion": "A: correcta, es el factor al que se asocia más del 90 % de los siniestros. B: el mal estado de las vías es un factor, pero pesa mucho menos que el comportamiento humano. C: las fallas mecánicas también son un factor menor frente al comportamiento humano.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 34"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "MOV-011",
+    "version": 2,
+    "nucleo": "movilidad",
+    "tema": "movilidad.sistema-seguro",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "La Ley 2251 de 2022, conocida como Ley Julián Esteban, ¿qué ordena sobre la política de seguridad vial?",
+    "opciones": {
+      "A": "Que se enfoque solo en sancionar a los conductores.",
+      "B": "Que se haga con enfoque de sistema seguro.",
+      "C": "Que elimine los límites de velocidad en las vías rápidas."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "La Ley 2251 de 2022 (Ley Julián Esteban) ordena que la política de seguridad vial se haga con enfoque de sistema seguro.",
+      "explicacion": "B: correcta, es el enfoque que ordena la Ley 2251. A: la ley no se enfoca solo en sancionar; busca un sistema que tolere el error humano. C: la ley no elimina los límites de velocidad; al contrario, los regula como parte del sistema seguro.",
+      "fuentes": [
+        {
+          "doc": "ley-2251",
+          "ref": "art. 1"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "MOV-012",
+    "version": 3,
+    "nucleo": "movilidad",
+    "tema": "movilidad.sistema-seguro",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Qué significa que el sistema deba \"tolerar el error humano\"?",
+    "opciones": {
+      "A": "Que no hay que sancionar a quien se equivoca al conducir.",
+      "B": "Que los conductores nunca cometen errores si están bien entrenados.",
+      "C": "Que el sistema evite que un error termine en muerte o lesión grave."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "El sistema seguro no espera conductores perfectos: busca que un error no termine en una muerte.",
+      "explicacion": "C: correcta, es la idea del sistema seguro: que un error no termine en una tragedia. A: el sistema seguro no elimina la sanción; busca además que el error no sea mortal. B: ningún conductor deja de cometer errores alguna vez; por eso el sistema debe tolerarlos.",
+      "fuentes": [
+        {
+          "doc": "ley-2251",
+          "ref": "art. 2, literal a"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "MOV-013",
+    "version": 3,
+    "nucleo": "movilidad",
+    "tema": "movilidad.sistema-seguro",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Cuál es la \"piedra angular\" del sistema seguro, según la Ley 2251?",
+    "opciones": {
+      "A": "Vías, velocidades, vehículos y usuarios seguros.",
+      "B": "Policías de tránsito, cámaras y multas.",
+      "C": "Solo la educación vial de los conductores."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "La piedra angular del sistema seguro son cuatro elementos: vías y bermas, velocidades, vehículos y usuarios seguros.",
+      "explicacion": "A: correcta, son los cuatro elementos que fija la ley como piedra angular. B: policías, cámaras y multas son herramientas de control, no los cuatro pilares del sistema seguro. C: la educación vial es solo una parte; la piedra angular incluye también vías, velocidades y vehículos seguros.",
+      "fuentes": [
+        {
+          "doc": "ley-2251",
+          "ref": "art. 2, literal a"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "MOV-014",
+    "version": 3,
+    "nucleo": "movilidad",
+    "tema": "movilidad.sistema-seguro",
+    "tipo": "conocimiento",
+    "situacion": "Alguien dice que, si hay un siniestro, la culpa siempre es del conductor.",
+    "enunciado": "¿Qué dice el principio de responsabilidad compartida?",
+    "opciones": {
+      "A": "Que tiene razón: el conductor es siempre el único responsable.",
+      "B": "Que cada participante responde según su papel: vía, usuarios, empresas y fabricantes.",
+      "C": "Que la responsabilidad es siempre del Estado, nunca de los usuarios."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "La responsabilidad compartida distribuye el deber de cuidado entre todos los que participan en el sistema de tránsito, cada uno según su papel.",
+      "explicacion": "B: correcta, la responsabilidad se distribuye entre quienes gestionan la vía, los usuarios, las empresas de transporte y los fabricantes, cada uno según su papel. A: cargar toda la culpa al conductor ignora el papel de la vía, el vehículo y la gestión del sistema. C: el Estado tampoco es el único responsable; cada actor responde según lo que le corresponde.",
+      "fuentes": [
+        {
+          "doc": "ley-2251",
+          "ref": "art. 2, literal b"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "MOV-015",
+    "version": 3,
+    "nucleo": "movilidad",
+    "tema": "movilidad.sistema-seguro",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "El manual de la ANSV usa la palabra \"corresponsabilidad\". ¿A qué principio de la Ley 2251 corresponde?",
+    "opciones": {
+      "A": "A la seguridad vehicular, otro principio distinto.",
+      "B": "Al sistema seguro en general, no a este principio.",
+      "C": "A la responsabilidad compartida, con otro nombre."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "\"Corresponsabilidad\" (manual) y \"responsabilidad compartida\" (ley) son el mismo concepto.",
+      "explicacion": "C: correcta, son el mismo principio con dos nombres distintos, uno del manual y otro de la ley. A: la seguridad vehicular es un principio distinto, sobre el diseño de los vehículos. B: el sistema seguro es el enfoque general; la corresponsabilidad es uno de sus principios, no el mismo concepto.",
+      "fuentes": [
+        {
+          "doc": "ley-2251",
+          "ref": "art. 2, literal b"
+        },
+        {
+          "doc": "manual-ansv",
+          "ref": "págs. 19, 33"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "MOV-016",
+    "version": 3,
+    "nucleo": "movilidad",
+    "tema": "movilidad.sistema-seguro",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "Según el principio de seguridad vehicular de la Ley 2251, ¿a quién deben proteger las normas de diseño y fabricación de vehículos?",
+    "opciones": {
+      "A": "A los ocupantes y también a los usuarios vulnerables de afuera.",
+      "B": "Solo a los ocupantes que van dentro del vehículo.",
+      "C": "Solo a los motociclistas, por ser el grupo que más muere."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "La seguridad vehicular protege tanto a quienes van dentro del vehículo como a los usuarios vulnerables de afuera.",
+      "explicacion": "A: correcta, la seguridad vehicular protege a los dos grupos. B: dejar fuera a los usuarios vulnerables de afuera no cumple con lo que exige la ley. C: limitar la protección solo a los motociclistas deja fuera a los ocupantes del vehículo y a otros vulnerables.",
+      "fuentes": [
+        {
+          "doc": "ley-2251",
+          "ref": "art. 2, literal c"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "MOV-017",
+    "version": 3,
+    "nucleo": "movilidad",
+    "tema": "movilidad.sistema-seguro",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Cuál es la diferencia entre el Ministerio de Transporte y la ANSV?",
+    "opciones": {
+      "A": "Son la misma entidad con dos nombres distintos.",
+      "B": "Son entidades distintas, con funciones distintas.",
+      "C": "La ANSV manda sobre el Ministerio de Transporte."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "El Ministerio de Transporte es la autoridad suprema de tránsito; la ANSV, adscrita al Ministerio, es la máxima autoridad en políticas de seguridad vial.",
+      "explicacion": "B: correcta, son entidades distintas con funciones distintas, y la ANSV está adscrita al Ministerio. A: si fueran la misma entidad, la ley no las distinguiría con funciones y leyes de creación distintas. C: la ANSV no manda sobre el Ministerio; está adscrita a él, no por encima.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 1"
+        },
+        {
+          "doc": "otra",
+          "ref": "Ley 1702 de 2013, art. 2"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "MOV-018",
+    "version": 3,
+    "nucleo": "movilidad",
+    "tema": "movilidad.sistema-seguro",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿La ANSV aparece en la lista de autoridades de tránsito del artículo 3 de la Ley 769?",
+    "opciones": {
+      "A": "Sí, aparece de primera en esa lista legal.",
+      "B": "Sí, pero de última en esa lista legal.",
+      "C": "No: no está en esa lista de autoridades de tránsito."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "La ANSV no está entre las autoridades de tránsito del artículo 3; su función es la seguridad vial.",
+      "explicacion": "C: correcta, la ANSV no es una autoridad de tránsito del artículo 3; su función es la seguridad vial. A: la ANSV no encabeza esa lista, porque no forma parte de ella. B: tampoco aparece de última; simplemente no está en esa lista de autoridades.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 3"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "MOV-019",
+    "version": 2,
+    "nucleo": "movilidad",
+    "tema": "movilidad.sistema-seguro",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Qué ley creó la Agencia Nacional de Seguridad Vial (ANSV)?",
+    "opciones": {
+      "A": "La Ley 1702 de 2013.",
+      "B": "La Ley 769 de 2002.",
+      "C": "La Ley 2251 de 2022."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "La ANSV fue creada por la Ley 1702 de 2013.",
+      "explicacion": "A: correcta, la ANSV fue creada por la Ley 1702 de 2013. B: la Ley 769 de 2002 es el Código Nacional de Tránsito, anterior a la creación de la ANSV. C: la Ley 2251 de 2022 trajo el enfoque de sistema seguro, pero no creó la ANSV, que ya existía.",
+      "fuentes": [
+        {
+          "doc": "otra",
+          "ref": "Ley 1702 de 2013, art. 1"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "MOV-020",
+    "version": 2,
+    "nucleo": "movilidad",
+    "tema": "movilidad.sistema-seguro",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "Según el manual de la ANSV, ¿cuál de estas es una de las cinco competencias del conductor idóneo?",
+    "opciones": {
+      "A": "Memorizar todas las señales de tránsito sin excepción.",
+      "B": "Ser corresponsable en las dinámicas de movilidad.",
+      "C": "Conducir siempre al límite máximo de velocidad permitido."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "Una de las cinco competencias del conductor idóneo es ser corresponsable en las dinámicas de movilidad.",
+      "explicacion": "B: correcta, es una de las cinco competencias que cita el manual para el conductor idóneo. A: memorizar todas las señales sin excepción no es una de esas cinco competencias listadas. C: conducir siempre al límite máximo tampoco es una competencia del conductor idóneo.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 19"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "MOV-021",
+    "version": 2,
+    "nucleo": "movilidad",
+    "tema": "movilidad.actores-vulnerables",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Cuáles son los tres actores viales vulnerables?",
+    "opciones": {
+      "A": "El conductor de carro, el de bus y el de camión.",
+      "B": "El policía, el agente de tránsito y el inspector.",
+      "C": "El peatón, el ciclista y el motociclista."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "Los tres actores viales vulnerables son el peatón, el ciclista y el motociclista.",
+      "explicacion": "C: correcta, son los tres actores viales vulnerables que identifica el manual. A: los conductores de carro, bus y camión van protegidos por una carrocería, por eso no se consideran vulnerables en este sentido. B: policías, agentes e inspectores son autoridades de tránsito, no actores vulnerables.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 9"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "MOV-022",
+    "version": 2,
+    "nucleo": "movilidad",
+    "tema": "movilidad.actores-vulnerables",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "Entre los tres actores vulnerables, ¿cuál es el MÁS vulnerable, según el manual?",
+    "opciones": {
+      "A": "El peatón, porque no tiene ninguna protección.",
+      "B": "El motociclista, porque va más rápido.",
+      "C": "El ciclista, porque no tiene espejos."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "El peatón es el más vulnerable de los tres: no tiene ninguna protección frente a un vehículo.",
+      "explicacion": "A: correcta, el peatón no tiene ninguna protección física frente a un vehículo. B: el motociclista va más rápido, pero tiene casco y otros elementos de protección que el peatón no tiene. C: el ciclista tampoco tiene espejos, pero tiene más margen de maniobra que el peatón desprotegido.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 47"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "MOV-023",
+    "version": 3,
+    "nucleo": "movilidad",
+    "tema": "movilidad.actores-vulnerables",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Son la misma pregunta \"quién es el más vulnerable\" y \"quién muere más en Colombia\"?",
+    "opciones": {
+      "A": "Sí, siempre es la misma respuesta.",
+      "B": "No: el peatón es más vulnerable; el motociclista muere más.",
+      "C": "No, el ciclista es el que más muere y el peatón el más vulnerable."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "\"Más vulnerable\" y \"el que más muere\" son dos preguntas distintas, con dos respuestas distintas.",
+      "explicacion": "B: correcta, son dos preguntas con dos respuestas distintas: el peatón es el más vulnerable, el motociclista el que más muere. A: tratarlas como la misma pregunta ignora que arrojan respuestas distintas. C: el ciclista no es el actor que más muere en Colombia; ese lugar lo ocupa el motociclista.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "págs. 9, 47"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "MOV-024",
+    "version": 2,
+    "nucleo": "movilidad",
+    "tema": "movilidad.actores-vulnerables",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "Entre los peatones, ¿cuál es el grupo más afectado?",
+    "opciones": {
+      "A": "Los niños.",
+      "B": "Las personas con discapacidad.",
+      "C": "Los adultos mayores."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "El grupo de peatones más afectado son los adultos mayores: tardan más en cruzar y pueden calcular mal distancias y velocidades.",
+      "explicacion": "C: correcta, los adultos mayores son el grupo de peatones más afectado, porque tardan más en cruzar y calculan peor distancias y velocidades. A: los niños también son vulnerables, pero no son el grupo más afectado según el manual. B: las personas con discapacidad igualmente son vulnerables, pero no son el grupo señalado como el más afectado.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 49"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "MOV-025",
+    "version": 2,
+    "nucleo": "movilidad",
+    "tema": "movilidad.actores-vulnerables",
+    "tipo": "conocimiento",
+    "situacion": "Sebastián en su moto va a adelantar a un ciclista en una vía urbana.",
+    "enunciado": "¿Qué distancia lateral mínima debe dejar?",
+    "opciones": {
+      "A": "1,5 metros.",
+      "B": "50 centímetros.",
+      "C": "3 metros."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "Al adelantar a un ciclista hay que dejar mínimo 1,5 metros de distancia lateral.",
+      "explicacion": "A: correcta, al adelantar a un ciclista hay que dejar mínimo 1,5 metros de distancia lateral. B: 50 centímetros es muy poco; pondría en riesgo al ciclista en cualquier movimiento inesperado. C: 3 metros es más de lo que exige la ley; el mínimo legal es 1,5 metros.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 60, parágrafo 3"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "MOV-026",
+    "version": 2,
+    "nucleo": "movilidad",
+    "tema": "movilidad.actores-vulnerables",
+    "tipo": "conocimiento",
+    "situacion": "Un conductor adelanta a un ciclista sin dejar los 1,5 m, y lo golpea causándole lesiones graves.",
+    "enunciado": "¿Qué puede pasarle, además de la multa D.6?",
+    "opciones": {
+      "A": "Nada más, la multa es la única consecuencia.",
+      "B": "Le pueden suspender la licencia hasta por 10 años.",
+      "C": "Se le exime de toda sanción si el ciclista no llevaba casco."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "No dejar 1,5 m al adelantar a un ciclista es la infracción D.6; si causa lesiones o la muerte del ciclista, la licencia se puede suspender hasta por 10 años.",
+      "explicacion": "B: correcta, además de la multa D.6, causar lesiones graves o la muerte de un ciclista puede llevar a la suspensión de la licencia hasta por 10 años. A: la multa no es la única consecuencia posible en un caso con lesiones graves. C: que el ciclista no llevara casco no exime al conductor de la sanción por no dejar la distancia mínima.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 60, parágrafo 3"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 3
+  },
+  {
+    "id": "MOV-027",
+    "version": 3,
+    "nucleo": "movilidad",
+    "tema": "movilidad.actores-vulnerables",
+    "tipo": "conocimiento",
+    "situacion": "Un peatón con bastón está cruzando la calle lentamente.",
+    "enunciado": "¿Qué debe hacer el conductor?",
+    "opciones": {
+      "A": "Pitarle para que apure el paso.",
+      "B": "Pasar despacio sin detenerse del todo.",
+      "C": "Detenerse del todo y poner las intermitentes."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "Ante una persona con movilidad reducida, hay que cederle el paso deteniéndose de inmediato y poniendo las luces intermitentes.",
+      "explicacion": "C: correcta, es la conducta que exige el manual ante una persona con movilidad reducida cruzando. A: pitarle para que apure el paso pone en riesgo a una persona que ya tiene dificultad para cruzar. B: pasar despacio sin detenerse del todo no le da el tiempo que esa persona necesita.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 47"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "MOV-028",
+    "version": 3,
+    "nucleo": "movilidad",
+    "tema": "movilidad.actores-vulnerables",
+    "tipo": "conocimiento",
+    "situacion": "Un niño se cruza de repente en la calle, y el conductor casi lo atropella.",
+    "enunciado": "Según el manual, ¿de quién es la responsabilidad de prevenir esta situación?",
+    "opciones": {
+      "A": "De quien conduce: debe prever este comportamiento.",
+      "B": "Del niño, por no mirar antes de cruzar.",
+      "C": "De los padres del niño, exclusivamente."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "\"Un niño nunca es la causa de un siniestro\": quien conduce es quien debe saber y prever este comportamiento.",
+      "explicacion": "A: correcta, el manual dice que \"un niño nunca es la causa de un siniestro\"; quien conduce debe prever ese comportamiento. B: cargar la responsabilidad en el niño contradice directamente el principio del manual. C: los padres tienen un papel, pero la responsabilidad en ese instante es de quien conduce.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 49"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "MOV-029",
+    "version": 3,
+    "nucleo": "movilidad",
+    "tema": "movilidad.actores-vulnerables",
+    "tipo": "conocimiento",
+    "situacion": "Un ciclista comete una infracción (va en contravía por el carril). El conductor, molesto, se le acerca mucho para \"darle una lección\".",
+    "enunciado": "¿Es correcto ese comportamiento?",
+    "opciones": {
+      "A": "Sí, es la forma de enseñarle a respetar las normas.",
+      "B": "No: el deber es evitarle el daño, no \"aleccionarlo\".",
+      "C": "Sí, siempre que no lo toque con el vehículo."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "Aunque el ciclista o el peatón cometan una infracción, el deber del conductor es evitar hacerle daño, nunca \"aleccionarlo\".",
+      "explicacion": "B: correcta, el deber del conductor es evitar el daño, no \"darle una lección\" al ciclista que se equivocó. A: acercarse para \"enseñarle\" puede hacer caer al ciclista y causarle una lesión. C: no tocarlo con el vehículo no hace segura la maniobra de acercarse a propósito para intimidarlo.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "págs. 50, 108"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "MOV-030",
+    "version": 5,
+    "nucleo": "movilidad",
+    "tema": "movilidad.actores-vulnerables",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "Como motociclista, ¿cómo describe el manual tu posición frente a los demás actores viales?",
+    "opciones": {
+      "A": "Eres el más protegido de todos, por ir en un vehículo motorizado.",
+      "B": "Eres igual de vulnerable frente a todos los demás actores, sin excepción.",
+      "C": "Vulnerable frente a carros y camiones, pero fuerte frente a peatones y ciclistas."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "El motociclista es vulnerable frente a vehículos más grandes, pero es el más fuerte frente a peatones y ciclistas: hay que cuidarse de unos y cuidar a los otros.",
+      "explicacion": "C: correcta, el motociclista es vulnerable frente a carros, buses y camiones, pero frente al peatón y al ciclista es el vehículo más pesado y rápido, y debe protegerlos. A: falso, el motociclista no tiene chasis ni carrocería que lo proteja; es un usuario vulnerable, no el más protegido. B: incompleto, no es igual de vulnerable frente a todos: frente al peatón y al ciclista es la moto la que representa el riesgo mayor.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 9"
+        },
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 92"
+        },
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 35"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "MOV-031",
+    "version": 2,
+    "nucleo": "movilidad",
+    "tema": "movilidad.actores-vulnerables",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "Según el manual, ¿qué tanto reduce el casco bien usado la probabilidad de morir en un siniestro?",
+    "opciones": {
+      "A": "Hasta en un 40 %.",
+      "B": "Hasta en un 90 %.",
+      "C": "No tiene ningún efecto comprobado."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "El casco bien usado reduce la probabilidad de morir en un siniestro hasta en un 40 %.",
+      "explicacion": "A: correcta, es la cifra que cita el manual para el casco bien usado. B: 90 % exagera mucho la reducción real que reporta el manual. C: el manual sí reporta un efecto comprobado y medido, no dice que no tenga ninguno.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 92"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "MOV-032",
+    "version": 2,
+    "nucleo": "movilidad",
+    "tema": "movilidad.actores-vulnerables",
+    "tipo": "conocimiento",
+    "situacion": "Un niño de 5 años debe cruzar una calle.",
+    "enunciado": "Según la ley, ¿cómo debe hacerlo?",
+    "opciones": {
+      "A": "Solo, si la calle está vacía.",
+      "B": "Acompañado por una persona mayor de 16 años.",
+      "C": "Corriendo, para cruzar lo más rápido posible."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "Los menores de 6 años, entre otros grupos, deben cruzar acompañados por una persona mayor de 16 años.",
+      "explicacion": "B: correcta, la ley exige que los menores de 6 años (y otros grupos) cruzen acompañados de una persona mayor de 16 años. A: dejarlo cruzar solo, aunque la calle se vea vacía, no cumple con la exigencia legal. C: correr para cruzar más rápido aumenta el riesgo de una caída, no lo reduce.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 59"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "MOV-033",
+    "version": 3,
+    "nucleo": "movilidad",
+    "tema": "movilidad.factores-y-tipos-de-seguridad",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "⚠️ Según lo explicado en clase, ¿cuáles son los tres factores de la seguridad vial?",
+    "opciones": {
+      "A": "Velocidad, señalización y clima.",
+      "B": "Conductor, pasajero y peatón.",
+      "C": "El humano, el vehículo y la vía."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "La clasificación en tres factores (humano, vehículo, vía y entorno) es una explicación de clase; el manual de la ANSV no los enumera así, aunque habla de cada uno.",
+      "explicacion": "C: correcta, es la clasificación de clase en tres factores. A: velocidad, señalización y clima son ejemplos dentro de esos factores, no la clasificación completa. B: conductor, pasajero y peatón son actores viales, no los tres factores de la seguridad vial vistos en clase.",
+      "fuentes": [
+        {
+          "doc": "apuntes",
+          "ref": "Movilidad 2"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "apuntes",
+    "clase": "Movilidad 2",
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "MOV-034",
+    "version": 3,
+    "nucleo": "movilidad",
+    "tema": "movilidad.factores-y-tipos-de-seguridad",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "De los tres factores, ¿cuál es el más determinante según el manual de la ANSV?",
+    "opciones": {
+      "A": "El factor humano: más del 90 % de los siniestros.",
+      "B": "El factor vehículo, por fallas mecánicas.",
+      "C": "El factor vía, por el mal estado de las carreteras."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "El factor humano es el más determinante: más del 90 % de los siniestros se asocian al comportamiento humano.",
+      "explicacion": "A: correcta, el manual asocia más del 90 % de los siniestros al comportamiento humano. B: las fallas mecánicas del vehículo pesan mucho menos que el factor humano en las cifras del manual. C: el mal estado de las vías también es un factor, pero no el más determinante.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 34"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "MOV-035",
+    "version": 3,
+    "nucleo": "movilidad",
+    "tema": "movilidad.factores-y-tipos-de-seguridad",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Qué es la seguridad activa?",
+    "opciones": {
+      "A": "Los sistemas que reducen las lesiones cuando ya ocurrió el choque.",
+      "B": "Los sistemas que evitan el choque: frenos, ABS, luces, suspensión.",
+      "C": "La atención que se brinda a las víctimas después del siniestro."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "La seguridad activa son los sistemas que ayudan a evitar que ocurra el choque.",
+      "explicacion": "B: correcta, la seguridad activa son los sistemas que ayudan a evitar que ocurra el choque, como los frenos, el ABS, las luces o la suspensión. A: es la definición de seguridad pasiva, que actúa cuando el choque ya ocurrió, no antes. C: es la seguridad paliativa (de clase), la atención después del siniestro, no la activa.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 66"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "MOV-036",
+    "version": 3,
+    "nucleo": "movilidad",
+    "tema": "movilidad.factores-y-tipos-de-seguridad",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Qué es la seguridad pasiva?",
+    "opciones": {
+      "A": "Lo mismo que la seguridad activa, con otro nombre.",
+      "B": "Los sistemas que evitan que ocurra el choque.",
+      "C": "Los sistemas que reducen los efectos de un choque ya ocurrido."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "La seguridad pasiva son los sistemas que minimizan los efectos de un choque que ya ocurrió.",
+      "explicacion": "C: correcta, la seguridad pasiva actúa cuando el choque ya ocurrió, reduciendo sus efectos, como el cinturón o el casco. A: activa y pasiva son conceptos distintos, con momentos de actuación distintos. B: evitar que ocurra el choque es la definición de seguridad activa, no pasiva.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "págs. 80–81"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "MOV-037",
+    "version": 4,
+    "nucleo": "movilidad",
+    "tema": "movilidad.factores-y-tipos-de-seguridad",
+    "tipo": "conocimiento",
+    "situacion": "Alguien dice que el casco es un elemento de seguridad activa porque \"evita que te pase algo\".",
+    "enunciado": "¿Es correcto?",
+    "opciones": {
+      "A": "No: el casco es pasivo, no evita el choque.",
+      "B": "Sí, es correcto, porque previene lesiones.",
+      "C": "Depende del tipo de casco."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "El casco no evita el choque: reduce sus efectos, por eso es un elemento de seguridad pasiva.",
+      "explicacion": "A: correcta, el casco reduce las lesiones cuando el choque ya ocurrió; no evita que el choque suceda, por eso es seguridad pasiva. B: confunde \"reducir lesiones\" con \"evitar el choque\"; son cosas distintas. C: el tipo de casco no cambia esta clasificación: actúa siempre después del impacto, nunca antes.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 92"
+        },
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 80"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "MOV-038",
+    "version": 2,
+    "nucleo": "movilidad",
+    "tema": "movilidad.factores-y-tipos-de-seguridad",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Cuál de estos elementos es de seguridad ACTIVA?",
+    "opciones": {
+      "A": "El cinturón de seguridad.",
+      "B": "Los frenos con ABS.",
+      "C": "El airbag."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "Los frenos con ABS son seguridad activa: ayudan a evitar el choque. El cinturón y el airbag son pasivos.",
+      "explicacion": "B: correcta, los frenos con ABS ayudan a evitar el choque, por eso son seguridad activa. A: el cinturón actúa después del choque, reduciendo lesiones; es pasivo, no activo. C: el airbag también actúa durante el choque para reducir el daño, por lo que es pasivo, no activo.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "págs. 66, 80–81"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "MOV-039",
+    "version": 2,
+    "nucleo": "movilidad",
+    "tema": "movilidad.factores-y-tipos-de-seguridad",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "⚠️ Según lo explicado en clase (no está en el manual de la ANSV), ¿qué tipo de seguridad actúa DESPUÉS del siniestro, atendiendo a las víctimas?",
+    "opciones": {
+      "A": "La seguridad activa.",
+      "B": "La seguridad pasiva.",
+      "C": "La seguridad paliativa."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "La seguridad paliativa (de clase) es la que actúa después del siniestro, atendiendo a las víctimas.",
+      "explicacion": "C: correcta, la seguridad paliativa (de clase) es la que atiende a las víctimas después del siniestro. A: la seguridad activa actúa antes, para evitar el choque, no después. B: la seguridad pasiva actúa durante el choque, reduciendo sus efectos, no en la atención posterior.",
+      "fuentes": [
+        {
+          "doc": "apuntes",
+          "ref": "Movilidad 2"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "apuntes",
+    "clase": "Movilidad 2",
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "MOV-040",
+    "version": 2,
+    "nucleo": "movilidad",
+    "tema": "movilidad.factores-y-tipos-de-seguridad",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "⚠️ De clase: ¿qué tipo de seguridad actúa ANTES de conducir, para prevenir el riesgo (como la revisión preoperacional)?",
+    "opciones": {
+      "A": "La seguridad preventiva.",
+      "B": "La seguridad activa.",
+      "C": "La seguridad pasiva."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "La seguridad preventiva (de clase) actúa antes de conducir, como la revisión preoperacional del vehículo.",
+      "explicacion": "A: correcta, la seguridad preventiva (de clase) se aplica antes de salir, como la revisión del vehículo. B: la seguridad activa actúa durante la conducción, para evitar el choque, no antes de salir. C: la seguridad pasiva actúa durante el choque mismo, no antes de conducir.",
+      "fuentes": [
+        {
+          "doc": "apuntes",
+          "ref": "Movilidad 2"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "apuntes",
+    "clase": "Movilidad 2",
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "MOV-041",
+    "version": 2,
+    "nucleo": "movilidad",
+    "tema": "movilidad.factores-y-tipos-de-seguridad",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "Según estudios citados por el manual, ¿qué tanto reduce la posibilidad de morir el uso conjunto del cinturón y el airbag?",
+    "opciones": {
+      "A": "20 %.",
+      "B": "68 %.",
+      "C": "100 %, es una garantía total."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "El cinturón y el airbag juntos reducen en un 68 % la posibilidad de morir; funcionan en conjunto, ninguno por sí solo es una garantía.",
+      "explicacion": "B: correcta, es la cifra que citan los estudios del manual para el uso conjunto de cinturón y airbag. A: 20 % subestima mucho la reducción real que reportan esos estudios. C: ningún sistema de seguridad da una garantía del 100 %; siempre queda algo de riesgo.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 81"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "MOV-042",
+    "version": 3,
+    "nucleo": "movilidad",
+    "tema": "movilidad.factores-y-tipos-de-seguridad",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Es lo mismo \"seguridad preventiva\" (de clase) que \"conducción preventiva\" (defensiva)?",
+    "opciones": {
+      "A": "Sí, son exactamente lo mismo.",
+      "B": "No existe diferencia alguna, son sinónimos oficiales.",
+      "C": "No: una es antes de salir; la otra, cómo se maneja."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "No hay que confundir la seguridad preventiva (de clase: revisar el vehículo antes de salir) con la conducción preventiva o defensiva (anticiparse a los errores de los demás mientras se maneja).",
+      "explicacion": "C: correcta, son dos ideas distintas: la seguridad preventiva es revisar el vehículo antes de salir; la conducción preventiva es cómo se maneja, anticipándose a los errores de los demás. A: tratarlas como lo mismo ignora que una ocurre antes de salir y la otra mientras se conduce. B: sí hay una diferencia real entre las dos, aunque compartan la palabra \"preventiva\".",
+      "fuentes": [
+        {
+          "doc": "apuntes",
+          "ref": "Movilidad 2 y 4"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "apuntes",
+    "clase": "Movilidad 2 y 4",
+    "destacada": true,
+    "moto": false,
+    "dificultad": 3
+  },
+  {
+    "id": "MOV-043",
+    "version": 3,
+    "nucleo": "movilidad",
+    "tema": "movilidad.movilidad-sostenible",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Qué busca la movilidad ambientalmente sostenible, según el Ministerio de Transporte?",
+    "opciones": {
+      "A": "Impedir que el tránsito dañe la calidad del aire.",
+      "B": "Que todos los vehículos sean eléctricos antes de 2030.",
+      "C": "Prohibir el uso de vehículos particulares en las ciudades."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "La movilidad ambientalmente sostenible busca impedir que el tránsito y el transporte dañen la calidad del aire, protegiendo la vida de las comunidades.",
+      "explicacion": "A: correcta, es la definición que da el Ministerio de Transporte sobre movilidad ambientalmente sostenible. B: la ley no fija una meta de vehículos 100 % eléctricos para 2030 en esta definición. C: la movilidad sostenible no busca prohibir los vehículos particulares, sino reducir su impacto.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 21"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "MOV-044",
+    "version": 2,
+    "nucleo": "movilidad",
+    "tema": "movilidad.movilidad-sostenible",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Cuál de estas es una estrategia de movilidad sostenible que menciona el manual?",
+    "opciones": {
+      "A": "Aumentar el número de carros particulares en circulación.",
+      "B": "El carro compartido (carpooling).",
+      "C": "Eliminar el transporte público."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "El carro compartido (carpooling) es una de las estrategias de movilidad sostenible: menos vehículos, menos combustible, menos contaminación.",
+      "explicacion": "B: correcta, el carro compartido es una de las estrategias de movilidad sostenible que cita el manual. A: aumentar los carros particulares en circulación contradice el objetivo de reducir la contaminación y la congestión. C: eliminar el transporte público iría en contra de la movilidad sostenible.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 21"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "MOV-045",
+    "version": 3,
+    "nucleo": "movilidad",
+    "tema": "movilidad.movilidad-sostenible",
+    "tipo": "conocimiento",
+    "situacion": "El manual pregunta si el futuro de la movilidad sostenible está en los vehículos particulares como la moto y el carro.",
+    "enunciado": "Según el propio manual, ¿cuál es la respuesta?",
+    "opciones": {
+      "A": "Sí, los vehículos particulares son el futuro de la movilidad sostenible.",
+      "B": "Es indiferente, da igual qué medio se use.",
+      "C": "No: promueve el transporte público, la bici y la caminata."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "El manual promueve el transporte público, la bicicleta y la caminata como el futuro de la movilidad sostenible, no el vehículo particular.",
+      "explicacion": "C: correcta, el manual promueve el transporte público, la bicicleta y la caminata como el futuro de la movilidad sostenible. A: los vehículos particulares, incluida la moto, no son la apuesta del manual para ese futuro. B: el manual sí tiene una posición clara; no le da igual qué medio se use.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "págs. 21–22"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "MOV-046",
+    "version": 3,
+    "nucleo": "movilidad",
+    "tema": "movilidad.movilidad-sostenible",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Por qué el manual insiste en que la movilidad sostenible también debe ser segura?",
+    "opciones": {
+      "A": "Porque promoverlas sin planificación puede causar lesiones.",
+      "B": "Porque la seguridad no tiene relación con la sostenibilidad.",
+      "C": "Porque solo los vehículos motorizados necesitan ser seguros."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "La movilidad sostenible no basta con reducir la contaminación: también debe proteger a quienes caminan o usan bicicleta.",
+      "explicacion": "A: correcta, promover la bicicleta o la caminata sin planificación ni educación puede generar lesiones y muertes, por eso debe ser también segura. B: la seguridad y la sostenibilidad están directamente relacionadas en el enfoque del manual. C: los peatones y ciclistas también necesitan seguridad, no solo los vehículos motorizados.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 21"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "MOV-047",
+    "version": 2,
+    "nucleo": "movilidad",
+    "tema": "movilidad.movilidad-sostenible",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Cuándo hace la moto su primera revisión técnico-mecánica y de gases?",
+    "opciones": {
+      "A": "Al momento de matricularla.",
+      "B": "A los 2 años de matriculada.",
+      "C": "A los 5 años de matriculada."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "La moto hace su primera revisión técnico-mecánica y de gases a los 2 años de matriculada.",
+      "explicacion": "B: correcta, es el plazo que fija el manual para la primera revisión técnico-mecánica y de gases de la moto. A: no se exige la revisión al momento de matricular la moto, sino después de un plazo. C: 5 años es el plazo de otro tipo de vehículo, no el de la moto.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 18"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "MOV-048",
+    "version": 2,
+    "nucleo": "movilidad",
+    "tema": "movilidad.movilidad-sostenible",
+    "tipo": "conocimiento",
+    "situacion": "A una moto con el certificado de revisión técnico-mecánica vigente la autoridad le detecta que emite más gases de lo permitido.",
+    "enunciado": "¿Qué puede pasar?",
+    "opciones": {
+      "A": "Nada, porque el certificado está vigente.",
+      "B": "Solo una advertencia verbal, sin consecuencias.",
+      "C": "Multa e inmovilización, aunque el certificado esté vigente."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "Si el vehículo emite gases por encima de lo permitido, hay multa e inmovilización, aunque el certificado de revisión técnico-mecánica esté vigente.",
+      "explicacion": "C: correcta, emitir más gases de lo permitido genera multa e inmovilización, sin importar que el certificado esté vigente. A: el certificado vigente no exime de la sanción si el vehículo incumple en la práctica. B: la ley no se limita a una advertencia verbal; hay consecuencias concretas.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 18"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "MOV-049",
+    "version": 3,
+    "nucleo": "movilidad",
+    "tema": "movilidad.movilidad-sostenible",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Cómo puede un motociclista aportar a la movilidad sostenible desde su propio manejo?",
+    "opciones": {
+      "A": "Con la conducción eficiente, ahorrando 10–15 % de combustible.",
+      "B": "Manejando siempre a la velocidad máxima permitida.",
+      "C": "Evitando por completo el mantenimiento de la moto."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "La conducción eficiente ahorra entre 10 % y 15 % de combustible y contamina menos; es un aporte directo a la movilidad sostenible.",
+      "explicacion": "A: correcta, la conducción eficiente puede ahorrar entre 10 % y 15 % de combustible y es un aporte directo a la movilidad sostenible. B: manejar siempre al límite máximo no ahorra combustible; suele gastar más. C: evitar el mantenimiento de la moto no ayuda a la movilidad sostenible; puede aumentar el consumo.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "págs. 28–29"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "MOV-050",
+    "version": 2,
+    "nucleo": "movilidad",
+    "tema": "movilidad.protocolo-pas",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿En qué orden se aplica el protocolo PAS ante un siniestro con heridos?",
+    "opciones": {
+      "A": "Socorrer, Avisar, Proteger.",
+      "B": "Proteger, Avisar, Socorrer.",
+      "C": "Avisar, Socorrer, Proteger."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "El protocolo PAS se aplica en este orden: Proteger, Avisar y Socorrer.",
+      "explicacion": "B: correcta, es el orden exacto del protocolo: Proteger, Avisar y Socorrer. A: invierte el orden, empezando por socorrer en vez de proteger primero. C: tampoco respeta el orden; avisar no va antes de proteger la escena.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 22"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "MOV-051",
+    "version": 3,
+    "nucleo": "movilidad",
+    "tema": "movilidad.protocolo-pas",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Por qué el primer paso es \"Proteger\" y no correr a ayudar a la víctima?",
+    "opciones": {
+      "A": "Porque la ley lo exige, sin ninguna razón práctica.",
+      "B": "Porque así se gana tiempo mientras llega la ambulancia.",
+      "C": "Para no sumar más víctimas, ni otro choque."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "Proteger va primero para no sumar más víctimas: ni otro choque, ni que atropellen a quien ayuda.",
+      "explicacion": "C: correcta, proteger primero evita que se sumen más víctimas, por otro choque o porque atropellen a quien ayuda. A: no es solo una exigencia legal sin razón; tiene una lógica de seguridad concreta. B: ganar tiempo no es la razón principal; lo esencial es evitar más víctimas.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 22"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "MOV-052",
+    "version": 2,
+    "nucleo": "movilidad",
+    "tema": "movilidad.protocolo-pas",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿A qué número se llama para avisar de un siniestro?",
+    "opciones": {
+      "A": "123 en las ciudades, y #767 en carretera.",
+      "B": "911 en todo el país.",
+      "C": "Solo se puede avisar a la Policía de Carreteras."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "En las ciudades se llama al 123 (NUSE); en carretera, al #767.",
+      "explicacion": "A: correcta, son los números que cita el manual para avisar un siniestro en Colombia. B: el 911 no es el número de emergencias que usa el manual para este caso en Colombia. C: también se puede avisar al 123 o al #767, no solo a la Policía de Carreteras.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 22"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "MOV-053",
+    "version": 3,
+    "nucleo": "movilidad",
+    "tema": "movilidad.protocolo-pas",
+    "tipo": "conocimiento",
+    "situacion": "Camilo llega primero a un siniestro y no sabe primeros auxilios.",
+    "enunciado": "¿Qué debe hacer en el paso de \"Socorrer\"?",
+    "opciones": {
+      "A": "Intentar cualquier maniobra de primeros auxilios que haya visto en internet.",
+      "B": "Ayudar según su capacidad; si no sabe, acompañar y esperar.",
+      "C": "No acercarse a la víctima bajo ninguna circunstancia."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "Socorrer es ayudar según la capacidad de cada uno, sin causar daño adicional; si no se sabe primeros auxilios, lo correcto es acompañar y esperar a los socorristas.",
+      "explicacion": "B: correcta, es la recomendación del manual: ayudar según la propia capacidad y, si no se sabe, acompañar a la víctima y esperar a los socorristas. A: intentar maniobras aprendidas en internet sin saber puede empeorar una lesión. C: abandonar a la víctima sin acercarse en absoluto tampoco cumple el protocolo.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 23"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "MOV-054",
+    "version": 3,
+    "nucleo": "movilidad",
+    "tema": "movilidad.protocolo-pas",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿El SOAT cubre a un peatón lesionado en un siniestro, aunque él haya tenido la culpa?",
+    "opciones": {
+      "A": "No, el SOAT solo cubre a quien no tuvo la culpa.",
+      "B": "No, el SOAT solo cubre a los ocupantes del vehículo.",
+      "C": "Sí, cubre a cualquier lesionado, sin importar la culpa."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "El SOAT cubre a todas las personas lesionadas en el siniestro, sin necesidad de determinar quién tuvo la culpa.",
+      "explicacion": "C: correcta, el SOAT cubre a todas las personas lesionadas en el siniestro, sin necesidad de determinar quién tuvo la culpa. A: el SOAT no excluye a quien tuvo la culpa; cubre a cualquier persona lesionada. B: el SOAT no se limita a los ocupantes del vehículo; también cubre a peatones y otros afectados.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 17"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "MOV-055",
+    "version": 3,
+    "nucleo": "movilidad",
+    "tema": "movilidad.protocolo-pas",
+    "tipo": "conocimiento",
+    "situacion": "Un hospital se niega a atender a un herido de un siniestro porque no tiene EPS ni dinero para pagar.",
+    "enunciado": "¿Es correcto que se niegue?",
+    "opciones": {
+      "A": "No: la urgencia se atiende siempre, sin importar el pago.",
+      "B": "Sí, si la persona no puede pagar, el hospital puede negarse.",
+      "C": "Depende de si el hospital es público o privado."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "La atención de urgencias es obligatoria para cualquier persona en Colombia, sin importar si puede pagar o si tiene EPS.",
+      "explicacion": "A: correcta, la atención de urgencias es obligatoria para cualquier persona, sin importar su capacidad de pago o afiliación a salud. B: no poder pagar no autoriza al hospital a negar la atención de urgencias. C: la obligación de atender urgencias aplica a hospitales públicos y privados por igual.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 23"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "MOV-056",
+    "version": 3,
+    "nucleo": "movilidad",
+    "tema": "movilidad.protocolo-pas",
+    "tipo": "conocimiento",
+    "situacion": "Dos carros chocan levemente, sin ningún herido, solo daños en la carrocería.",
+    "enunciado": "¿Qué deben hacer los conductores según la ley?",
+    "opciones": {
+      "A": "Esperar varias horas a que llegue un agente de tránsito antes de mover los vehículos.",
+      "B": "Recoger pruebas, retirar los vehículos e ir a un centro de conciliación.",
+      "C": "Aplicar el protocolo PAS completo, igual que si hubiera heridos."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "Cuando solo hay daños materiales, sin heridos, la ley pide recoger pruebas, retirar de inmediato los vehículos e ir a un centro de conciliación; no hace falta el informe del agente.",
+      "explicacion": "B: correcta, cuando solo hay daños materiales la ley pide recoger pruebas, retirar de inmediato los vehículos que estorben y acudir a un centro de conciliación. A: contradice la ley, que exige retirar de inmediato, no esperar horas. C: el protocolo PAS completo es para cuando hay heridos o muertos, no para un choque solo con daños materiales.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 143"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "MOV-057",
+    "version": 2,
+    "nucleo": "movilidad",
+    "tema": "movilidad.protocolo-pas",
+    "tipo": "conocimiento",
+    "situacion": "A Juliana se le vara la moto en una carretera y debe repararla ahí mismo, por emergencia.",
+    "enunciado": "¿A qué distancia debe poner las señales de peligro, adelante y atrás?",
+    "opciones": {
+      "A": "Entre 10 y 20 metros.",
+      "B": "Entre 200 y 300 metros.",
+      "C": "Entre 50 y 100 metros."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "Para reparar un vehículo varado en carretera, se ponen señales de peligro entre 50 y 100 metros adelante y atrás.",
+      "explicacion": "A: entre 10 y 20 metros es muy poca distancia para que otros conductores alcancen a reaccionar. B: entre 200 y 300 metros es mucho más de lo que exige la ley para este caso. C: correcta, entre 50 y 100 metros adelante y atrás es la distancia que exige la ley, y es justo el ejemplo que trae el manual de la ANSV.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 79"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "MOV-058",
+    "version": 2,
+    "nucleo": "movilidad",
+    "tema": "movilidad.conduccion-preventiva",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Qué es la conducción preventiva, también llamada defensiva?",
+    "opciones": {
+      "A": "Conducir atento y anticiparte a los posibles errores de otros actores viales, dejándote siempre una salida.",
+      "B": "Conducir siempre a la defensiva frente a otros conductores, respondiendo a cualquier provocación.",
+      "C": "Conducir lo más rápido posible para evitar quedarte atrás del tráfico."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "Conducir de forma preventiva o defensiva es estar atento y anticiparse a los posibles errores de otros, dejándose siempre una salida.",
+      "explicacion": "A: correcta, conducir de forma preventiva o defensiva es estar atento y anticiparse a los errores de los demás, dejándose siempre una salida. B: responder a cualquier provocación es lo opuesto a la conducción defensiva. C: ir lo más rápido posible para no quedarse atrás del tráfico aumenta el riesgo, en vez de prevenirlo.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 24"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "MOV-059",
+    "version": 3,
+    "nucleo": "movilidad",
+    "tema": "movilidad.conduccion-preventiva",
+    "tipo": "conocimiento",
+    "situacion": "Un conductor lo cierra bruscamente a Daniel en su moto. Daniel, furioso, lo persigue para \"darle su merecido\".",
+    "enunciado": "¿Es eso conducción defensiva?",
+    "opciones": {
+      "A": "Sí, defenderse de una provocación es parte de la conducción defensiva.",
+      "B": "No: una regla prohíbe agredir por provocación o venganza.",
+      "C": "Sí, siempre que no llegue a un choque."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "\"Defensiva\" no es defenderse peleando: una de las 12 reglas del manejo preventivo prohíbe agredir, por provocación o por venganza.",
+      "explicacion": "B: correcta, una de las 12 reglas del manejo preventivo prohíbe explícitamente agredir, por provocación o por venganza. A: perseguir a alguien para \"darle su merecido\" es justamente lo que esa regla prohíbe. C: que no llegue a un choque no vuelve segura la persecución; el riesgo ya está presente.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 27"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "MOV-060",
+    "version": 2,
+    "nucleo": "movilidad",
+    "tema": "movilidad.conduccion-preventiva",
+    "tipo": "conocimiento",
+    "situacion": "Camilo va en su moto a 50 km/h, detrás de un carro en el mismo carril.",
+    "enunciado": "¿Cuál es la distancia mínima de seguridad que debe dejar?",
+    "opciones": {
+      "A": "10 metros.",
+      "B": "30 metros.",
+      "C": "20 metros."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "Entre 30 y 60 km/h, la distancia mínima de seguridad es de 20 metros.",
+      "explicacion": "C: correcta, entre 30 y 60 km/h la distancia mínima de seguridad es de 20 metros. A: 10 metros es la distancia para velocidades de hasta 30 km/h, menor a la de este caso. B: 30 metros es la distancia a partir de 80 km/h, mayor a la que corresponde a 50 km/h.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 108"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "MOV-061",
+    "version": 3,
+    "nucleo": "movilidad",
+    "tema": "movilidad.conduccion-preventiva",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "Según el artículo 108, ¿cuál es la distancia mínima de seguridad a partir de 80 km/h?",
+    "opciones": {
+      "A": "30 metros (o la que indique la autoridad).",
+      "B": "10 metros, muy poco para esta velocidad.",
+      "C": "15 metros, aún insuficiente."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "De 80 km/h en adelante, la distancia mínima de seguridad es de 30 metros, o la que indique la autoridad.",
+      "explicacion": "A: correcta, de 80 km/h en adelante la distancia mínima es de 30 metros, o la que indique la autoridad. B: 10 metros es la distancia para velocidades bajas, no para 80 km/h o más. C: 15 metros tampoco corresponde a esta velocidad; es menor a la distancia mínima real.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 108"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "MOV-062",
+    "version": 3,
+    "nucleo": "movilidad",
+    "tema": "movilidad.conduccion-preventiva",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Cómo funciona la \"regla de los 3 segundos\" para la distancia de seguridad en moto?",
+    "opciones": {
+      "A": "Se cuenta hasta 3 segundos después de frenar.",
+      "B": "Contar \"1101, 1102, 1103\" desde una referencia fija.",
+      "C": "Se mide con un cronómetro la velocidad máxima permitida."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "La regla de los 3 segundos en moto: elegir una referencia fija, y si se llega a ella antes de terminar de contar \"1101, 1102, 1103\", se va muy cerca del vehículo de adelante.",
+      "explicacion": "B: correcta, es la técnica exacta: elegir una referencia fija y contar \"1101, 1102, 1103\" desde que el vehículo de adelante la pasa. A: la regla no se aplica contando después de frenar, sino mientras se circula. C: no se mide con un cronómetro la velocidad máxima; es una forma simple de estimar la distancia.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 96"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "MOV-063",
+    "version": 2,
+    "nucleo": "movilidad",
+    "tema": "movilidad.conduccion-preventiva",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Qué relación hay entre el tamaño de un vehículo y sus puntos ciegos?",
+    "opciones": {
+      "A": "Los puntos ciegos son iguales en todos los vehículos, sin importar el tamaño.",
+      "B": "Los vehículos pequeños, como la moto, tienen los puntos ciegos más grandes.",
+      "C": "Los puntos ciegos son más grandes cuanto más grande es el vehículo, como un bus o un camión."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "Los puntos ciegos son más grandes cuanto más grande es el vehículo.",
+      "explicacion": "C: correcta, los puntos ciegos crecen con el tamaño del vehículo, como en un bus o un camión. A: los puntos ciegos no son iguales en todos los vehículos; dependen del tamaño y del diseño. B: es lo contrario: los vehículos pequeños, como la moto, tienen puntos ciegos más chicos que uno grande.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 108"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "MOV-064",
+    "version": 3,
+    "nucleo": "movilidad",
+    "tema": "movilidad.conduccion-preventiva",
+    "tipo": "conocimiento",
+    "situacion": "Mateo en su moto viaja pegado al costado de un camión grande, donde los conductores que vienen de frente no pueden verlo.",
+    "enunciado": "¿Qué debería hacer?",
+    "opciones": {
+      "A": "No quedarse ahí: la ley prohíbe ocultarse de los que vienen de frente.",
+      "B": "Seguir así, porque viajar cerca de un vehículo grande siempre es más seguro.",
+      "C": "Tocar el pito constantemente para que lo vean."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "Los motociclistas no deben viajar en una posición que los oculte de los conductores que vienen de frente.",
+      "explicacion": "A: correcta, la ley prohíbe a los motociclistas viajar en un lugar que los oculte de la vista de quienes vienen de frente. B: viajar oculto junto a un vehículo grande no es más seguro; aumenta el riesgo de no ser visto a tiempo. C: pitar constantemente no reemplaza la obligación de ubicarse en un lugar visible.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 94"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "MOV-065",
+    "version": 3,
+    "nucleo": "movilidad",
+    "tema": "movilidad.conduccion-preventiva",
+    "tipo": "conocimiento",
+    "situacion": "Valentina tiene la vía con prelación en una intersección, pero un carro del otro lado no parece ir a detenerse.",
+    "enunciado": "Según las reglas del manejo preventivo, ¿qué debe hacer Valentina?",
+    "opciones": {
+      "A": "Seguir de frente con confianza, porque tiene la prelación legal.",
+      "B": "Observar a los demás y no suponer que le darán el paso.",
+      "C": "Acelerar para pasar antes de que el otro carro avance."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "Aunque se tenga derecho de paso, no hay que suponer que los demás lo van a respetar.",
+      "explicacion": "B: correcta, aunque se tenga la prelación legal, el manejo preventivo pide observar a los demás y no suponer que van a respetar el paso. A: confiar ciegamente en el derecho legal de paso ignora que el otro conductor puede no detenerse. C: acelerar para ganarle al otro vehículo aumenta el riesgo en vez de prevenirlo.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 27"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "MOV-066",
+    "version": 3,
+    "nucleo": "movilidad",
+    "tema": "movilidad.conduccion-preventiva",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "Una de las 12 reglas del manejo preventivo dice que hay que desconfiar de todo lo que haya en el camino y tener siempre...",
+    "opciones": {
+      "A": "Un copiloto atento.",
+      "B": "El tanque lleno de combustible.",
+      "C": "Una vía de escape."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "Una de las 12 reglas pide desconfiar de todo lo que haya en el camino y tener siempre una vía de escape.",
+      "explicacion": "C: correcta, una de las 12 reglas pide tener siempre una vía de escape ante cualquier imprevisto. A: un copiloto atento no es parte de esta regla específica del manejo preventivo. B: el tanque lleno de combustible tampoco es lo que pide esta regla sobre desconfiar del camino.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 27"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "MOV-067",
+    "version": 3,
+    "nucleo": "movilidad",
+    "tema": "movilidad.conduccion-preventiva",
+    "tipo": "conocimiento",
+    "situacion": "De noche, Andrés ve que se acerca un vehículo en sentido contrario, a unos 100 metros.",
+    "enunciado": "¿Puede usar las luces altas de su moto?",
+    "opciones": {
+      "A": "No: nunca a 150 metros o menos de frente.",
+      "B": "Sí, las luces altas se pueden usar siempre que no haya niebla.",
+      "C": "Sí, mientras el otro conductor no le reclame con el pito."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "Las luces altas nunca se usan a 150 metros o menos de un vehículo que viene de frente.",
+      "explicacion": "A: correcta, las luces altas nunca se usan a 150 metros o menos de un vehículo que viene de frente. B: la ausencia de niebla no habilita a usar las luces altas si el otro vehículo está dentro de esa distancia. C: que el otro conductor no reclame con el pito no cambia la regla sobre la distancia mínima.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 25"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "MOV-068",
+    "version": 3,
+    "nucleo": "movilidad",
+    "tema": "movilidad.conduccion-preventiva",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "Con niebla, ¿qué luces se deben usar?",
+    "opciones": {
+      "A": "Las luces altas, porque iluminan más lejos.",
+      "B": "Las medias, nunca las altas: rebotan como espejo.",
+      "C": "Ninguna luz, para no encandilar a los demás."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "Con niebla se usan las luces medias (y exploradoras si se tienen); las altas rebotan y reducen la visibilidad.",
+      "explicacion": "B: correcta, con niebla se usan las luces medias (y las exploradoras si se tienen); las altas rebotan como un espejo y reducen la visibilidad. A: las luces altas no iluminan mejor en niebla; al rebotar, empeoran la visibilidad. C: no usar ninguna luz es más peligroso, porque impide que otros conductores vean el vehículo.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 26"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "MOV-069",
+    "version": 3,
+    "nucleo": "movilidad",
+    "tema": "movilidad.conduccion-preventiva",
+    "tipo": "conocimiento",
+    "situacion": "A Laura le aparece un hueco en la vía mientras maneja su moto.",
+    "enunciado": "Según el manual, ¿hacia dónde debe mirar?",
+    "opciones": {
+      "A": "Fijamente al obstáculo, para no perderlo de vista.",
+      "B": "Hacia atrás, para ver si alguien viene.",
+      "C": "Hacia la escapatoria, porque la moto va donde se mira."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "Ante un obstáculo, hay que mirar hacia la escapatoria, no hacia el obstáculo mismo, porque la moto tiende a ir hacia donde mira el conductor.",
+      "explicacion": "C: correcta, hay que mirar hacia la escapatoria, porque la moto tiende a ir hacia donde mira el motociclista. A: mirar fijamente el obstáculo aumenta el riesgo de terminar chocando contra él. B: mirar hacia atrás no ayuda a esquivar el obstáculo que está adelante.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 100"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "MOV-070",
+    "version": 2,
+    "nucleo": "movilidad",
+    "tema": "movilidad.conduccion-eficiente",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Cuánto combustible se puede ahorrar con la conducción eficiente, según el manual?",
+    "opciones": {
+      "A": "Entre un 10 % y un 15 %.",
+      "B": "Entre un 50 % y un 60 %.",
+      "C": "No hay un ahorro medible."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "La conducción eficiente puede ahorrar entre un 10 % y un 15 % de combustible.",
+      "explicacion": "A: correcta, es el rango de ahorro de combustible que cita el manual para la conducción eficiente. B: 50 % a 60 % exagera mucho el ahorro real que reporta el manual. C: el manual sí reporta un ahorro medible, no dice que no exista ninguno.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "págs. 28–29"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "MOV-071",
+    "version": 3,
+    "nucleo": "movilidad",
+    "tema": "movilidad.conduccion-eficiente",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Qué quiere decir el manual con \"use pie de pluma, no de plomo\"?",
+    "opciones": {
+      "A": "Que hay que frenar con fuerza para ahorrar combustible.",
+      "B": "Acelerar suave, no a fondo; a fondo gasta más.",
+      "C": "Que el peso del conductor no afecta el consumo."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "\"Pie de pluma, no de plomo\" significa acelerar suave, no a fondo.",
+      "explicacion": "B: correcta, \"pie de pluma, no de plomo\" significa acelerar de forma suave, porque las aceleraciones brutales gastan mucho más combustible. A: frenar con fuerza no ahorra combustible; de hecho, desperdicia la energía ya usada para acelerar. C: el peso del conductor sí puede influir algo en el consumo, aunque no sea el punto central de esta frase.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 31"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "MOV-072",
+    "version": 3,
+    "nucleo": "movilidad",
+    "tema": "movilidad.conduccion-eficiente",
+    "tipo": "conocimiento",
+    "situacion": "Daniel ve de lejos un semáforo en rojo y decide pasar a neutro y dejar que la moto ruede sola hasta detenerse.",
+    "enunciado": "¿Es esa la técnica más eficiente, según el manual?",
+    "opciones": {
+      "A": "Sí, ir en neutro siempre ahorra más combustible.",
+      "B": "Es indiferente, da igual ir en neutro o con el cambio puesto.",
+      "C": "No: reducir con el cambio puesto frena mejor y ahorra más."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "Frenar con el cambio puesto corta la inyección de combustible y frena mejor que ir en neutro.",
+      "explicacion": "C: correcta, reducir con el cambio puesto corta la inyección de combustible y frena mejor que ir en neutro. A: ir en neutro no siempre ahorra más combustible; de hecho, pierde el frenado por motor. B: no es indiferente: hay una diferencia real de eficiencia entre ir en neutro o con el cambio puesto.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 32"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "MOV-073",
+    "version": 3,
+    "nucleo": "movilidad",
+    "tema": "movilidad.conduccion-eficiente",
+    "tipo": "conocimiento",
+    "situacion": "Esteban se detiene en un semáforo en rojo, que normalmente dura menos de un minuto.",
+    "enunciado": "¿Debería apagar el motor mientras espera?",
+    "opciones": {
+      "A": "No: el rojo dura poco; apagar solo si pasa de un minuto.",
+      "B": "Sí, siempre que se detenga el motor se ahorra combustible, sin excepción.",
+      "C": "Solo si llueve."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "Solo conviene apagar el motor en paradas de más de un minuto; el semáforo en rojo suele durar menos.",
+      "explicacion": "A: correcta, la recomendación es apagar el motor solo en paradas de más de un minuto, y un semáforo en rojo suele durar menos. B: no siempre conviene apagar el motor; en paradas muy cortas puede gastar más volver a encenderlo. C: la lluvia no es el criterio que determina si conviene apagar el motor.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 32"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "MOV-074",
+    "version": 3,
+    "nucleo": "movilidad",
+    "tema": "movilidad.conduccion-eficiente",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "¿Qué efecto tiene una llanta con menos presión de la recomendada sobre el consumo de combustible?",
+    "opciones": {
+      "A": "Ningún efecto, la presión de las llantas no afecta el consumo.",
+      "B": "Lo sube: baja presión exige más esfuerzo del motor.",
+      "C": "Lo reduce, porque hay menos resistencia al rodar."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "Una llanta con menos presión de la recomendada exige más esfuerzo del motor y sube el consumo de combustible.",
+      "explicacion": "B: correcta, unas 5 PSI por debajo de lo indicado pueden subir el consumo hasta un 3 %, porque exige más esfuerzo del motor. A: la presión de las llantas sí afecta el consumo; no es indiferente. C: una llanta con menos presión no reduce la resistencia al rodar; al contrario, la aumenta.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 30"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "MOV-075",
+    "version": 3,
+    "nucleo": "movilidad",
+    "tema": "movilidad.conduccion-eficiente",
+    "tipo": "conocimiento",
+    "situacion": "Felipe va a adelantar a un camión y duda entre acelerar fuerte para pasar rápido (gastando más gasolina) o esperar más espacio.",
+    "enunciado": "Según el manual, ¿qué debe primar en ese momento?",
+    "opciones": {
+      "A": "El ahorro de combustible, siempre.",
+      "B": "Ninguno de los dos, debe guiarse solo por lo que hagan los demás.",
+      "C": "La seguridad va antes que el ahorro."
+    },
+    "correcta": "C",
+    "fundamento": {
+      "regla": "Al adelantar o en una emergencia, la seguridad siempre está por encima del ahorro de combustible.",
+      "explicacion": "C: correcta, al adelantar o en una emergencia, la seguridad va antes que el ahorro de combustible. A: el ahorro de combustible no debe primar siempre, sobre todo cuando está en juego la seguridad de una maniobra. B: no se trata de guiarse solo por lo que hagan los demás; hay un criterio claro: la seguridad primero.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 32"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": true,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "MOV-076",
+    "version": 2,
+    "nucleo": "movilidad",
+    "tema": "movilidad.conduccion-eficiente",
+    "tipo": "conocimiento",
+    "situacion": null,
+    "enunciado": "Según el manual, ¿qué relación tiene la conducción eficiente con el estrés al conducir?",
+    "opciones": {
+      "A": "Disminuye el estrés, lo que a su vez da mayor seguridad.",
+      "B": "Aumenta el estrés, porque exige más concentración.",
+      "C": "No tiene ninguna relación con el estrés."
+    },
+    "correcta": "A",
+    "fundamento": {
+      "regla": "La conducción eficiente disminuye el estrés, lo que a su vez aumenta la seguridad.",
+      "explicacion": "A: correcta, la conducción eficiente disminuye el estrés, lo que a su vez aumenta la seguridad. B: la conducción eficiente no aumenta el estrés; busca un manejo más suave y menos tenso. C: el manual sí señala una relación directa entre la conducción eficiente y el nivel de estrés.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 28"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  }
+]

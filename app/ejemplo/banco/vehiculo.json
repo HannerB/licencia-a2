@@ -1,0 +1,54 @@
+[
+  {
+    "id": "EJ-VEH-001",
+    "version": 1,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-frenos-abs-cbs",
+    "tipo": "conocimiento",
+    "situacion": "La moto de Hanner tiene sistema ABS en las dos ruedas.",
+    "enunciado": "¿Qué hace el ABS cuando frena fuerte en el pavimento mojado?",
+    "opciones": {
+      "A": "Bloquea las ruedas para detener la moto más rápido.",
+      "B": "Evita que las ruedas se bloqueen, para que la moto no pierda el equilibrio.",
+      "C": "Aumenta automáticamente la velocidad de la moto."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "El ABS modula la presión de frenado para que la rueda no se bloquee y la moto no derrape.",
+      "explicacion": "A: es justo lo opuesto; una rueda bloqueada es lo que causa la caída. B: correcto, esa es la función del ABS. C: el ABS no acelera la moto, solo actúa al frenar.",
+      "fuentes": [{ "doc": "manual-ansv", "ref": "pág. 94" }]
+    },
+    "imagen": { "id": "ejemplo-diagrama-abs-cbs", "alt": "Diagrama comparando el frenado con ABS y sin ABS en una moto" },
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "EJ-VEH-002",
+    "version": 1,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.revision-preoperacional",
+    "tipo": "conocimiento",
+    "situacion": "Antes de salir en la moto, Hanner revisa niveles, frenos, cadena, llantas y luces.",
+    "enunciado": "¿Cómo se llama esta revisión?",
+    "opciones": {
+      "A": "Revisión técnico-mecánica.",
+      "B": "Revisión preoperacional.",
+      "C": "Mantenimiento preventivo del taller."
+    },
+    "correcta": "B",
+    "fundamento": {
+      "regla": "La revisión preoperacional es la que hace el propio conductor antes de cada salida, no la que hace un técnico.",
+      "explicacion": "A: la técnico-mecánica es periódica y la hace un CDA autorizado, no el conductor cada vez que sale. B: correcto, es el chequeo rápido antes de rodar. C: el mantenimiento de taller es más profundo y no se hace antes de cada salida.",
+      "fuentes": [{ "doc": "manual-ansv", "ref": "pág. 65" }]
+    },
+    "imagen": null,
+    "origen": "apuntes",
+    "clase": "Taller 2",
+    "destacada": false,
+    "moto": true,
+    "dificultad": 1
+  }
+]
