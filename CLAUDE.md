@@ -1,6 +1,6 @@
 # LICENCIA
 
-Raíz del proyecto: `C:\xampp\htdocs\PROYECTOS\LICENCIA`. Repositorio público: `HannerB/licencia-a2` (antes PLATAFORMA-VIVU-LARAVEL; el código viejo está en la rama `vivu-laravel`).
+Raíz del proyecto: `C:\xampp\htdocs\PROYECTOS\LICENCIA`. Repositorio público: `HannerB/licencia-a2` (antes PLATAFORMA-VIVU-LARAVEL). Una sola rama, `master`, con historia lineal: los commits de VIVU siguen en el historial, hasta `ecc3240` (tag `vivu-laravel-final`), y el simulador va encima. No crear ramas extra ni reescribir la historia.
 
 Datos locales que no se publican (clave de API, acceso al VPS): @CLAUDE.local.md
 

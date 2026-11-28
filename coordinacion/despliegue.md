@@ -6,7 +6,7 @@ Decidido con Hanner el 28/11/2026. **En línea desde el 28/11/2026.** El simulad
 
 | Tema | Decisión |
 | --- | --- |
-| Repositorio | Se reutiliza `HannerB/PLATAFORMA-VIVU-LARAVEL`, que es **público**, renombrado a `licencia-a2`. El código Laravel viejo queda en la rama `vivu-laravel` y en el tag `vivu-laravel-final`. El sitio vivu.hanner.dev no depende de este repo. |
+| Repositorio | Se reutiliza `HannerB/PLATAFORMA-VIVU-LARAVEL`, que es **público**, renombrado a `licencia-a2`. Una sola rama, `master`, con historia lineal: los commits de VIVU siguen en el historial (tag `vivu-laravel-final`) y el simulador va encima, así se conserva la actividad. El sitio vivu.hanner.dev no depende de este repo. |
 | Qué no se publica | `CLAUDE.local.md` (datos del PC y de la clave de API), `.env`, la base de datos y `app/dist/`. Ver `.gitignore`. |
 | Dirección | https://licencia.hanner.dev. DNS en Cloudflare: registro **A** `licencia` → `158.247.123.201`, **solo DNS** (nube gris), como vane y toxicgrip. |
 | Acceso | **Usuario y contraseña**: cada persona tiene su cuenta y su progreso. Para registrarse hace falta un **código de invitación**, que lo da Hanner y vive en el `.env` del VPS, nunca en el repo. |

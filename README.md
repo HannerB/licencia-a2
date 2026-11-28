@@ -50,4 +50,4 @@ bash deploy/publicar.sh
 
 ## Historial
 
-Este repositorio antes era `PLATAFORMA-VIVU-LARAVEL`. Ese código está en la rama `vivu-laravel` y en el tag `vivu-laravel-final`.
+Este repositorio antes era `PLATAFORMA-VIVU-LARAVEL`. Sus commits siguen en el historial de `master`, hasta el tag `vivu-laravel-final`, y el simulador continúa encima con historia lineal.
