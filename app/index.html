@@ -286,6 +286,396 @@
   }
   .atajo-teclado { display: none; margin-left: 6px; font-family: 'IBM Plex Mono', monospace; font-size: 0.72rem; color: var(--ink-soft); border: 1px solid var(--border); border-radius: 4px; padding: 1px 5px; }
 </style>
+<style>
+  /* ---------- Fase 2 (28/11/2026) ----------
+     El bloque de arriba es el diseño del celular y no se toca. Aquí solo van:
+     1. Clases nuevas del ejercicio de ordenar (.ord-*) y .solo-lector, que no
+        existen en ninguna pantalla anterior.
+     2. El diseño de escritorio, todo dentro de @media (min-width: 1024px). */
+
+  .solo-lector { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+  .badge.ord-badge { background: var(--surface-2); color: var(--accent-strong); border: 1px solid var(--accent); }
+  .ord { margin: 2px 0 12px; }
+  .ord-extremo { display: flex; align-items: center; gap: 6px; padding: 0 2px 8px; font-family: 'Big Shoulders Text', 'Arial Narrow', sans-serif; font-weight: 700; font-size: 0.8rem; letter-spacing: 0.5px; text-transform: uppercase; color: var(--ink-soft); }
+  .ord-extremo.abajo { padding: 8px 2px 0; }
+  .ord-extremo svg { width: 14px; height: 14px; flex: 0 0 auto; }
+  .ord-puestos { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+  .ord-puesto { display: flex; align-items: stretch; gap: 8px; min-height: 52px; }
+  .ord-num { flex: 0 0 22px; display: flex; align-items: center; justify-content: center; font-family: 'IBM Plex Mono', monospace; font-weight: 600; font-size: 0.85rem; color: var(--ink-soft); }
+  .ord-hueco { flex: 1 1 auto; display: flex; align-items: center; padding: 10px 12px; border: 1.5px dashed var(--border); border-radius: 12px; color: var(--ink-soft); font-size: 0.82rem; }
+  .ord-ficha {
+    flex: 1 1 auto; min-width: 0; width: 100%; appearance: none; display: flex; align-items: center; gap: 10px; text-align: left;
+    background: var(--surface-2); border: 1.5px solid var(--border); border-radius: 12px; padding: 10px 12px;
+    font-family: 'IBM Plex Sans', sans-serif; font-size: 0.92rem; line-height: 1.35; color: var(--ink);
+    cursor: pointer; touch-action: manipulation; -webkit-user-select: none; user-select: none;
+  }
+  .ord-ficha:active { transform: scale(0.99); }
+  .ord-ficha[disabled] { cursor: default; transform: none; }
+  .ord-puesto .ord-ficha { background: var(--accent-bg); border-color: var(--accent); }
+  .ord-cuerpo { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+  .ord-va { font-size: 0.76rem; font-weight: 600; color: var(--bad); }
+  .ord-marca { flex: 0 0 auto; display: flex; }
+  .ord-marca svg { width: 18px; height: 18px; }
+  .ord-puesto.ord-ok .ord-ficha { background: var(--good-bg); border-color: var(--good); }
+  .ord-puesto.ord-ok .ord-marca, .ord-puesto.ord-ok .ord-num { color: var(--good); }
+  .ord-puesto.ord-mal .ord-ficha { background: var(--bad-bg); border-color: var(--bad); }
+  .ord-puesto.ord-mal .ord-marca, .ord-puesto.ord-mal .ord-num { color: var(--bad); }
+  .ord-mover { flex: 0 0 40px; display: flex; flex-direction: column; gap: 4px; }
+  .ord-mover button { flex: 1 1 0; appearance: none; border: 1px solid var(--border); background: var(--surface); border-radius: 9px; color: var(--ink-soft); display: flex; align-items: center; justify-content: center; padding: 0; cursor: pointer; touch-action: manipulation; }
+  .ord-mover button svg { width: 16px; height: 16px; }
+  .ord-mover button[disabled] { opacity: 0.35; cursor: default; }
+  .ord-banco-tit { margin: 16px 0 8px; font-size: 0.8rem; font-weight: 600; color: var(--ink-soft); }
+  .ord-banco { display: flex; flex-direction: column; gap: 6px; }
+  .ord-banco .ord-ficha { background: var(--surface); }
+  .ord-banco-vacio { padding: 12px; border-radius: 12px; background: var(--surface-2); color: var(--ink-soft); font-size: 0.85rem; text-align: center; }
+  .ord-agarre { display: none; }
+  .ord-correcto-tit { font-family: 'Big Shoulders Text', 'Arial Narrow', sans-serif; font-weight: 700; font-size: 0.95rem; margin: 4px 0 8px; }
+  .ord-correcto { list-style: none; margin: 0 0 12px; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+  .ord-correcto li { display: flex; gap: 10px; align-items: flex-start; line-height: 1.45; }
+  .ord-correcto .ord-num { flex: 0 0 24px; height: 24px; border-radius: 7px; background: var(--surface-2); border: 1px solid var(--border); font-size: 0.78rem; }
+  .ord-correcto li.ord-mal .ord-num { background: var(--bad-bg); border-color: var(--bad); color: var(--bad); }
+  .ord-correcto li.ord-ok .ord-num { background: var(--good-bg); border-color: var(--good); color: var(--good); }
+  .ord-correcto p { margin: 3px 0 0; font-size: 0.9rem; color: var(--ink-soft); }
+  @media (hover: hover) and (pointer: fine) {
+    .ord-ficha:not([disabled]):hover { border-color: var(--accent); }
+    .ord-mover button:not([disabled]):hover { border-color: var(--accent); color: var(--accent-strong); }
+  }
+
+  /* ---------- Escritorio ---------- */
+  @media (min-width: 1024px) {
+    html { font-size: 17px; }
+    ::selection { background: var(--accent-bg); color: var(--ink); }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .opcion:focus-visible, .btn:focus-visible, .chip:focus-visible { outline-offset: 3px; }
+
+    #raiz { display: block; }
+    #app { max-width: none; display: grid; grid-template-columns: 248px minmax(0, 1fr); grid-template-rows: minmax(0, 1fr); }
+    #topbar, #tabbar { display: none; }
+    #content { grid-column: 2; min-height: 0; padding: 36px 48px 80px; scrollbar-width: thin; scrollbar-color: var(--border) transparent; }
+    #content p, #content li { line-height: 1.6; }
+
+    kbd { display: inline-block; min-width: 1.6em; text-align: center; font-family: 'IBM Plex Mono', monospace; font-size: 0.72rem; font-weight: 600; line-height: 1.5; padding: 0 5px; border-radius: 5px; border: 1px solid var(--border); border-bottom-width: 2px; background: var(--surface); color: var(--ink-soft); }
+    .atajo-teclado { margin-left: 10px; border-color: currentColor; color: inherit; opacity: 0.7; }
+
+    /* Barra lateral */
+    #sidebar { grid-column: 1; grid-row: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; padding: 22px 14px 16px; background: var(--surface); border-right: 1px solid var(--border); }
+    .sb-marca { display: flex; align-items: center; gap: 11px; padding: 2px 10px 26px; }
+    .sb-logo { width: 38px; height: 38px; flex: 0 0 auto; }
+    .sb-nombre { font-family: 'Big Shoulders Text', 'Arial Narrow', sans-serif; font-weight: 800; font-size: 1.5rem; line-height: 1; letter-spacing: 0.3px; }
+    .sb-sub { font-size: 0.72rem; color: var(--ink-soft); margin-top: 4px; }
+    .sb-nav { display: flex; flex-direction: column; gap: 2px; }
+    .sb-item { appearance: none; border: 0; background: none; width: 100%; display: flex; align-items: center; gap: 12px; padding: 10px 12px; border-radius: 10px; font-family: 'IBM Plex Sans', sans-serif; font-weight: 600; font-size: 0.94rem; color: var(--ink-soft); text-align: left; cursor: pointer; transition: background-color 120ms, color 120ms; }
+    .sb-item svg { width: 20px; height: 20px; flex: 0 0 auto; }
+    .sb-item:hover { background: var(--surface-2); color: var(--ink); }
+    .sb-item.activo { background: var(--accent-bg); color: var(--accent-strong); }
+    .sb-reloj { margin-left: auto; font-size: 0.76rem; padding: 1px 8px; border-radius: 999px; background: var(--surface); border: 1px solid var(--accent); color: var(--accent-strong); }
+    .sb-reloj.urgente { border-color: var(--bad); color: var(--bad); }
+    .sb-pie { margin-top: auto; padding-top: 14px; border-top: 1px solid var(--border); display: flex; flex-direction: column; gap: 2px; }
+    .sb-usuario { display: flex; align-items: center; gap: 10px; padding: 4px 10px 10px; min-width: 0; }
+    .sb-avatar { width: 30px; height: 30px; flex: 0 0 auto; border-radius: 50%; display: grid; place-items: center; background: var(--accent-bg); color: var(--accent-strong); font-family: 'Big Shoulders Text', sans-serif; font-weight: 800; font-size: 1rem; text-transform: uppercase; }
+    .sb-usuario-nombre { font-weight: 600; font-size: 0.9rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .sb-enlace { appearance: none; border: 0; background: none; display: flex; align-items: center; gap: 10px; width: 100%; padding: 8px 10px; border-radius: 8px; font-family: 'IBM Plex Sans', sans-serif; font-size: 0.84rem; color: var(--ink-soft); text-align: left; cursor: pointer; }
+    .sb-enlace svg { width: 17px; height: 17px; flex: 0 0 auto; }
+    .sb-enlace kbd { margin-left: auto; }
+    .sb-enlace:hover { background: var(--surface-2); color: var(--ink); }
+
+    /* Página y piezas comunes */
+    .d-pagina { max-width: 1240px; margin: 0 auto; }
+    .d-cab { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; margin-bottom: 28px; }
+    .d-cab h1 { font-size: 2.35rem; line-height: 1.02; letter-spacing: 0.2px; }
+    .d-cab p { margin: 8px 0 0; color: var(--ink-soft); max-width: 64ch; }
+    .d-cab-acciones { display: flex; gap: 8px; flex: 0 0 auto; }
+    .d-cab-acciones .chip { margin: 0; }
+    .d-cab-acciones .btn { width: auto; white-space: nowrap; }
+    .d-bloque { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 22px 24px; }
+    .d-bloque > h3:first-child, .d-bloque-cab h3 { margin-top: 0; }
+    .d-bloque-cab { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 4px; }
+    .d-bloque-cab .btn.fantasma { padding: 0; font-size: 0.85rem; }
+    .d-nota { font-size: 0.84rem; color: var(--ink-soft); margin: 0 0 14px; }
+    .d-medidor { position: relative; display: block; height: 6px; border-radius: 999px; background: var(--surface-2); box-shadow: inset 0 0 0 1px var(--border); overflow: hidden; }
+    .d-medidor > span { position: absolute; left: 0; top: 0; bottom: 0; background: var(--accent); border-radius: inherit; }
+    .d-medidor.grande { height: 10px; overflow: visible; }
+    .d-medidor.grande.ok > span { background: var(--good); }
+    .d-medidor.grande.no > span { background: var(--bad); }
+    .d-medidor.grande > i { position: absolute; top: -4px; bottom: -4px; width: 2px; margin-left: -1px; background: var(--ink); border-radius: 1px; }
+    .d-acciones { display: flex; justify-content: flex-end; gap: 10px; margin-top: 4px; }
+    .d-acciones .btn, .d-panel .btn.primario, .d-cta-acciones .btn { width: auto; min-width: 170px; }
+    .d-tabla { width: 100%; min-width: 0; border-collapse: collapse; font-size: 0.88rem; }
+    .d-tabla th { position: static; background: none; border-bottom: 1px solid var(--border); padding: 8px 10px; font-size: 0.68rem; }
+    .d-tabla td { padding: 10px; border-bottom: 1px solid var(--border); vertical-align: middle; }
+    .d-tabla tr:last-child td { border-bottom: none; }
+    .d-tabla .num { text-align: right; font-family: 'IBM Plex Mono', monospace; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .d-tabla .num.mal { color: var(--bad); font-weight: 600; }
+    .d-tabla tfoot td { border-top: 1px solid var(--border); font-weight: 600; }
+    .d-vacio-txt { color: var(--ink-soft); margin: 0; }
+    .d-angosta { max-width: 760px; }
+    .chip { transition: border-color 120ms, background-color 120ms; }
+    .badge.d-marcada-badge { background: var(--surface-2); color: var(--ink); border: 1px solid var(--border); }
+    .badge svg { width: 12px; height: 12px; }
+
+    /* Inicio */
+    .d-inicio { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(320px, 1fr); gap: 20px; align-items: start; }
+    .d-col { display: flex; flex-direction: column; gap: 20px; min-width: 0; }
+    .d-cta { position: relative; overflow: hidden; padding: 30px 30px 40px; border-color: var(--accent); }
+    .d-cta::after { content: ''; position: absolute; left: 30px; right: 30px; bottom: 16px; height: 4px; border-radius: 2px; background: repeating-linear-gradient(90deg, var(--accent) 0 34px, transparent 34px 58px); opacity: 0.9; }
+    .d-cta h2 { font-size: 2rem; line-height: 1.05; margin-bottom: 10px; }
+    .d-cta p { max-width: 54ch; color: var(--ink-soft); margin-bottom: 22px; }
+    .d-cta-acciones { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+    .d-btn-grande { font-size: 1.02rem; padding: 15px 28px; }
+    .d-cta-nota { font-size: 0.84rem; color: var(--ink-soft); }
+    .d-avance { display: flex; flex-direction: column; }
+    .d-avance-fila { appearance: none; border: 0; background: none; font: inherit; color: var(--ink); text-align: left; cursor: pointer; display: grid; grid-template-columns: 120px minmax(0, 1fr) 84px 52px; align-items: center; gap: 14px; padding: 11px 8px; margin: 0 -8px; border-radius: 10px; }
+    .d-avance-fila:hover { background: var(--surface-2); }
+    .d-avance-nombre { font-weight: 600; }
+    .d-avance-num { font-size: 0.82rem; color: var(--ink-soft); text-align: right; }
+    .d-avance-pct { font-size: 0.86rem; text-align: right; font-weight: 600; }
+    .d-ult-cab { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 6px 0 16px; }
+    .d-ult-cab .resultado-badge { font-size: 1.05rem; padding: 4px 14px; }
+    .d-fecha { font-size: 0.82rem; color: var(--ink-soft); }
+    .d-umbral { margin-bottom: 14px; }
+    .d-umbral .fila { margin-bottom: 7px; font-size: 0.92rem; }
+    .d-umbral-nota { font-size: 0.75rem; color: var(--ink-soft); margin-top: 7px; }
+    .d-historial { display: flex; align-items: center; gap: 4px; margin-top: 4px; font-size: 0.75rem; color: var(--ink-soft); }
+    .d-historial span.d-hist { width: 12px; height: 12px; border-radius: 3px; background: var(--bad); }
+    .d-historial span.d-hist.ok { background: var(--good); }
+    .d-historial .d-historial-etq { margin-right: 6px; }
+    .d-repaso-nucleos { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 16px; }
+    .d-repaso-nucleos span { font-size: 0.8rem; padding: 3px 10px; border-radius: 999px; background: var(--bad-bg); color: var(--bad); font-weight: 600; }
+    .d-lista-fichas { display: flex; flex-direction: column; margin: 4px -8px 0; }
+    .d-ficha-fila { appearance: none; border: 0; background: none; font: inherit; color: var(--ink); text-align: left; cursor: pointer; display: flex; align-items: center; gap: 10px; padding: 9px 8px; border-radius: 9px; }
+    .d-ficha-fila:hover { background: var(--surface-2); }
+    .d-ficha-fila .tit { flex: 1 1 auto; font-weight: 600; font-size: 0.92rem; }
+    .d-ficha-fila .meta { font-size: 0.76rem; color: var(--ink-soft); white-space: nowrap; }
+    .d-ficha-fila svg { width: 18px; height: 18px; flex: 0 0 auto; color: var(--good); }
+    .d-punto { width: 18px; height: 18px; flex: 0 0 auto; border-radius: 50%; border: 1.5px dashed var(--border); }
+
+    /* Práctica: elegir tema */
+    .d-seccion-tit { font-size: 1.3rem; margin: 34px 0 12px; }
+    .d-seccion-tit:first-of-type { margin-top: 0; }
+    .d-rejilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; }
+    .d-rejilla.temas { grid-template-columns: repeat(auto-fill, minmax(232px, 1fr)); }
+    .d-tile, .d-tema { appearance: none; font: inherit; color: var(--ink); text-align: left; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; cursor: pointer; display: flex; flex-direction: column; gap: 8px; transition: border-color 150ms, box-shadow 150ms, transform 150ms; }
+    .d-tile { padding: 16px 16px 14px; min-height: 124px; }
+    .d-tile-tit { font-family: 'Big Shoulders Text', 'Arial Narrow', sans-serif; font-weight: 800; font-size: 1.3rem; line-height: 1.05; }
+    .d-tile-meta, .d-tema-meta { font-size: 0.8rem; color: var(--ink-soft); }
+    .d-tile-pie, .d-tema-pie { margin-top: auto; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 10px; font-size: 0.78rem; color: var(--ink-soft); }
+    .d-tile.especial { background: var(--surface-2); }
+    .d-tile.repaso .d-tile-tit { color: var(--bad); }
+    .d-tema { padding: 14px 15px 13px; min-height: 118px; }
+    .d-tema-cab { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 20px; }
+    .d-tema-num { font-size: 0.76rem; color: var(--ink-soft); }
+    .d-tema-tit { font-weight: 600; line-height: 1.3; }
+    .d-tile:not([disabled]):hover, .d-tema:not([disabled]):hover { border-color: var(--accent); box-shadow: 0 10px 24px -16px rgba(20, 16, 8, 0.5); transform: translateY(-1px); }
+    .d-tile[disabled], .d-tema[disabled] { cursor: default; opacity: 0.55; }
+    .d-fin { display: flex; align-items: center; justify-content: space-between; gap: 16px; background: var(--good-bg); border: 1px solid var(--good); border-radius: 14px; padding: 14px 18px; margin-bottom: 26px; }
+    .d-fin strong { font-family: 'Big Shoulders Text', sans-serif; font-size: 1.15rem; }
+    .d-fin .btn { width: auto; }
+
+    /* Práctica: preguntas con el fundamento al lado */
+    .d-prac-cab { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 10px; }
+    .d-prac-ctx { font-family: 'Big Shoulders Text', sans-serif; font-weight: 700; font-size: 1.25rem; margin-right: 12px; }
+    .d-prac-n { font-family: 'IBM Plex Mono', monospace; font-size: 0.82rem; color: var(--ink-soft); }
+    .d-prac-cab .btn.fantasma { padding: 4px 2px; font-size: 0.86rem; }
+    .d-prac-barra { margin-bottom: 22px; height: 4px; }
+    .d-practica { display: grid; grid-template-columns: minmax(0, 680px) minmax(320px, 1fr); gap: 28px; align-items: start; }
+    .d-prac-izq { min-width: 0; }
+    .d-panel { position: sticky; top: 0; max-height: calc(100vh - 72px); overflow-y: auto; scrollbar-width: thin; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 22px 24px; }
+    .d-panel > h3:first-child { margin-top: 0; }
+    .d-panel.revelado { animation: d-entrar 320ms cubic-bezier(0.16, 1, 0.3, 1); }
+    .d-panel .fundamento { margin-top: 0; padding-top: 0; border-top: 0; }
+    .d-panel .fundamento .resultado { font-size: 1.6rem; margin-bottom: 12px; }
+    .d-panel .fundamento .regla { max-width: none; }
+    .d-panel .fundamento p { max-width: none; }
+    .d-panel-espera { color: var(--ink-soft); }
+    .fundamento .regla { line-height: 1.5; }
+    .d-por-opcion { list-style: none; margin: 4px 0 12px; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+    .d-por-opcion li { display: flex; gap: 10px; align-items: flex-start; font-size: 0.94rem; line-height: 1.5; color: var(--ink-soft); }
+    .d-op-letra { flex: 0 0 24px; height: 24px; display: grid; place-items: center; margin-top: 1px; border-radius: 7px; background: var(--surface-2); border: 1px solid var(--border); font-family: 'IBM Plex Mono', monospace; font-weight: 700; font-size: 0.78rem; color: var(--ink-soft); }
+    .d-por-opcion li.d-op-ok { color: var(--ink); }
+    .d-op-ok .d-op-letra { background: var(--good-bg); border-color: var(--good); color: var(--good); }
+    .d-op-mal .d-op-letra { background: var(--bad-bg); border-color: var(--bad); color: var(--bad); }
+    .d-panel-siguiente { display: flex; justify-content: flex-end; margin-top: 16px; }
+    .d-teclas { display: flex; flex-direction: column; gap: 8px; margin: 18px 0 0; padding: 14px 0 0; border-top: 1px dashed var(--border); font-size: 0.82rem; color: var(--ink-soft); }
+    .d-teclas div { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
+    .d-sesion { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 18px 0 0; padding-top: 14px; border-top: 1px dashed var(--border); }
+    .d-sesion dt { font-size: 0.74rem; color: var(--ink-soft); }
+    .d-sesion dd { margin: 2px 0 0; font-weight: 600; }
+    .d-prac-izq .card { padding: 24px 28px; }
+    .d-prac-izq .enunciado { font-size: 1.12rem; }
+    .d-prac-izq .figure-wrap img, .d-sim-centro .figure-wrap img, .d-rev-item .figure-wrap img { max-height: 280px; width: auto; }
+    .escala { grid-template-columns: repeat(4, 1fr); counter-reset: escala; }
+    .escala .opcion { flex-direction: column; align-items: center; gap: 6px; padding: 12px 10px; }
+    .escala .opcion::before { counter-increment: escala; content: counter(escala); font-family: 'IBM Plex Mono', monospace; font-weight: 700; font-size: 0.8rem; color: var(--ink-soft); }
+    .opcion { transition: border-color 120ms, background-color 120ms; }
+
+    /* Ordenar en escritorio: arrastrar */
+    .ord-agarre { display: block; width: 14px; height: 14px; flex: 0 0 auto; color: var(--ink-soft); }
+    .ord-ficha[draggable="true"] { cursor: grab; }
+    .ord-ficha[draggable="true"]:active { cursor: grabbing; }
+    .ord-ficha.arrastrando { opacity: 0.4; }
+    .ord-puesto.sobre .ord-hueco, .ord-puesto.sobre .ord-ficha { border-color: var(--accent); border-style: solid; background: var(--accent-bg); box-shadow: 0 0 0 3px var(--accent-bg); }
+    .ord-banco.sobre { outline: 2px dashed var(--accent); outline-offset: 5px; border-radius: 12px; }
+    .ord-puesto { min-height: 50px; }
+    .ord-mover { flex-direction: row; flex-basis: 76px; }
+
+    /* Simulacro */
+    .d-sim { display: grid; grid-template-columns: minmax(0, 740px) 304px; gap: 32px; justify-content: center; align-items: start; }
+    .d-sim-centro { min-width: 0; }
+    .d-sim-cab { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; color: var(--ink-soft); font-size: 0.92rem; }
+    .d-sim-cab strong { color: var(--ink); font-family: 'IBM Plex Mono', monospace; }
+    .d-sim-centro .card { padding: 26px 30px; }
+    .d-sim-centro .enunciado { font-size: 1.12rem; }
+    .d-sim-ayuda { font-size: 0.82rem; color: var(--ink-soft); }
+    .d-sim-col { position: sticky; top: 0; display: flex; flex-direction: column; gap: 12px; }
+    .d-reloj { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 16px 18px 18px; }
+    .d-reloj-etq { font-size: 0.8rem; color: var(--ink-soft); }
+    .d-reloj-tiempo { font-size: 2.6rem; font-weight: 600; line-height: 1.05; letter-spacing: -0.02em; margin: 2px 0 12px; }
+    .d-reloj-tiempo.urgente { color: var(--bad); }
+    .d-mapa { padding: 16px 18px; }
+    .d-mapa .fila h3 { margin: 0; font-size: 1rem; }
+    .d-mapa .fila .mono { font-size: 0.82rem; color: var(--ink-soft); }
+    .d-celdas { display: grid; grid-template-columns: repeat(8, 1fr); gap: 5px; margin: 12px 0; }
+    .d-celda { position: relative; aspect-ratio: 1; appearance: none; padding: 0; border: 1px solid var(--border); background: var(--surface-2); border-radius: 7px; font-family: 'IBM Plex Mono', monospace; font-size: 0.72rem; font-weight: 600; color: var(--ink-soft); cursor: pointer; transition: transform 100ms, border-color 100ms; }
+    .d-celda:hover { border-color: var(--accent); }
+    .d-celda.respondida { background: var(--accent); border-color: var(--accent); color: var(--accent-contrast); }
+    .d-celda.ok { background: var(--good-bg); border-color: var(--good); color: var(--good); }
+    .d-celda.mal { background: var(--bad-bg); border-color: var(--bad); color: var(--bad); }
+    .d-celda.actual { box-shadow: 0 0 0 2px var(--surface), 0 0 0 4px var(--ink); }
+    .d-celda.marcada::after, .d-celda-mini.marcada::after { content: ''; position: absolute; top: -1px; right: -1px; width: 10px; height: 10px; background: var(--ink); clip-path: polygon(0 0, 100% 0, 100% 100%); border-top-right-radius: 7px; }
+    .d-leyenda { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 0.74rem; color: var(--ink-soft); }
+    .d-leyenda span { display: inline-flex; align-items: center; gap: 6px; }
+    .d-celda-mini { position: relative; display: inline-block; width: 13px; height: 13px; border-radius: 4px; border: 1px solid var(--border); background: var(--surface-2); }
+    .d-celda-mini.respondida { background: var(--accent); border-color: var(--accent); }
+    .d-celda-mini.ok { background: var(--good-bg); border-color: var(--good); }
+    .d-celda-mini.mal { background: var(--bad-bg); border-color: var(--bad); }
+    .d-celda-mini.marcada::after { width: 7px; height: 7px; border-top-right-radius: 4px; }
+    .d-btn-marcar { display: flex; align-items: center; justify-content: center; gap: 8px; }
+    .d-btn-marcar svg { width: 16px; height: 16px; }
+    .d-btn-marcar kbd { margin-left: 4px; }
+    .d-btn-marcar.activo { background: var(--surface-2); border-color: var(--ink); }
+    .d-sim-inicio { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+    .d-sim-inicio .d-cta { grid-column: 1 / -1; }
+    .d-veredicto { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 28px; align-items: center; }
+    .d-veredicto .resultado-badge { font-size: 1.6rem; padding: 10px 22px; }
+    .d-veredicto-grupos { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    .d-veredicto-grupos .d-umbral { margin: 0; }
+    .d-resultado { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 20px; align-items: start; margin-bottom: 20px; }
+    .d-resultado .d-veredicto { grid-column: 1 / -1; }
+    .d-rev-cab { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 36px 0 14px; }
+    .d-rev-cab h2 { font-size: 1.6rem; }
+    .d-rev-cab .chips-fila { margin: 0; padding: 0; }
+    .d-rev { display: grid; grid-template-columns: minmax(0, 740px) 236px; gap: 32px; justify-content: center; align-items: start; }
+    .d-rev-item { scroll-margin-top: 16px; }
+    .d-rev-num { font-size: 0.82rem; color: var(--ink-soft); margin: 0 0 6px; display: flex; gap: 8px; align-items: center; }
+    .d-rev-mapa { position: sticky; top: 0; }
+    .d-rev-mapa .d-celdas { grid-template-columns: repeat(6, 1fr); }
+
+    /* Conocimiento */
+    .d-saber { display: grid; grid-template-columns: 268px minmax(0, 1fr); gap: 40px; align-items: start; max-width: 1240px; margin: 0 auto; }
+    .d-indice { position: sticky; top: 0; max-height: calc(100vh - 72px); overflow-y: auto; scrollbar-width: thin; padding-right: 6px; }
+    .d-indice-grupo { margin-bottom: 18px; }
+    .d-indice-grupo h3 { display: flex; justify-content: space-between; align-items: baseline; font-size: 0.98rem; margin: 0 0 6px; padding: 0 8px; }
+    .d-indice-grupo h3 .mono { font-family: 'IBM Plex Mono', monospace; font-size: 0.72rem; font-weight: 500; color: var(--ink-soft); }
+    .d-indice-item { appearance: none; border: 0; background: none; width: 100%; display: flex; align-items: flex-start; gap: 8px; padding: 6px 8px; border-radius: 8px; font-family: 'IBM Plex Sans', sans-serif; font-size: 0.86rem; line-height: 1.35; color: var(--ink-soft); text-align: left; cursor: pointer; }
+    .d-indice-item .num { flex: 0 0 18px; font-family: 'IBM Plex Mono', monospace; font-size: 0.72rem; padding-top: 2px; }
+    .d-indice-item .tit { flex: 1 1 auto; }
+    .d-indice-item .visto { flex: 0 0 auto; width: 7px; height: 7px; margin-top: 7px; border-radius: 50%; background: var(--good); }
+    .d-indice-item:hover { background: var(--surface-2); color: var(--ink); }
+    .d-indice-item.activa { background: var(--accent-bg); color: var(--accent-strong); font-weight: 600; }
+    .d-indice-item[disabled] { cursor: default; opacity: 0.5; background: none; }
+    .d-lectura { min-width: 0; max-width: 72ch; }
+    .d-lectura-barra { position: sticky; top: -36px; z-index: 2; display: flex; align-items: center; gap: 10px; margin: -36px 0 22px; padding: 14px 0 12px; background: var(--bg); border-bottom: 1px solid var(--border); }
+    .d-lectura-barra .ruta { flex: 1 1 auto; min-width: 0; font-size: 0.84rem; color: var(--ink-soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .d-lectura-barra .ruta strong { color: var(--ink); font-weight: 600; }
+    .d-lectura-barra .btn { width: auto; padding: 9px 14px; font-size: 0.86rem; }
+    .d-lectura-cab h1 { font-size: 2.5rem; line-height: 1.04; margin: 10px 0 12px; }
+    .d-lectura-alcance { font-size: 1.06rem; color: var(--ink-soft); }
+    .d-prosa { font-size: 1rem; }
+    .d-prosa p, .d-prosa li { line-height: 1.68; }
+    .d-prosa h3 { font-size: 1.45rem; margin: 34px 0 10px; scroll-margin-top: 72px; }
+    .d-prosa h4 { margin-top: 22px; scroll-margin-top: 72px; }
+    .d-prosa table { min-width: 0; font-size: 0.86rem; }
+    .d-prosa th, .d-prosa td { padding: 8px 12px; }
+    .d-prosa .ficha-img img { max-width: 100%; }
+    .d-lectura .fuentes { padding-left: 18px; }
+    .d-lectura-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 36px; padding-top: 20px; border-top: 1px solid var(--border); }
+    .d-lectura-nav button { appearance: none; font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px; text-align: left; cursor: pointer; }
+    .d-lectura-nav button:hover { border-color: var(--accent); }
+    .d-lectura-nav button.sig { text-align: right; grid-column: 2; }
+    .d-lectura-nav small { display: block; font-size: 0.74rem; color: var(--ink-soft); margin-bottom: 2px; }
+    .d-lectura-nav span { font-weight: 600; font-size: 0.9rem; }
+    .d-riel { display: none; }
+    .d-bienvenida { max-width: 64ch; padding-top: 8px; }
+    .d-bienvenida h1 { font-size: 2.5rem; line-height: 1.04; margin-bottom: 12px; }
+    .d-bienvenida .d-tabla { margin: 22px 0 26px; }
+    .d-bienvenida .btn { width: auto; }
+
+    /* Progreso */
+    .d-resumen { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; margin-bottom: 20px; }
+    .d-resumen > div { padding: 14px 20px; border-left: 1px solid var(--border); }
+    .d-resumen > div:first-child { border-left: 0; }
+    .d-resumen dt { font-size: 0.78rem; color: var(--ink-soft); }
+    .d-resumen dd { margin: 4px 0 0; font-family: 'IBM Plex Mono', monospace; font-weight: 600; font-size: 1.05rem; }
+    .d-resumen dd small { font-size: 0.78rem; font-weight: 500; color: var(--ink-soft); }
+    .d-progreso { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; align-items: start; }
+    .d-herramientas { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
+    .d-herramientas .chips-fila { margin: 0; padding: 0; flex-wrap: wrap; }
+    .d-herramientas select { width: auto; padding: 7px 10px; font-size: 0.84rem; }
+    .d-tabla-prog td.tema { min-width: 200px; }
+    .d-tabla-prog th, .d-tabla-prog td { padding-left: 8px; padding-right: 8px; }
+    .d-tabla-prog .grupo td { background: var(--surface-2); font-family: 'Big Shoulders Text', sans-serif; font-weight: 800; font-size: 1.02rem; padding-top: 9px; padding-bottom: 9px; }
+    .d-tabla-prog .grupo td.num { font-family: 'IBM Plex Mono', monospace; font-weight: 600; font-size: 0.82rem; }
+    .d-tabla-prog .dominio > div { width: 124px; display: grid; grid-template-columns: minmax(0, 1fr) 42px; gap: 8px; align-items: center; }
+    .d-tabla-prog .dominio .mono { font-size: 0.8rem; text-align: right; }
+    .d-tabla-prog .estudiada svg { width: 17px; height: 17px; color: var(--good); vertical-align: middle; }
+    .d-tabla-prog .estudiada .no { color: var(--ink-soft); }
+    .d-tabla-prog .acc { white-space: nowrap; text-align: right; }
+    .d-tabla-prog .acc .btn { width: auto; padding: 4px 9px; font-size: 0.78rem; border-radius: 8px; }
+    .d-tabla-prog tbody tr:not(.grupo):hover td { background: var(--surface-2); }
+    .d-tabla-prog .falladas { color: var(--bad); font-size: 0.74rem; font-weight: 600; margin-left: 6px; white-space: nowrap; }
+    .d-lado { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: start; }
+    .d-lado .d-bloque { padding: 18px 20px; }
+    .d-lado .btn-fila { flex-wrap: wrap; }
+    .badge.d-no { background: var(--bad-bg); color: var(--bad); }
+    .d-lado .toggle-fila { padding: 8px 0; }
+
+    /* Ayuda de atajos */
+    #atajos-overlay { position: fixed; inset: 0; z-index: 60; display: flex; align-items: center; justify-content: center; padding: 24px; background: rgba(10, 10, 12, 0.5); }
+    #atajos { width: 100%; max-width: 560px; max-height: calc(100vh - 48px); overflow-y: auto; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 24px 28px; animation: d-entrar 220ms cubic-bezier(0.16, 1, 0.3, 1); }
+    #atajos h2 { font-size: 1.6rem; }
+    #atajos h3 { font-size: 0.98rem; margin: 18px 0 6px; color: var(--ink-soft); }
+    #atajos dl { display: grid; grid-template-columns: 150px 1fr; gap: 7px 14px; margin: 0; font-size: 0.9rem; }
+    #atajos dt { display: flex; gap: 4px; flex-wrap: wrap; align-items: center; }
+    #atajos dd { margin: 0; color: var(--ink-soft); }
+    #atajos .btn { width: auto; }
+
+    @keyframes d-entrar { from { opacity: 0; transform: translateY(8px); } }
+  }
+  @media (min-width: 1024px) and (max-width: 1199px) {
+    #content { padding: 28px 28px 72px; }
+    .d-practica { grid-template-columns: minmax(0, 1fr) 320px; gap: 22px; }
+    .d-sim { grid-template-columns: minmax(0, 1fr) 272px; gap: 22px; }
+    .d-rev { grid-template-columns: minmax(0, 1fr) 200px; gap: 22px; }
+    .d-saber { grid-template-columns: 232px minmax(0, 1fr); gap: 28px; }
+    .d-inicio { grid-template-columns: minmax(0, 1.4fr) minmax(290px, 1fr); }
+    .d-veredicto-grupos { gap: 16px; }
+    .d-lectura-barra { top: -28px; margin-top: -28px; }
+  }
+  @media (min-width: 1440px) {
+    .d-progreso { grid-template-columns: minmax(0, 1fr) 300px; }
+    .d-lado { display: flex; flex-direction: column; }
+    .d-saber { grid-template-columns: 268px minmax(0, 72ch) 220px; max-width: 1340px; }
+    .d-riel { display: block; position: sticky; top: 0; font-size: 0.84rem; }
+    .d-riel h3 { font-size: 0.95rem; margin: 6px 0 8px; }
+    .d-riel button { appearance: none; border: 0; background: none; display: block; width: 100%; text-align: left; padding: 5px 0 5px 12px; font: inherit; color: var(--ink-soft); cursor: pointer; border-left: 1px solid var(--border); line-height: 1.35; }
+    .d-riel button:hover { color: var(--accent-strong); border-left-color: var(--accent); }
+  }
+  @media (min-width: 1024px) and (prefers-reduced-motion: reduce) {
+    .d-panel.revelado, #atajos { animation: none; }
+    .d-tile, .d-tema, .d-celda { transition: none; }
+  }
+</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Text:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap">
 </head>
@@ -316,6 +706,7 @@
 
 <div id="raiz" hidden>
   <div id="app">
+    <aside id="sidebar" hidden></aside>
     <header id="topbar">
       <div>
         <h1 id="topbar-titulo">Pista A2</h1>
@@ -355,6 +746,41 @@
   </div>
 </div>
 
+<div id="atajos-overlay" hidden>
+  <div id="atajos" role="dialog" aria-modal="true" aria-labelledby="atajos-titulo">
+    <div class="fila entre">
+      <h2 id="atajos-titulo">Atajos de teclado</h2>
+      <button type="button" class="btn" data-action="atajos-cerrar">Cerrar <kbd>Esc</kbd></button>
+    </div>
+    <h3>Responder</h3>
+    <dl>
+      <dt><kbd>A</kbd><kbd>B</kbd><kbd>C</kbd> o <kbd>1</kbd><kbd>2</kbd><kbd>3</kbd></dt><dd>Elegir una opción</dd>
+      <dt><kbd>1</kbd> a <kbd>4</kbd></dt><dd>Elegir en la escala de actitudes</dd>
+      <dt><kbd>Enter</kbd></dt><dd>Responder, comprobar o pasar a la siguiente</dd>
+    </dl>
+    <h3>Simulacro</h3>
+    <dl>
+      <dt><kbd>←</kbd> <kbd>→</kbd></dt><dd>Pregunta anterior o siguiente</dd>
+      <dt><kbd>M</kbd></dt><dd>Marcar o desmarcar para revisar</dd>
+    </dl>
+    <h3>Ejercicios de ordenar</h3>
+    <dl>
+      <dt><kbd>Tab</kbd></dt><dd>Ir de un elemento a otro</dd>
+      <dt><kbd>Enter</kbd></dt><dd>Poner el elemento en el primer puesto libre, o devolverlo</dd>
+      <dt><kbd>1</kbd> a <kbd>8</kbd></dt><dd>Llevar el elemento a ese puesto</dd>
+      <dt><kbd>↑</kbd> <kbd>↓</kbd></dt><dd>Subir o bajar un elemento ya puesto</dd>
+      <dt><kbd>Supr</kbd></dt><dd>Devolver el elemento a los que faltan</dd>
+    </dl>
+    <h3>General</h3>
+    <dl>
+      <dt><kbd>?</kbd></dt><dd>Abrir esta ayuda</dd>
+      <dt><kbd>Esc</kbd></dt><dd>Cerrar la ayuda o un aviso</dd>
+    </dl>
+  </div>
+</div>
+
+<div id="anuncio" class="solo-lector" aria-live="polite"></div>
+
 <script>
 (function () {
   'use strict';
@@ -380,6 +806,37 @@
     'apuntes': 'Apuntes de clase',
     'otra': 'Fuente'
   };
+
+  // Desde 1024 px la página es una app de escritorio (barra lateral, paneles,
+  // atajos). Por debajo se usa tal cual el diseño del celular.
+  var MQ_ESCRITORIO = window.matchMedia ? window.matchMedia('(min-width: 1024px)') : null;
+  var ESCRITORIO = !!(MQ_ESCRITORIO && MQ_ESCRITORIO.matches);
+
+  var SVG_BASE = 'viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"';
+  var ICONOS = {
+    inicio: '<path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9v12h13V9"/><path d="M10 21v-6h4v6"/>',
+    simulacro: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/>',
+    practica: '<path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>',
+    saber: '<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>',
+    progreso: '<path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/>',
+    teclado: '<rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/>',
+    salir: '<path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/>',
+    subir: '<path d="M18 15l-6-6-6 6"/>',
+    bajar: '<path d="M6 9l6 6 6-6"/>',
+    primero: '<path d="M12 19V5"/><path d="M5 12l7-7 7 7"/>',
+    ultimo: '<path d="M12 5v14"/><path d="M19 12l-7 7-7-7"/>',
+    check: '<path d="M20 6 9 17l-5-5"/>',
+    x: '<path d="M18 6 6 18"/><path d="M6 6l12 12"/>',
+    bandera: '<path d="M4 22V4"/><path d="M4 4h13l-2 4 2 4H4"/>',
+    agarre: '<circle cx="9" cy="6" r="1" fill="currentColor"/><circle cx="15" cy="6" r="1" fill="currentColor"/><circle cx="9" cy="12" r="1" fill="currentColor"/><circle cx="15" cy="12" r="1" fill="currentColor"/><circle cx="9" cy="18" r="1" fill="currentColor"/><circle cx="15" cy="18" r="1" fill="currentColor"/>'
+  };
+  function icono(nombre, clase) {
+    return '<svg ' + (clase ? 'class="' + clase + '" ' : '') + SVG_BASE + '>' + ICONOS[nombre] + '</svg>';
+  }
+  // Rombo amarillo de señal preventiva con "A2": la marca de la barra lateral.
+  var LOGO = '<svg class="sb-logo" viewBox="0 0 40 40" aria-hidden="true">' +
+    '<rect x="8" y="8" width="24" height="24" rx="3.5" transform="rotate(45 20 20)" style="fill:var(--accent);stroke:var(--ink);stroke-width:1.6"/>' +
+    '<text x="20" y="24.6" text-anchor="middle" style="font-family:\'Big Shoulders Text\',\'Arial Narrow\',sans-serif;font-weight:800;font-size:13px;fill:var(--accent-contrast)">A2</text></svg>';
 
   // ---------- utilidades ----------
 
@@ -425,13 +882,17 @@
     if (valor == null) return false;
     return p.tipo === 'conocimiento' ? valor === p.correcta : esConductaCorrecta(p, valor);
   }
+  function plural(n, uno, varios) { return n + ' ' + (n === 1 ? uno : varios); }
+  function textoPlano(s) { return String(s == null ? '' : s).replace(/\*\*/g, ''); }
 
   // ---------- datos ----------
 
   var DATA = null;
   var FICHAS_POR_ID = {};
+  var POR_ID = {}; // preguntas y ejercicios de ordenar, por id
 
   function ficha(id) { return FICHAS_POR_ID[id] || null; }
+  function buscarItem(id) { return POR_ID[id] || null; }
 
   // ---------- backend de progreso (servidor propio + localStorage) ----------
 
@@ -445,8 +906,17 @@
       fichasVistas: [],
       ajustes: { modoBorrador: null, soloMoto: false, soloDestacada: false },
       simulacroEnCurso: null,
+      simulacros: [],
       guardadoEn: 0
     };
+  }
+  // Historial de simulacros entregados (los últimos 50), para el inicio y la
+  // pantalla del simulacro en escritorio.
+  function normalizarSimulacros(lista) {
+    if (!Array.isArray(lista)) return [];
+    return lista.filter(function (s) {
+      return s && typeof s === 'object' && typeof s.fecha === 'number';
+    }).slice(-50);
   }
   function normalizarProgreso(p) {
     var base = progresoVacio();
@@ -465,6 +935,7 @@
       fichasVistas: Array.isArray(p.fichasVistas) ? p.fichasVistas : [],
       ajustes: Object.assign(base.ajustes, p.ajustes || {}),
       simulacroEnCurso: simValido ? sim : null,
+      simulacros: normalizarSimulacros(p.simulacros),
       guardadoEn: Number(p.guardadoEn) || 0
     };
   }
@@ -486,11 +957,19 @@
     var fichasVistas = local.fichasVistas.slice();
     remoto.fichasVistas.forEach(function (id) { if (fichasVistas.indexOf(id) === -1) fichasVistas.push(id); });
     var masNuevo = (remoto.guardadoEn || 0) > (local.guardadoEn || 0) ? remoto : local;
+    // Los simulacros entregados se unen por fecha, como las fichas vistas.
+    var fechas = {};
+    var simulacros = local.simulacros.concat(remoto.simulacros).filter(function (s) {
+      if (fechas[s.fecha]) return false;
+      fechas[s.fecha] = true;
+      return true;
+    }).sort(function (a, b) { return a.fecha - b.fecha; }).slice(-50);
     return {
       intentos: intentos,
       fichasVistas: fichasVistas,
       ajustes: masNuevo.ajustes,
       simulacroEnCurso: masNuevo.simulacroEnCurso,
+      simulacros: simulacros,
       guardadoEn: Math.max(local.guardadoEn || 0, remoto.guardadoEn || 0)
     };
   }
@@ -571,17 +1050,50 @@
     if (PROGRESO.ajustes.soloDestacada) pool = pool.filter(function (p) { return p.destacada; });
     return pool;
   }
+  // Los ejercicios de ordenar van aparte (DATA.orden) para que el simulacro
+  // nunca los tome: solo salen en Práctica y desde las fichas.
+  function poolOrden() {
+    var borrador = modoBorrador();
+    return DATA.orden.filter(function (e) { return borrador || e.aprobada; });
+  }
+  function poolOrdenFiltrado() {
+    var pool = poolOrden();
+    if (PROGRESO.ajustes.soloMoto) pool = pool.filter(function (e) { return e.moto; });
+    if (PROGRESO.ajustes.soloDestacada) pool = pool.filter(function (e) { return e.destacada; });
+    return pool;
+  }
+  // Lo que entra en una sesión de práctica con estos filtros.
+  function filtrarPractica(f) {
+    var pool = (f.soloOrden ? [] : poolFiltrado()).concat(poolOrdenFiltrado());
+    if (f.nucleo && f.nucleo !== 'todos') pool = pool.filter(function (p) { return p.nucleo === f.nucleo; });
+    if (f.tema) pool = pool.filter(function (p) { return p.tema === f.tema; });
+    return pool;
+  }
+  // Falladas en su último intento que todavía se pueden practicar.
+  function idsFalladas() {
+    var ordenVisibles = {};
+    poolOrden().forEach(function (e) { ordenVisibles[e.id] = true; });
+    return Object.keys(PROGRESO.intentos).filter(function (id) {
+      if (PROGRESO.intentos[id].ultima !== 'incorrecta') return false;
+      var item = buscarItem(id);
+      if (!item) return false;
+      return item.tipo !== 'orden' || !!ordenVisibles[id];
+    });
+  }
 
   // ---------- estado de navegación ----------
 
   var VISTA = {
-    tab: 'simulacro',
+    tab: ESCRITORIO ? 'inicio' : 'simulacro',
     simulacro: { status: 'inicio' },
-    practica: { status: 'seleccion', nucleo: 'todos', tema: null },
-    saber: { fichaId: null }
+    practica: { status: 'seleccion', nucleo: 'todos', tema: null, soloOrden: false },
+    saber: { fichaId: null },
+    progreso: { nucleo: 'todos', conFalladas: false, sinEstudiar: false, orden: 'temario' }
   };
 
   var TIMER_SIM = null;
+  var FOCO_PENDIENTE = null; // data-foco que debe quedar con el foco después de render (escritorio)
+  var ULTIMA_PAGINA = '';
 
   function cambiarTab(tab) {
     VISTA.tab = tab;
@@ -591,7 +1103,11 @@
   // ---------- render raíz ----------
 
   function render() {
-    var titulos = { simulacro: 'Simulacro', practica: 'Práctica', saber: 'Espacio de conocimiento', progreso: 'Progreso' };
+    // Inicio solo existe en escritorio; en el celular la pestaña de entrada es Simulacro.
+    if (!ESCRITORIO && VISTA.tab === 'inicio') VISTA.tab = 'simulacro';
+    var focoPrevio = ESCRITORIO && document.activeElement && document.activeElement.dataset
+      ? document.activeElement.dataset.foco || null : null;
+    var titulos = { inicio: 'Inicio', simulacro: 'Simulacro', practica: 'Práctica', saber: 'Espacio de conocimiento', progreso: 'Progreso' };
     document.getElementById('topbar-titulo').textContent = titulos[VISTA.tab] || 'Pista A2';
     document.getElementById('topbar-sub').textContent = 'licencia A2 · Barranquilla';
     ['simulacro', 'practica', 'saber', 'progreso'].forEach(function (t) {
@@ -602,7 +1118,8 @@
     accion.className = '';
 
     var html = '';
-    if (VISTA.tab === 'simulacro') html = renderSimulacro();
+    if (VISTA.tab === 'inicio') html = renderInicio();
+    else if (VISTA.tab === 'simulacro') html = renderSimulacro();
     else if (VISTA.tab === 'practica') html = renderPractica();
     else if (VISTA.tab === 'saber') html = renderSaber();
     else html = renderProgresoTab();
@@ -611,6 +1128,40 @@
     if (VISTA.tab === 'simulacro' && VISTA.simulacro.status === 'en_curso') {
       accion.textContent = fmtTiempo(VISTA.simulacro.segundos);
       accion.className = VISTA.simulacro.segundos <= 300 ? 'urgente' : '';
+    }
+
+    var sidebar = document.getElementById('sidebar');
+    sidebar.hidden = !ESCRITORIO;
+    if (ESCRITORIO) {
+      sidebar.innerHTML = renderSidebar();
+      despuesDeRenderEscritorio(focoPrevio);
+    } else if (sidebar.innerHTML) {
+      sidebar.innerHTML = '';
+    }
+  }
+
+  // Escritorio: vuelve arriba al cambiar de página o de pregunta, pone ids a
+  // los subtítulos de la ficha (para "En esta ficha") y devuelve el foco del
+  // teclado al mismo control después de redibujar.
+  function despuesDeRenderEscritorio(focoPrevio) {
+    var content = document.getElementById('content');
+    var pagina = [VISTA.tab, VISTA.simulacro.status, VISTA.simulacro.indice, VISTA.simulacro.filtro,
+      VISTA.practica.status, VISTA.practica.indice, VISTA.saber.fichaId].join('|');
+    if (pagina !== ULTIMA_PAGINA) content.scrollTop = 0;
+    ULTIMA_PAGINA = pagina;
+
+    content.querySelectorAll('.d-prosa h3').forEach(function (h, i) { h.id = 'sec-' + i; });
+
+    var clave = FOCO_PENDIENTE || focoPrevio;
+    FOCO_PENDIENTE = null;
+    if (clave) {
+      var el = document.querySelector('[data-foco="' + clave + '"]');
+      if (el && !el.disabled) {
+        // Sin desplazar: el panel del fundamento debe mostrarse desde arriba.
+        el.focus({ preventScroll: true });
+        var r = el.getBoundingClientRect();
+        if (!el.closest('.d-panel') && (r.top < 0 || r.bottom > window.innerHeight)) el.scrollIntoView({ block: 'nearest' });
+      }
     }
   }
 
@@ -664,21 +1215,30 @@
     return out;
   }
 
-  function renderFundamento(p, respuesta) {
-    var correcto = esRespuestaCorrecta(p, respuesta);
-    var f = ficha(p.tema);
-    var fuentesHtml = (p.fundamento.fuentes || []).map(function (fu) {
+  function fuentesFundamento(fundamento) {
+    return (fundamento.fuentes || []).map(function (fu) {
       var label = FUENTE_LABEL[fu.doc] || fu.doc;
       var texto = label + (fu.ref ? ', ' + fu.ref : '');
       if (fu.url) return '<li><a href="' + esc(fu.url) + '" target="_blank" rel="noopener">' + esc(texto) + '</a></li>';
       return '<li>' + esc(texto) + '</li>';
     }).join('');
-    var estudiar = '';
+  }
+  function enlaceEstudiar(tema) {
+    var f = ficha(tema);
     if (f && fichaVisible(f)) {
-      estudiar = '<button type="button" class="btn fantasma" data-action="estudiar-tema" data-tema="' + esc(p.tema) + '">Estudiar este tema →</button>';
+      return '<button type="button" class="btn fantasma" data-action="estudiar-tema" data-tema="' + esc(tema) + '">Estudiar este tema →</button>';
     } else if (f) {
-      estudiar = '<div class="nota" style="color:var(--ink-soft);font-size:0.82rem;">La ficha de este tema está en preparación.</div>';
+      return '<div class="nota" style="color:var(--ink-soft);font-size:0.82rem;">La ficha de este tema está en preparación.</div>';
     }
+    return '';
+  }
+
+  function renderFundamento(p, respuesta) {
+    var escritorio = ESCRITORIO ? renderFundamentoEscritorio(p, respuesta) : null;
+    if (escritorio) return escritorio;
+    var correcto = esRespuestaCorrecta(p, respuesta);
+    var fuentesHtml = fuentesFundamento(p.fundamento);
+    var estudiar = enlaceEstudiar(p.tema);
     return '<div class="fundamento">' +
       '<div class="resultado ' + (correcto ? 'ok' : 'no') + '">' + (correcto ? 'Correcto' : 'Incorrecto') + (respuesta == null ? ' (sin responder)' : '') + '</div>' +
       '<div class="regla">' + md(p.fundamento.regla) + '</div>' +
@@ -701,7 +1261,7 @@
     html += '<div class="enunciado">' + md(p.enunciado) + '</div>';
     html += figuraImagen(p.imagen);
     html += renderOpciones(p, opts.respuesta, !!opts.revelado);
-    if (opts.revelado) html += renderFundamento(p, opts.respuesta);
+    if (opts.revelado && !opts.sinFundamento) html += renderFundamento(p, opts.respuesta);
     html += '</div>';
     return html;
   }
@@ -726,10 +1286,12 @@
       ordenIds: orden,
       indice: 0,
       respuestas: {},
+      marcadas: {},
       horaFin: Date.now() + DURACION_SIMULACRO_SEG * 1000,
       segundos: DURACION_SIMULACRO_SEG,
       faltantes: faltantes
     };
+    VISTA.tab = 'simulacro'; // en escritorio se puede empezar desde Inicio
     guardarSimulacroEnCurso();
     arrancarCronometro();
     render();
@@ -737,7 +1299,7 @@
 
   function guardarSimulacroEnCurso() {
     var s = VISTA.simulacro;
-    PROGRESO.simulacroEnCurso = { ordenIds: s.ordenIds, respuestas: s.respuestas, horaFin: s.horaFin, faltantes: s.faltantes };
+    PROGRESO.simulacroEnCurso = { ordenIds: s.ordenIds, respuestas: s.respuestas, marcadas: s.marcadas || {}, horaFin: s.horaFin, faltantes: s.faltantes };
     guardarProgreso();
   }
 
@@ -765,6 +1327,20 @@
       accion.textContent = fmtTiempo(VISTA.simulacro.segundos);
       accion.className = VISTA.simulacro.segundos <= 300 ? 'urgente' : '';
     }
+    if (ESCRITORIO) actualizarRelojesEscritorio();
+  }
+
+  // En escritorio el tiempo se ve en la columna del simulacro, en la barra
+  // lateral y en Inicio: se actualizan sin redibujar la página.
+  function actualizarRelojesEscritorio() {
+    var seg = VISTA.simulacro.segundos;
+    document.querySelectorAll('[data-reloj]').forEach(function (el) {
+      el.textContent = fmtTiempo(seg);
+      el.classList.toggle('urgente', seg <= 300);
+    });
+    document.querySelectorAll('[data-reloj-barra]').forEach(function (el) {
+      el.style.width = pctDe(seg, DURACION_SIMULACRO_SEG) + '%';
+    });
   }
 
   document.addEventListener('visibilitychange', function () {
@@ -796,10 +1372,21 @@
     var umbralConoc = Math.ceil(conocTotal * 0.8);
     var umbralAct = Math.ceil(actTotal * 0.8);
     var aprobado = conocTotal > 0 && actTotal > 0 && conocOk >= umbralConoc && actOk >= umbralAct;
+    PROGRESO.simulacros.push({
+      fecha: Date.now(),
+      aprobado: aprobado,
+      conocOk: conocOk, conocTotal: conocTotal,
+      actOk: actOk, actTotal: actTotal,
+      porN: porN,
+      parcial: Object.keys(s.faltantes || {}).length > 0
+    });
+    PROGRESO.simulacros = PROGRESO.simulacros.slice(-50);
+    guardarProgreso();
     VISTA.simulacro = {
       status: 'resultado',
       ordenIds: s.ordenIds,
       respuestas: s.respuestas,
+      marcadas: s.marcadas || {},
       porN: porN,
       conocTotal: conocTotal, conocOk: conocOk, umbralConoc: umbralConoc,
       actTotal: actTotal, actOk: actOk, umbralAct: umbralAct,
@@ -810,6 +1397,7 @@
   }
 
   function renderSimulacro() {
+    if (ESCRITORIO) return renderSimulacroEscritorio();
     var s = VISTA.simulacro;
     if (s.status === 'retomar') {
       var restantes = Math.max(0, Math.round((s.horaFin - Date.now()) / 1000));
@@ -886,9 +1474,9 @@
   // ---------- PRÁCTICA ----------
 
   function construirColaPractica() {
-    var pool = poolFiltrado();
-    if (VISTA.practica.nucleo !== 'todos') pool = pool.filter(function (p) { return p.nucleo === VISTA.practica.nucleo; });
-    if (VISTA.practica.tema) pool = pool.filter(function (p) { return p.tema === VISTA.practica.tema; });
+    // Los ejercicios de ordenar del tema entran mezclados con sus preguntas;
+    // con soloOrden, solo ellos.
+    var pool = filtrarPractica(VISTA.practica);
     return shuffle(pool).map(function (p) { return p.id; });
   }
 
@@ -899,38 +1487,45 @@
     VISTA.practica.indice = 0;
     VISTA.practica.respuesta = null;
     VISTA.practica.revelado = false;
+    VISTA.practica.ord = null;
     VISTA.practica.aciertos = 0;
     VISTA.practica.total = 0;
+    VISTA.practica.fueRepaso = false;
     render();
   }
 
-  function practicarTema(temaId) {
+  function practicarTema(temaId, soloOrden) {
     var f = ficha(temaId);
     VISTA.practica.nucleo = f ? f.nucleo : 'todos';
     VISTA.practica.tema = temaId;
+    VISTA.practica.soloOrden = !!soloOrden;
+    VISTA.practica.modoRepaso = false;
     iniciarPractica();
     VISTA.tab = 'practica';
     render();
   }
 
   function practicarFalladas() {
-    var ids = Object.keys(PROGRESO.intentos).filter(function (id) { return PROGRESO.intentos[id].ultima === 'incorrecta'; });
-    var cola = shuffle(ids.filter(function (id) { return DATA.preguntas.some(function (p) { return p.id === id; }); }));
+    var cola = shuffle(idsFalladas());
     VISTA.practica.nucleo = 'todos';
     VISTA.practica.tema = null;
+    VISTA.practica.soloOrden = false;
     VISTA.practica.status = cola.length ? 'en_curso' : 'vacio';
     VISTA.practica.cola = cola;
     VISTA.practica.indice = 0;
     VISTA.practica.respuesta = null;
     VISTA.practica.revelado = false;
+    VISTA.practica.ord = null;
     VISTA.practica.aciertos = 0;
     VISTA.practica.total = 0;
     VISTA.practica.modoRepaso = true;
+    VISTA.practica.fueRepaso = true; // para "practicar otra vez lo mismo" al terminar (escritorio)
     VISTA.tab = 'practica';
     render();
   }
 
   function renderPractica() {
+    if (ESCRITORIO) return renderPracticaEscritorio();
     var pr = VISTA.practica;
     if (pr.status === 'seleccion' || pr.status === 'fin') {
       var chips = ['todos'].concat(NUCLEOS).map(function (n) {
@@ -954,18 +1549,22 @@
         '<label for="practica-tema-select" style="font-size:0.85rem;color:var(--ink-soft);">Tema (opcional)</label>' +
         '<select id="practica-tema-select" style="margin:6px 0 14px;">' + opcionesTema + '</select>' +
         '<button type="button" class="btn primario" data-action="practica-iniciar">Empezar práctica</button>' +
-        '</div>';
+        '</div>' + tarjetaOrdenCelular();
     }
     if (pr.status === 'vacio') {
       return '<div class="vacio"><p>No hay preguntas que coincidan con este filtro todavía.</p>' +
         '<button type="button" class="btn" data-action="practica-elegir-otro">Elegir otro tema</button></div>';
     }
     var idActual = pr.cola[pr.indice];
-    var p = DATA.preguntas.find(function (x) { return x.id === idActual; });
+    var p = buscarItem(idActual);
     var html = '<div class="fila entre" style="margin-bottom:10px;">' +
       '<span style="color:var(--ink-soft);font-size:0.85rem;">' + (pr.modoRepaso ? 'Repaso de falladas · ' : '') + 'Pregunta ' + (pr.indice + 1) + ' de ' + pr.cola.length + '</span>' +
       '<button type="button" class="btn fantasma" data-action="practica-terminar" style="width:auto;padding:4px 2px;font-size:0.82rem;">Terminar</button>' +
       '</div>';
+    if (p.tipo === 'orden') {
+      var est = estadoOrden(p);
+      return html + renderOrdenCard(p, est, pr.revelado, true) + botonesOrden(est, pr.revelado, true);
+    }
     html += renderPreguntaCard(p, { respuesta: pr.respuesta, revelado: pr.revelado });
     if (!pr.revelado) {
       html += '<button type="button" class="btn primario" data-action="practica-responder"' + (pr.respuesta == null ? ' disabled' : '') + '>Responder<span class="atajo-teclado">Enter ↵</span></button>';
@@ -978,6 +1577,7 @@
   // ---------- SABER ----------
 
   function renderSaber() {
+    if (ESCRITORIO) return renderSaberEscritorio();
     var f = VISTA.saber.fichaId ? ficha(VISTA.saber.fichaId) : null;
     if (f && !fichaVisible(f)) { f = null; VISTA.saber.fichaId = null; }
     if (f) registrarFichaVista(f.id);
@@ -1029,12 +1629,14 @@
       '<div class="ficha-contenido">' + (f.html || '<p>Esta ficha todavía no está lista.</p>') + '</div>' +
       (fuentesHtml ? '<h4>Fuentes</h4><ul class="fuentes">' + fuentesHtml + '</ul>' : '') +
       '</div>' +
-      '<button type="button" class="btn primario" data-action="saber-practicar" data-tema="' + esc(f.id) + '">Practicar este tema</button>';
+      '<button type="button" class="btn primario" data-action="saber-practicar" data-tema="' + esc(f.id) + '">Practicar este tema</button>' +
+      botonOrdenarTemaCelular(f);
   }
 
   // ---------- PROGRESO ----------
 
   function renderProgresoTab() {
+    if (ESCRITORIO) return renderProgresoEscritorio();
     var pool = poolBase();
     var grupos = porNucleo(pool);
     var filasNucleo = NUCLEOS.map(function (n) {
@@ -1071,6 +1673,7 @@
       '</div>' +
       '<div class="card"><h3 style="margin-top:0;">Avance por núcleo</h3>' + filasNucleo + '</div>' +
       '<div class="card plano"><div class="fila entre"><span>Fichas estudiadas</span><span class="mono">' + fichasVistas + ' / ' + fichasListas.length + '</span></div></div>' +
+      lineaOrdenCelular() +
       '<div class="card">' +
       '<h3 style="margin-top:0;">Repasar falladas</h3>' +
       '<p>' + (falladasN ? 'Tienes ' + falladasN + ' pregunta(s) con el último intento incorrecto.' : 'No tienes preguntas falladas pendientes. Bien hecho.') + '</p>' +
@@ -1093,6 +1696,1091 @@
       '<button type="button" class="btn peligro" data-action="borrar-progreso">Borrar mi progreso</button>';
   }
 
+  // ---------- medidas de progreso ----------
+
+  function pctDe(a, b) { return b ? Math.round((a / b) * 100) : 0; }
+  // Cuenta, para una lista de preguntas o ejercicios, cuántos se han
+  // respondido y cuántos quedaron bien o mal en el último intento.
+  function estadisticas(lista) {
+    var r = { total: lista.length, respondidas: 0, correctas: 0, falladas: 0 };
+    lista.forEach(function (p) {
+      var it = PROGRESO.intentos[p.id];
+      if (!it || !it.vistas) return;
+      r.respondidas++;
+      if (it.ultima === 'correcta') r.correctas++;
+      else if (it.ultima === 'incorrecta') r.falladas++;
+    });
+    return r;
+  }
+
+  // ---------- EJERCICIOS DE ORDENAR ----------
+  // banco/orden.json trae los elementos en el orden correcto: el elemento k va
+  // en el puesto k. El ejercicio en pantalla vive en VISTA.practica.ord:
+  // { id, mezcla: [elementos en el orden en que se muestran],
+  //   puestos: [el elemento puesto en cada lugar, o null] }.
+
+  function mezclarOrden(n, evitar) {
+    var identidad = [];
+    for (var i = 0; i < n; i++) identidad.push(i);
+    var mezcla = identidad;
+    for (var intento = 0; intento < 50; intento++) {
+      mezcla = shuffle(identidad);
+      if (mezcla.join() === identidad.join()) continue;
+      if (evitar && n > 2 && mezcla.join() === evitar.join()) continue;
+      break;
+    }
+    // Nunca sale ya ordenado: si el azar insistiera, se corre uno.
+    if (mezcla.join() === identidad.join()) mezcla = identidad.slice(1).concat(identidad[0]);
+    return mezcla;
+  }
+  function nuevoEstadoOrden(item, anterior) {
+    return {
+      id: item.id,
+      mezcla: mezclarOrden(item.elementos.length, anterior && anterior.mezcla),
+      puestos: item.elementos.map(function () { return null; })
+    };
+  }
+  function estadoOrden(item) {
+    var pr = VISTA.practica;
+    if (!pr.ord || pr.ord.id !== item.id) pr.ord = nuevoEstadoOrden(item);
+    return pr.ord;
+  }
+  function porColocar(est) {
+    return est.mezcla.filter(function (k) { return est.puestos.indexOf(k) === -1; });
+  }
+  function ordenCompleto(est) { return est.puestos.indexOf(null) === -1; }
+  function ordenExacto(est) { return est.puestos.every(function (k, i) { return k === i; }); }
+  // Lleva el elemento k al puesto destino (o al primero libre) y devuelve el
+  // puesto, o -1. Si k ya estaba puesto, intercambia con lo que hubiera en
+  // destino; si venía de los que faltan, lo que ocupaba destino vuelve allá.
+  function colocarElemento(est, k, destino) {
+    if (destino == null) destino = est.puestos.indexOf(null);
+    if (destino < 0 || destino >= est.puestos.length) return -1;
+    var origen = est.puestos.indexOf(k);
+    if (origen === destino) return destino;
+    var ocupante = est.puestos[destino];
+    est.puestos[destino] = k;
+    if (origen !== -1) est.puestos[origen] = ocupante;
+    return destino;
+  }
+
+  // Parte "1. … 2. … 3. …" en una frase por puesto. Si la explicación no trae
+  // exactamente esa numeración, se muestra entera. Un cierre general después
+  // del último puesto ("… Truco: …", "… Recuerda: …") se separa como cierre.
+  function partirExplicacion(texto, n) {
+    var marcas = [], desde = 0;
+    for (var k = 1; k <= n; k++) {
+      var m = new RegExp('(^|\\s)' + k + '\\.\\s+').exec(texto.slice(desde));
+      if (!m) return null;
+      marcas.push({ inicio: desde + m.index + m[1].length, texto: desde + m.index + m[0].length });
+      desde = desde + m.index + m[0].length;
+    }
+    var partes = marcas.map(function (mk, i) {
+      return texto.slice(mk.texto, i + 1 < n ? marcas[i + 1].inicio : texto.length).trim();
+    });
+    var cierre = '';
+    var c = /[.!?]\s+([A-ZÁÉÍÓÚÑ¿][^.:!?]{0,30}:\s)/.exec(partes[n - 1]);
+    if (c) {
+      cierre = partes[n - 1].slice(c.index + c[0].length - c[1].length).trim();
+      partes[n - 1] = partes[n - 1].slice(0, c.index + 1).trim();
+    }
+    return { intro: texto.slice(0, marcas[0].inicio).trim(), partes: partes, cierre: cierre };
+  }
+
+  function anunciar(texto) {
+    var el = document.getElementById('anuncio');
+    if (!el) return;
+    el.textContent = '';
+    setTimeout(function () { el.textContent = texto; }, 40);
+  }
+
+  function renderOrdenWidget(item, est, revelado) {
+    var n = item.elementos.length;
+    var criterio = item.criterio || {};
+    var arrastrable = ESCRITORIO && !revelado;
+    var agarre = arrastrable ? icono('agarre', 'ord-agarre') : '';
+    var primerLibre = est.puestos.indexOf(null);
+    var html = '<div class="ord" data-ord="' + esc(item.id) + '">' +
+      '<div class="ord-extremo">' + icono('primero') + esc(criterio.primero || 'Primero') + '</div>' +
+      '<ol class="ord-puestos">';
+    est.puestos.forEach(function (k, i) {
+      var clases = ['ord-puesto', k == null ? 'ord-vacio' : 'ord-lleno'];
+      if (revelado) clases.push(k === i ? 'ord-ok' : 'ord-mal');
+      html += '<li class="' + clases.join(' ') + '" data-puesto="' + i + '"><span class="ord-num">' + (i + 1) + '</span>';
+      if (k == null) {
+        var pista = i === primerLibre ? (ESCRITORIO ? 'Haz clic en un elemento o arrástralo aquí' : 'Toca un elemento de abajo') : '';
+        html += '<span class="ord-hueco">' + pista + '</span>';
+      } else {
+        var etiqueta = 'Puesto ' + (i + 1) + ': ' + textoPlano(item.elementos[k]) +
+          (revelado ? (k === i ? '. Correcto.' : '. Incorrecto: va en el puesto ' + (k + 1) + '.') : '. Pulsa para devolverlo.');
+        html += '<button type="button" class="ord-ficha" data-action="ord-quitar" data-puesto="' + i + '" data-el="' + k + '" data-foco="ord-p' + i + '"' +
+          (revelado ? ' disabled' : '') + (arrastrable ? ' draggable="true"' : '') + ' aria-label="' + esc(etiqueta) + '">' +
+          agarre +
+          '<span class="ord-cuerpo"><span>' + md(item.elementos[k]) + '</span>' +
+          (revelado && k !== i ? '<span class="ord-va">Va en el puesto ' + (k + 1) + '</span>' : '') + '</span>' +
+          (revelado ? '<span class="ord-marca">' + icono(k === i ? 'check' : 'x') + '</span>' : '') +
+          '</button>';
+        if (!revelado) {
+          html += '<span class="ord-mover">' +
+            '<button type="button" data-action="ord-subir" data-puesto="' + i + '" data-foco="ord-sub' + i + '" aria-label="Subir al puesto ' + i + '"' + (i === 0 ? ' disabled' : '') + '>' + icono('subir') + '</button>' +
+            '<button type="button" data-action="ord-bajar" data-puesto="' + i + '" data-foco="ord-baj' + i + '" aria-label="Bajar al puesto ' + (i + 2) + '"' + (i === n - 1 ? ' disabled' : '') + '>' + icono('bajar') + '</button>' +
+            '</span>';
+        }
+      }
+      html += '</li>';
+    });
+    html += '</ol><div class="ord-extremo abajo">' + icono('ultimo') + esc(criterio.ultimo || 'Último') + '</div>';
+    if (!revelado) {
+      var faltan = porColocar(est);
+      html += '<div class="ord-banco-tit">' + (faltan.length ? 'Por colocar (' + faltan.length + ')' : 'Todo colocado') + '</div>' +
+        '<div class="ord-banco" data-banco>';
+      if (faltan.length) {
+        faltan.forEach(function (k) {
+          html += '<button type="button" class="ord-ficha" data-action="ord-poner" data-el="' + k + '" data-foco="ord-e' + k + '"' + (arrastrable ? ' draggable="true"' : '') + '>' +
+            agarre + '<span class="ord-cuerpo"><span>' + md(item.elementos[k]) + '</span></span></button>';
+        });
+      } else {
+        html += '<div class="ord-banco-vacio">Revisa el orden y pulsa Comprobar.</div>';
+      }
+      html += '</div>';
+    }
+    return html + '</div>';
+  }
+
+  function renderOrdenCard(item, est, revelado, conFundamento) {
+    var meta = '<div class="fila" style="gap:6px;margin-bottom:10px;flex-wrap:wrap;">' +
+      '<span class="badge" style="background:var(--surface-2);color:var(--ink-soft);">' + NUCLEO_LABEL[item.nucleo] + '</span>' +
+      '<span class="badge ord-badge">ordenar</span>' +
+      (item.moto ? '<span class="badge moto">moto</span>' : '') +
+      (item.destacada ? '<span class="badge destacada">★ examen</span>' : '') +
+      (item.ejemplo ? '<span class="badge ejemplo">ejemplo</span>' : '') +
+      '</div>';
+    var html = '<div class="card">' + meta;
+    if (item.situacion) html += '<div class="situacion">' + md(item.situacion) + '</div>';
+    html += '<div class="enunciado">' + md(item.enunciado) + '</div>';
+    html += figuraImagen(item.imagen);
+    html += renderOrdenWidget(item, est, revelado);
+    if (revelado && conFundamento) html += renderFundamentoOrden(item, est);
+    return html + '</div>';
+  }
+
+  function renderFundamentoOrden(item, est) {
+    var n = item.elementos.length;
+    var bien = est.puestos.filter(function (k, i) { return k === i; }).length;
+    var exacto = bien === n;
+    var fundamento = item.fundamento || {};
+    var explicacion = String(fundamento.explicacion || '');
+    var partido = partirExplicacion(explicacion, n);
+    var fuentesHtml = fuentesFundamento(fundamento);
+    var lista = item.elementos.map(function (el, i) {
+      return '<li class="' + (est.puestos[i] === i ? 'ord-ok' : 'ord-mal') + '"><span class="ord-num">' + (i + 1) + '</span><div><strong>' + md(el) + '</strong>' +
+        (partido ? '<p>' + md(partido.partes[i]) + '</p>' : '') + '</div></li>';
+    }).join('');
+    return '<div class="fundamento">' +
+      '<div class="resultado ' + (exacto ? 'ok' : 'no') + '">' + (exacto ? 'Correcto: orden exacto' : 'Incorrecto: ' + bien + ' de ' + n + ' puestos bien') + '</div>' +
+      (fundamento.regla ? '<div class="regla">' + md(fundamento.regla) + '</div>' : '') +
+      '<div class="ord-correcto-tit">Orden correcto</div>' +
+      '<ol class="ord-correcto">' + lista + '</ol>' +
+      (partido
+        ? (partido.intro ? '<p>' + md(partido.intro) + '</p>' : '') + (partido.cierre ? '<p>' + md(partido.cierre) + '</p>' : '')
+        : (explicacion ? '<p>' + md(explicacion) + '</p>' : '')) +
+      (fuentesHtml ? '<ul class="fuentes">' + fuentesHtml + '</ul>' : '') +
+      enlaceEstudiar(item.tema) +
+      '</div>';
+  }
+
+  function botonesOrden(est, revelado, conSiguiente, clase) {
+    var pr = VISTA.practica;
+    var abre = '<div class="' + (clase || 'btn-fila') + '">';
+    if (revelado) {
+      return abre + '<button type="button" class="btn" data-action="ord-repetir">Repetir este ejercicio</button>' +
+        (conSiguiente ? '<button type="button" class="btn primario" data-action="practica-siguiente" data-foco="practica-siguiente">' + (pr.indice + 1 < pr.cola.length ? 'Siguiente' : 'Terminar') + '<span class="atajo-teclado">Enter ↵</span></button>' : '') +
+        '</div>';
+    }
+    var alguno = est.puestos.some(function (k) { return k != null; });
+    return abre +
+      '<button type="button" class="btn" data-action="ord-reiniciar"' + (alguno ? '' : ' disabled') + '>Reiniciar</button>' +
+      '<button type="button" class="btn primario" data-action="ord-comprobar" data-foco="ord-comprobar"' + (ordenCompleto(est) ? '' : ' disabled') + '>Comprobar<span class="atajo-teclado">Enter ↵</span></button>' +
+      '</div>';
+  }
+
+  // En el celular los ejercicios de ordenar solo añaden piezas cuando hay
+  // alguno visible; sin ejercicios aprobados, las pantallas quedan como antes.
+  function tarjetaOrdenCelular() {
+    var n = poolOrdenFiltrado().length;
+    if (!n) return '';
+    return '<div class="card">' +
+      '<h3>Ejercicios de ordenar</h3>' +
+      '<p>Para aprenderte las prelaciones y otros órdenes: pones cada elemento en su puesto y luego ves cuáles quedaron bien. ' + plural(n, 'ejercicio', 'ejercicios') + '.</p>' +
+      '<button type="button" class="btn" data-action="practica-orden">Practicar ordenar</button>' +
+      '</div>';
+  }
+  function botonOrdenarTemaCelular(f) {
+    var n = filtrarPractica({ nucleo: f.nucleo, tema: f.id, soloOrden: true }).length;
+    if (!n) return '';
+    return '<button type="button" class="btn" data-action="saber-ordenar" data-tema="' + esc(f.id) + '" style="margin-top:10px;">Ejercicios de ordenar de este tema (' + n + ')</button>';
+  }
+  function lineaOrdenCelular() {
+    var lista = poolOrden();
+    if (!lista.length) return '';
+    var e = estadisticas(lista);
+    return '<div class="card plano"><div class="fila entre"><span>Ejercicios de ordenar acertados</span><span class="mono">' + e.correctas + ' / ' + e.total + '</span></div></div>';
+  }
+
+  function accionOrden(accion, el) {
+    var pr = VISTA.practica;
+    var item = pr.cola ? buscarItem(pr.cola[pr.indice]) : null;
+    if (!item || item.tipo !== 'orden') return;
+    var est = estadoOrden(item);
+    var n = item.elementos.length;
+    if (accion === 'ord-repetir') {
+      pr.ord = nuevoEstadoOrden(item, est);
+      pr.revelado = false;
+      FOCO_PENDIENTE = 'ord-e' + pr.ord.mezcla[0];
+      render();
+      return;
+    }
+    if (pr.revelado) return;
+    if (accion === 'ord-poner') {
+      var k = Number(el.dataset.el);
+      var antes = porColocar(est);
+      var destino = colocarElemento(est, k, null);
+      if (destino === -1) return;
+      var faltan = porColocar(est);
+      FOCO_PENDIENTE = faltan.length ? 'ord-e' + faltan[Math.min(antes.indexOf(k), faltan.length - 1)] : 'ord-comprobar';
+      anunciar(textoPlano(item.elementos[k]) + ': puesto ' + (destino + 1) + ' de ' + n + '.');
+    } else if (accion === 'ord-quitar') {
+      var i = Number(el.dataset.puesto);
+      var kq = est.puestos[i];
+      if (kq == null) return;
+      est.puestos[i] = null;
+      FOCO_PENDIENTE = 'ord-e' + kq;
+      anunciar(textoPlano(item.elementos[kq]) + ' vuelve a los elementos por colocar.');
+    } else if (accion === 'ord-subir' || accion === 'ord-bajar') {
+      var j = Number(el.dataset.puesto);
+      var hacia = accion === 'ord-subir' ? j - 1 : j + 1;
+      var km = est.puestos[j];
+      if (km == null || hacia < 0 || hacia >= n) return;
+      colocarElemento(est, km, hacia);
+      var tope = accion === 'ord-subir' ? hacia === 0 : hacia === n - 1;
+      FOCO_PENDIENTE = tope ? 'ord-p' + hacia : (accion === 'ord-subir' ? 'ord-sub' : 'ord-baj') + hacia;
+      anunciar(textoPlano(item.elementos[km]) + ': puesto ' + (hacia + 1) + ' de ' + n + '.');
+    } else if (accion === 'ord-reiniciar') {
+      est.puestos = est.puestos.map(function () { return null; });
+      FOCO_PENDIENTE = 'ord-e' + est.mezcla[0];
+    } else if (accion === 'ord-comprobar') {
+      if (!ordenCompleto(est)) return;
+      var ok = ordenExacto(est);
+      pr.revelado = true;
+      if (ok) pr.aciertos++;
+      pr.total = (pr.total || 0) + 1;
+      registrarIntento(item.id, ok);
+      FOCO_PENDIENTE = 'practica-siguiente';
+      anunciar(ok ? 'Correcto: orden exacto.' : 'Incorrecto. Abajo está el orden correcto.');
+    } else {
+      return;
+    }
+    render();
+  }
+
+  // Teclado con el foco en un elemento: números para llevarlo a un puesto,
+  // flechas para subirlo o bajarlo, Supr para devolverlo. Devuelve true si la
+  // tecla ya quedó atendida (Enter y espacio los atiende el propio botón).
+  function teclaOrden(ev, activo) {
+    var boton = activo.closest('.ord-ficha');
+    var pr = VISTA.practica;
+    if (!boton || boton.disabled || !pr.ord || pr.revelado) return false;
+    var item = buscarItem(pr.cola[pr.indice]);
+    if (!item || item.tipo !== 'orden') return false;
+    var est = pr.ord;
+    var n = item.elementos.length;
+    var k = Number(boton.dataset.el);
+    var enPuesto = boton.dataset.action === 'ord-quitar';
+    var destino = null;
+    if (enPuesto && (ev.key === 'ArrowUp' || ev.key === 'ArrowDown')) destino = Number(boton.dataset.puesto) + (ev.key === 'ArrowUp' ? -1 : 1);
+    else if (/^[1-9]$/.test(ev.key) && Number(ev.key) <= n) destino = Number(ev.key) - 1;
+    if (destino !== null) {
+      ev.preventDefault();
+      if (destino < 0 || destino >= n) return true;
+      var antes = porColocar(est);
+      colocarElemento(est, k, destino);
+      if (enPuesto) {
+        FOCO_PENDIENTE = 'ord-p' + destino;
+      } else {
+        var faltan = porColocar(est);
+        FOCO_PENDIENTE = faltan.length ? 'ord-e' + faltan[Math.min(antes.indexOf(k), faltan.length - 1)] : 'ord-comprobar';
+      }
+      anunciar(textoPlano(item.elementos[k]) + ': puesto ' + (destino + 1) + ' de ' + n + '.');
+      render();
+      return true;
+    }
+    if (enPuesto && (ev.key === 'Delete' || ev.key === 'Backspace')) {
+      ev.preventDefault();
+      accionOrden('ord-quitar', boton);
+      return true;
+    }
+    return ev.key === 'Enter' || ev.key === ' ';
+  }
+
+  // Arrastrar y soltar (solo escritorio: los elementos solo llevan
+  // draggable="true" cuando ESCRITORIO es true).
+  var ARRASTRE = null;
+  function zonaDeSoltar(objetivo) {
+    if (!objetivo || !objetivo.closest) return null;
+    return objetivo.closest('.ord-puesto') || objetivo.closest('[data-banco]');
+  }
+  function limpiarZonas() {
+    document.querySelectorAll('.ord .sobre, .ord .arrastrando').forEach(function (z) { z.classList.remove('sobre', 'arrastrando'); });
+  }
+  document.addEventListener('dragstart', function (ev) {
+    var f = ev.target.closest && ev.target.closest('.ord-ficha[draggable="true"]');
+    if (!f) return;
+    ARRASTRE = { el: Number(f.dataset.el) };
+    ev.dataTransfer.effectAllowed = 'move';
+    try { ev.dataTransfer.setData('text/plain', f.textContent.trim()); } catch (e) { /* ignorar */ }
+    f.classList.add('arrastrando');
+  });
+  document.addEventListener('dragover', function (ev) {
+    if (!ARRASTRE) return;
+    var zona = zonaDeSoltar(ev.target);
+    if (!zona) return;
+    ev.preventDefault();
+    ev.dataTransfer.dropEffect = 'move';
+    if (!zona.classList.contains('sobre')) {
+      document.querySelectorAll('.ord .sobre').forEach(function (z) { z.classList.remove('sobre'); });
+      zona.classList.add('sobre');
+    }
+  });
+  document.addEventListener('dragleave', function (ev) {
+    if (!ARRASTRE) return;
+    var zona = zonaDeSoltar(ev.target);
+    if (zona && !(ev.relatedTarget && zona.contains(ev.relatedTarget))) zona.classList.remove('sobre');
+  });
+  document.addEventListener('drop', function (ev) {
+    if (!ARRASTRE) return;
+    var zona = zonaDeSoltar(ev.target);
+    if (!zona) return;
+    ev.preventDefault();
+    var k = ARRASTRE.el;
+    ARRASTRE = null;
+    var pr = VISTA.practica;
+    var item = pr.cola ? buscarItem(pr.cola[pr.indice]) : null;
+    if (!pr.ord || !item || item.tipo !== 'orden' || pr.revelado) { limpiarZonas(); return; }
+    if (zona.classList.contains('ord-puesto')) {
+      var destino = colocarElemento(pr.ord, k, Number(zona.dataset.puesto));
+      if (destino !== -1) anunciar(textoPlano(item.elementos[k]) + ': puesto ' + (destino + 1) + ' de ' + item.elementos.length + '.');
+    } else {
+      var i = pr.ord.puestos.indexOf(k);
+      if (i !== -1) pr.ord.puestos[i] = null;
+    }
+    render();
+  });
+  document.addEventListener('dragend', function () {
+    ARRASTRE = null;
+    limpiarZonas();
+  });
+
+  // ---------- ESCRITORIO (desde 1024 px) ----------
+  // render() solo llega aquí cuando ESCRITORIO es true, y su CSS vive dentro
+  // de @media (min-width: 1024px). El celular no usa nada de esta sección.
+
+  // Parte "B: correcta… A: … C: …" (en cualquier orden) en un texto por
+  // opción. Si no están las tres letras una sola vez, devuelve null.
+  function partirPorOpcion(texto) {
+    var marcas = [];
+    for (var i = 0; i < 3; i++) {
+      var letra = 'ABC'[i];
+      var re = new RegExp('(^|\\s)' + letra + ':\\s+', 'g');
+      var m, encontradas = [];
+      while ((m = re.exec(texto))) encontradas.push({ letra: letra, inicio: m.index + m[1].length, texto: m.index + m[0].length });
+      if (encontradas.length !== 1) return null;
+      marcas.push(encontradas[0]);
+    }
+    marcas.sort(function (a, b) { return a.inicio - b.inicio; });
+    var partes = { intro: texto.slice(0, marcas[0].inicio).trim() };
+    marcas.forEach(function (mk, j) {
+      partes[mk.letra] = texto.slice(mk.texto, j + 1 < marcas.length ? marcas[j + 1].inicio : texto.length).trim();
+    });
+    return partes;
+  }
+
+  // En el panel de escritorio, el porqué de cada opción va en su propia fila,
+  // con la letra en verde (la correcta) o en rojo (la que elegiste mal).
+  function renderFundamentoEscritorio(p, respuesta) {
+    var partes = p.tipo === 'conocimiento' ? partirPorOpcion(String(p.fundamento.explicacion || '')) : null;
+    if (!partes) return null;
+    var correcto = esRespuestaCorrecta(p, respuesta);
+    var fuentesHtml = fuentesFundamento(p.fundamento);
+    var filas = ['A', 'B', 'C'].map(function (letra) {
+      var clase = letra === p.correcta ? 'd-op-ok' : letra === respuesta ? 'd-op-mal' : '';
+      return '<li class="' + clase + '"><span class="d-op-letra">' + letra + '</span><span>' + md(partes[letra]) + '</span></li>';
+    }).join('');
+    return '<div class="fundamento">' +
+      '<div class="resultado ' + (correcto ? 'ok' : 'no') + '">' + (correcto ? 'Correcto' : 'Incorrecto') + (respuesta == null ? ' (sin responder)' : '') + '</div>' +
+      '<div class="regla">' + md(p.fundamento.regla) + '</div>' +
+      (partes.intro ? '<p>' + md(partes.intro) + '</p>' : '') +
+      '<ul class="d-por-opcion">' + filas + '</ul>' +
+      (fuentesHtml ? '<ul class="fuentes">' + fuentesHtml + '</ul>' : '') +
+      enlaceEstudiar(p.tema) +
+      '</div>';
+  }
+
+  function cabecera(titulo, sub, acciones) {
+    return '<header class="d-cab"><div><h1>' + titulo + '</h1>' + (sub ? '<p>' + sub + '</p>' : '') + '</div>' +
+      (acciones ? '<div class="d-cab-acciones">' + acciones + '</div>' : '') + '</header>';
+  }
+  function medidor(pct, clase) {
+    return '<span class="d-medidor' + (clase ? ' ' + clase : '') + '"><span style="width:' + Math.max(0, Math.min(100, pct)) + '%"></span></span>';
+  }
+  function medidorUmbral(nombre, ok, total) {
+    var umbral = Math.ceil(total * 0.8);
+    var pasa = total > 0 && ok >= umbral;
+    return '<div class="d-umbral">' +
+      '<div class="fila entre"><span>' + nombre + '</span><span class="mono"><strong>' + ok + '</strong> / ' + total + '</span></div>' +
+      '<span class="d-medidor grande ' + (pasa ? 'ok' : 'no') + '"><span style="width:' + pctDe(ok, total) + '%"></span><i style="left:' + pctDe(umbral, total) + '%"></i></span>' +
+      '<div class="d-umbral-nota">Mínimo para aprobar: ' + umbral + ' de ' + total + '</div></div>';
+  }
+  function fechaCorta(ms) {
+    var d = new Date(ms), hoy = new Date(), ayer = new Date();
+    ayer.setDate(hoy.getDate() - 1);
+    var hora = d.toLocaleTimeString('es-CO', { hour: 'numeric', minute: '2-digit' });
+    if (d.toDateString() === hoy.toDateString()) return 'Hoy, ' + hora;
+    if (d.toDateString() === ayer.toDateString()) return 'Ayer, ' + hora;
+    return d.toLocaleDateString('es-CO', { day: 'numeric', month: 'short' }) + ', ' + hora;
+  }
+  function avisoBorrador() {
+    return modoBorrador() ? '<div class="aviso">Modo borrador activo: incluye preguntas y ejercicios que todavía no tienen veredicto de la revisora.</div>' : '';
+  }
+
+  var NAV_ESCRITORIO = [['inicio', 'Inicio'], ['simulacro', 'Simulacro'], ['practica', 'Práctica'], ['saber', 'Conocimiento'], ['progreso', 'Progreso']];
+
+  function renderSidebar() {
+    var s = VISTA.simulacro;
+    var items = NAV_ESCRITORIO.map(function (n) {
+      var activo = VISTA.tab === n[0];
+      var reloj = n[0] === 'simulacro' && s.status === 'en_curso'
+        ? '<span class="sb-reloj mono' + (s.segundos <= 300 ? ' urgente' : '') + '" data-reloj>' + fmtTiempo(s.segundos) + '</span>' : '';
+      return '<button type="button" class="sb-item' + (activo ? ' activo' : '') + '" data-action="tab" data-tab="' + n[0] + '" data-foco="nav-' + n[0] + '"' + (activo ? ' aria-current="page"' : '') + '>' +
+        icono(n[0]) + '<span>' + n[1] + '</span>' + reloj + '</button>';
+    }).join('');
+    var usuario = (SESION && SESION.usuario) || '';
+    return '<div class="sb-marca">' + LOGO + '<div><div class="sb-nombre">Pista A2</div><div class="sb-sub">Licencia A2 · Barranquilla</div></div></div>' +
+      '<nav class="sb-nav" aria-label="Secciones">' + items + '</nav>' +
+      '<div class="sb-pie">' +
+      '<div class="sb-usuario"><span class="sb-avatar" aria-hidden="true">' + esc(usuario.charAt(0) || '?') + '</span><span class="sb-usuario-nombre">' + esc(usuario) + '</span></div>' +
+      '<button type="button" class="sb-enlace" data-action="atajos">' + icono('teclado') + '<span>Atajos de teclado</span><kbd>?</kbd></button>' +
+      '<button type="button" class="sb-enlace" data-action="cerrar-sesion">' + icono('salir') + '<span>Cerrar sesión</span></button>' +
+      '</div>';
+  }
+
+  // ----- Inicio -----
+
+  function renderInicio() {
+    var pool = poolBase();
+    var grupos = porNucleo(pool);
+    var s = VISTA.simulacro;
+    var usuario = (SESION && SESION.usuario) || '';
+    var aprobadas = DATA.preguntas.filter(function (p) { return p.aprobada; }).length;
+
+    var cta;
+    if (s.status === 'en_curso' || s.status === 'retomar') {
+      var restantes = s.status === 'en_curso' ? s.segundos : Math.max(0, Math.round((s.horaFin - Date.now()) / 1000));
+      var respondidas = Object.keys(s.respuestas || {}).length;
+      cta = '<h2>Tienes un simulacro sin terminar</h2>' +
+        '<p>Te quedan <strong class="mono"' + (s.status === 'en_curso' ? ' data-reloj' : '') + '>' + fmtTiempo(restantes) + '</strong> y llevas ' + respondidas + ' de ' + s.ordenIds.length + ' preguntas respondidas.</p>' +
+        '<div class="d-cta-acciones"><button type="button" class="btn primario d-btn-grande" data-action="sim-continuar">Continuar simulacro</button></div>';
+    } else {
+      cta = '<h2>Simulacro del examen</h2>' +
+        '<p>40 preguntas al azar con la mezcla del examen real: 28 de conocimientos y 12 de actitudes. Tienes 70 minutos y apruebas con el 80&nbsp;% en cada grupo.</p>' +
+        '<div class="d-cta-acciones"><button type="button" class="btn primario d-btn-grande" data-action="sim-iniciar"' + (pool.length ? '' : ' disabled') + '>Empezar simulacro</button>' +
+        '<span class="d-cta-nota">' + plural(aprobadas, 'pregunta aprobada', 'preguntas aprobadas') + ' en el banco</span></div>';
+    }
+
+    var avance = NUCLEOS.map(function (n) {
+      var e = estadisticas(grupos[n]);
+      var pct = pctDe(e.correctas, e.total);
+      return '<button type="button" class="d-avance-fila" data-action="practica-ir" data-nucleo="' + n + '" aria-label="Practicar ' + NUCLEO_LABEL[n] + ': ' + pct + ' %">' +
+        '<span class="d-avance-nombre">' + NUCLEO_LABEL[n] + '</span>' + medidor(pct) +
+        '<span class="d-avance-num mono">' + e.correctas + ' / ' + e.total + '</span>' +
+        '<span class="d-avance-pct mono">' + pct + '&nbsp;%</span></button>';
+    }).join('');
+
+    var sims = PROGRESO.simulacros;
+    var ult = sims[sims.length - 1];
+    var ultimo = ult
+      ? '<div class="d-ult-cab"><span class="resultado-badge ' + (ult.aprobado ? 'ok' : 'no') + '">' + (ult.aprobado ? 'APROBADO' : 'NO APROBADO') + '</span>' +
+        '<span class="d-fecha">' + esc(fechaCorta(ult.fecha)) + '</span></div>' +
+        medidorUmbral('Conocimientos', ult.conocOk, ult.conocTotal) + medidorUmbral('Actitudes', ult.actOk, ult.actTotal) +
+        (sims.length > 1 ? historialSimulacros(sims) : '')
+      : '<p class="d-vacio-txt">Todavía no has entregado ningún simulacro. Cuando lo hagas, aquí verás el resultado de cada grupo.</p>';
+
+    var falladas = idsFalladas();
+    var porNF = {};
+    falladas.forEach(function (id) { var it = buscarItem(id); porNF[it.nucleo] = (porNF[it.nucleo] || 0) + 1; });
+    var repaso = falladas.length
+      ? '<p>Tienes ' + plural(falladas.length, 'pregunta', 'preguntas') + ' que fallaste la última vez que ' + (falladas.length === 1 ? 'la' : 'las') + ' respondiste.</p>' +
+        '<div class="d-repaso-nucleos">' + NUCLEOS.filter(function (n) { return porNF[n]; }).map(function (n) { return '<span>' + NUCLEO_LABEL[n] + ' · ' + porNF[n] + '</span>'; }).join('') + '</div>' +
+        '<button type="button" class="btn primario" data-action="repasar-falladas">Repasar falladas</button>'
+      : '<p class="d-vacio-txt">No tienes preguntas falladas pendientes.</p>';
+
+    var destacadas = {};
+    pool.forEach(function (p) { if (p.destacada) destacadas[p.tema] = (destacadas[p.tema] || 0) + 1; });
+    var clave = DATA.fichas.filter(function (f) { return fichaVisible(f) && destacadas[f.id]; })
+      .sort(function (a, b) { return destacadas[b.id] - destacadas[a.id] || a.orden - b.orden; }).slice(0, 6);
+    var tituloFichas = 'Fichas clave';
+    var notaFichas = 'Las que tienen más preguntas que el profe marcó como de examen.';
+    if (!clave.length) {
+      clave = DATA.fichas.filter(function (f) { return fichaVisible(f) && PROGRESO.fichasVistas.indexOf(f.id) === -1; }).slice(0, 6);
+      tituloFichas = 'Sigue estudiando';
+      notaFichas = 'Fichas que todavía no has abierto.';
+    }
+    var fichasHtml = clave.map(function (f) {
+      var vista = PROGRESO.fichasVistas.indexOf(f.id) !== -1;
+      return '<button type="button" class="d-ficha-fila" data-action="estudiar-tema" data-tema="' + esc(f.id) + '">' +
+        (vista ? icono('check') + '<span class="solo-lector">Estudiada: </span>' : '<span class="d-punto" aria-hidden="true"></span>') +
+        '<span class="tit">' + esc(f.titulo) + '</span>' +
+        '<span class="meta">' + NUCLEO_LABEL[f.nucleo] + (destacadas[f.id] ? ' · ' + destacadas[f.id] + ' ★' : '') + '</span></button>';
+    }).join('');
+
+    return '<div class="d-pagina">' +
+      cabecera('Hola, ' + esc(usuario), 'Examen teórico de la licencia A2 · Barranquilla') +
+      avisoBorrador() +
+      '<div class="d-inicio"><div class="d-col">' +
+      '<section class="d-bloque d-cta">' + cta + '</section>' +
+      '<section class="d-bloque"><div class="d-bloque-cab"><h3>Avance por núcleo</h3><button type="button" class="btn fantasma" data-action="tab" data-tab="progreso">Ver el detalle →</button></div>' +
+      '<p class="d-nota">Preguntas que respondiste bien la última vez, sobre todas las del banco. Haz clic en un núcleo para practicarlo.</p>' +
+      '<div class="d-avance">' + avance + '</div></section>' +
+      '</div><div class="d-col">' +
+      '<section class="d-bloque"><h3>Último simulacro</h3>' + ultimo + '</section>' +
+      '<section class="d-bloque"><h3>Para repasar</h3>' + repaso + '</section>' +
+      (fichasHtml ? '<section class="d-bloque"><h3>' + tituloFichas + '</h3><p class="d-nota">' + notaFichas + '</p><div class="d-lista-fichas">' + fichasHtml + '</div></section>' : '') +
+      '</div></div></div>';
+  }
+
+  function historialSimulacros(sims) {
+    var ultimos = sims.slice(-12);
+    return '<div class="d-historial"><span class="d-historial-etq">Últimos ' + ultimos.length + '</span>' + ultimos.map(function (s) {
+      var texto = fechaCorta(s.fecha) + ': ' + (s.aprobado ? 'aprobado' : 'no aprobado') + ', ' + s.conocOk + '/' + s.conocTotal + ' y ' + s.actOk + '/' + s.actTotal;
+      return '<span class="d-hist' + (s.aprobado ? ' ok' : '') + '" title="' + esc(texto) + '" aria-label="' + esc(texto) + '" role="img"></span>';
+    }).join('') + '</div>';
+  }
+
+  // ----- Simulacro -----
+
+  function renderSimulacroEscritorio() {
+    var s = VISTA.simulacro;
+    if (s.status === 'retomar') {
+      var restantes = Math.max(0, Math.round((s.horaFin - Date.now()) / 1000));
+      var respondidas = Object.keys(s.respuestas || {}).length;
+      return '<div class="d-pagina d-angosta">' + cabecera('Simulacro') +
+        '<section class="d-bloque d-cta"><h2>Tienes un simulacro sin terminar</h2>' +
+        '<p>Te quedan <strong class="mono">' + fmtTiempo(restantes) + '</strong> y ya respondiste ' + respondidas + ' de ' + s.ordenIds.length + ' preguntas.</p>' +
+        '<div class="d-cta-acciones"><button type="button" class="btn primario d-btn-grande" data-action="sim-continuar">Continuar simulacro</button>' +
+        '<button type="button" class="btn" data-action="sim-descartar">Empezar uno nuevo</button></div></section></div>';
+    }
+    if (s.status === 'en_curso') return renderSimEnCursoEscritorio();
+    if (s.status === 'resultado') return renderSimResultadoEscritorio();
+    return renderSimInicioEscritorio();
+  }
+
+  function renderSimInicioEscritorio() {
+    var pool = poolBase();
+    var grupos = porNucleo(pool);
+    var total = 0;
+    var filas = NUCLEOS.map(function (n) {
+      var disponibles = grupos[n].filter(function (p) { return n === 'actitudes' ? p.tipo === 'actitud' : p.tipo === 'conocimiento'; }).length;
+      total += disponibles;
+      return '<tr><td>' + NUCLEO_LABEL[n] + '</td><td class="num">' + REQUISITOS[n] + '</td><td class="num' + (disponibles >= REQUISITOS[n] ? '' : ' mal') + '">' + disponibles + '</td></tr>';
+    }).join('');
+    var sims = PROGRESO.simulacros.slice(-10).reverse();
+    var historial = sims.length
+      ? '<table class="d-tabla"><thead><tr><th>Fecha</th><th>Resultado</th><th class="num">Conocim.</th><th class="num">Actitudes</th></tr></thead><tbody>' +
+        sims.map(function (x) {
+          return '<tr><td>' + esc(fechaCorta(x.fecha)) + '</td><td><span class="badge ' + (x.aprobado ? 'lista' : 'd-no') + '">' + (x.aprobado ? 'Aprobado' : 'No aprobado') + '</span></td>' +
+            '<td class="num">' + x.conocOk + '/' + x.conocTotal + '</td><td class="num">' + x.actOk + '/' + x.actTotal + '</td></tr>';
+        }).join('') + '</tbody></table>'
+      : '<p class="d-vacio-txt">Aquí aparecerán tus simulacros entregados, con el resultado de cada grupo.</p>';
+    return '<div class="d-pagina">' +
+      cabecera('Simulacro', 'Igual que el examen teórico: 40 preguntas al azar, 70 minutos y sin ver las respuestas hasta entregar.') +
+      avisoBorrador() +
+      '<div class="d-sim-inicio">' +
+      '<section class="d-bloque d-cta"><h2>Cuando estés listo</h2>' +
+      '<p>Apruebas con el 80&nbsp;% en cada grupo por separado: al menos 23 de 28 en conocimientos y 10 de 12 en actitudes. Al entregar verás el reporte por núcleo y podrás revisar cada pregunta con su fundamento.</p>' +
+      '<div class="d-cta-acciones"><button type="button" class="btn primario d-btn-grande" data-action="sim-iniciar"' + (total ? '' : ' disabled') + '>Empezar simulacro</button>' +
+      '<span class="d-cta-nota">Durante el simulacro: <kbd>←</kbd> <kbd>→</kbd> para moverte y <kbd>M</kbd> para marcar.</span></div></section>' +
+      '<section class="d-bloque"><h3>Cómo se arma</h3><table class="d-tabla"><thead><tr><th>Núcleo</th><th class="num">En el examen</th><th class="num">En tu banco</th></tr></thead>' +
+      '<tbody>' + filas + '</tbody><tfoot><tr><td>Total</td><td class="num">40</td><td class="num">' + total + '</td></tr></tfoot></table></section>' +
+      '<section class="d-bloque"><h3>Tus simulacros</h3>' + historial + '</section>' +
+      '</div></div>';
+  }
+
+  function celdasSimulacro(s, claseDe, accion) {
+    return s.ordenIds.map(function (id, i) {
+      var c = claseDe(id, i);
+      return '<button type="button" class="d-celda' + (c.clase ? ' ' + c.clase : '') + '" data-action="' + accion + '" data-indice="' + i + '" data-foco="celda-' + i + '"' +
+        ' aria-label="Pregunta ' + (i + 1) + ': ' + c.estado + '"' + (c.actual ? ' aria-current="step"' : '') + '>' + (i + 1) + '</button>';
+    }).join('');
+  }
+
+  function renderSimEnCursoEscritorio() {
+    var s = VISTA.simulacro;
+    var marcadas = s.marcadas || {};
+    var idActual = s.ordenIds[s.indice];
+    var p = buscarItem(idActual);
+    var marcada = !!marcadas[idActual];
+    var total = s.ordenIds.length;
+    var respondidas = s.ordenIds.filter(function (id) { return s.respuestas[id] != null; }).length;
+    var celdas = celdasSimulacro(s, function (id, i) {
+      var cl = [];
+      var estado = s.respuestas[id] != null ? 'respondida' : 'sin responder';
+      if (s.respuestas[id] != null) cl.push('respondida');
+      if (marcadas[id]) { cl.push('marcada'); estado += ', marcada'; }
+      if (i === s.indice) cl.push('actual');
+      return { clase: cl.join(' '), estado: estado, actual: i === s.indice };
+    }, 'sim-ir');
+    return '<div class="d-pagina"><div class="d-sim">' +
+      '<div class="d-sim-centro">' +
+      '<div class="d-sim-cab"><span>Pregunta <strong>' + (s.indice + 1) + '</strong> de ' + total + '</span>' +
+      (marcada ? '<span class="badge d-marcada-badge">' + icono('bandera') + 'Marcada para revisar</span>' : '') + '</div>' +
+      renderPreguntaCard(p, { respuesta: s.respuestas[idActual], revelado: false }) +
+      '<p class="d-sim-ayuda">Puedes cambiar tus respuestas hasta que entregues. Las respuestas se guardan solas.</p>' +
+      '</div>' +
+      '<aside class="d-sim-col" aria-label="Control del simulacro">' +
+      '<div class="d-reloj"><div class="d-reloj-etq">Tiempo restante</div>' +
+      '<div class="d-reloj-tiempo mono' + (s.segundos <= 300 ? ' urgente' : '') + '" data-reloj>' + fmtTiempo(s.segundos) + '</div>' +
+      '<span class="d-medidor"><span data-reloj-barra style="width:' + pctDe(s.segundos, DURACION_SIMULACRO_SEG) + '%"></span></span></div>' +
+      '<div class="d-bloque d-mapa"><div class="fila entre"><h3>Preguntas</h3><span class="mono">' + respondidas + ' / ' + total + ' respondidas</span></div>' +
+      '<div class="d-celdas">' + celdas + '</div>' +
+      '<div class="d-leyenda"><span><i class="d-celda-mini respondida"></i>Respondida</span><span><i class="d-celda-mini"></i>Sin responder</span><span><i class="d-celda-mini marcada"></i>Marcada</span></div></div>' +
+      '<button type="button" class="btn d-btn-marcar' + (marcada ? ' activo' : '') + '" data-action="sim-marcar" aria-pressed="' + marcada + '">' + icono('bandera') + (marcada ? 'Quitar la marca' : 'Marcar para revisar') + '<kbd>M</kbd></button>' +
+      '<div class="btn-fila"><button type="button" class="btn" data-action="sim-anterior"' + (s.indice === 0 ? ' disabled' : '') + '>← Anterior</button>' +
+      '<button type="button" class="btn" data-action="sim-siguiente"' + (s.indice === total - 1 ? ' disabled' : '') + '>Siguiente →</button></div>' +
+      '<button type="button" class="btn peligro" data-action="sim-entregar">Entregar simulacro</button>' +
+      '</aside></div></div>';
+  }
+
+  function renderSimResultadoEscritorio() {
+    var s = VISTA.simulacro;
+    var filtro = s.filtro || 'todas';
+    var marcadas = s.marcadas || {};
+    var resultados = s.ordenIds.map(function (id, i) {
+      var p = buscarItem(id);
+      var r = s.respuestas[id] != null ? s.respuestas[id] : null;
+      return { id: id, i: i, p: p, r: r, ok: p ? esRespuestaCorrecta(p, r) : false, marcada: !!marcadas[id] };
+    }).filter(function (x) { return x.p; });
+    var nFalladas = resultados.filter(function (x) { return !x.ok; }).length;
+    var nMarcadas = resultados.filter(function (x) { return x.marcada; }).length;
+    var visibles = resultados.filter(function (x) {
+      return filtro === 'falladas' ? !x.ok : filtro === 'marcadas' ? x.marcada : true;
+    });
+
+    var filasN = NUCLEOS.map(function (n) {
+      var d = s.porN[n];
+      return '<tr><td>' + NUCLEO_LABEL[n] + '</td><td class="num">' + d.correctas + '</td><td class="num">' + d.total + '</td><td class="num">' + (d.total ? pctDe(d.correctas, d.total) + '&nbsp;%' : '—') + '</td></tr>';
+    }).join('');
+    var faltantesHtml = Object.keys(s.faltantes || {}).length
+      ? '<div class="aviso">El banco todavía no tiene suficientes preguntas en: ' +
+        Object.keys(s.faltantes).map(function (n) { return NUCLEO_LABEL[n]; }).join(', ') + '. Este resultado es parcial.</div>'
+      : '';
+    var chips = [['todas', 'Todas', resultados.length], ['falladas', 'Falladas', nFalladas], ['marcadas', 'Marcadas', nMarcadas]].map(function (c) {
+      return '<button type="button" class="chip' + (filtro === c[0] ? ' activo' : '') + '" data-action="sim-filtro" data-filtro="' + c[0] + '" aria-pressed="' + (filtro === c[0]) + '">' + c[1] + ' · ' + c[2] + '</button>';
+    }).join('');
+    var lista = visibles.length
+      ? visibles.map(function (x) {
+        return '<div class="d-rev-item" id="rev-' + x.i + '"><div class="d-rev-num">Pregunta ' + (x.i + 1) +
+          (x.marcada ? '<span class="badge d-marcada-badge">' + icono('bandera') + 'Marcada</span>' : '') + '</div>' +
+          renderPreguntaCard(x.p, { respuesta: x.r, revelado: true }) + '</div>';
+      }).join('')
+      : '<div class="vacio">' + (filtro === 'marcadas' ? 'No marcaste ninguna pregunta en este simulacro.' : 'No fallaste ninguna. Muy bien.') + '</div>';
+    var celdas = celdasSimulacro(s, function (id, i) {
+      var x = resultados.filter(function (y) { return y.i === i; })[0];
+      var cl = [x && x.ok ? 'ok' : 'mal'];
+      if (marcadas[id]) cl.push('marcada');
+      return { clase: cl.join(' '), estado: (x && x.ok ? 'correcta' : 'incorrecta') + (marcadas[id] ? ', marcada' : ''), actual: false };
+    }, 'sim-rev-ir');
+
+    return '<div class="d-pagina">' +
+      cabecera('Resultado del simulacro', 'Así te habría ido en el examen. Debajo puedes revisar cada pregunta con su fundamento.',
+        '<button type="button" class="btn primario" data-action="sim-reiniciar">Hacer otro simulacro</button>' +
+        (nFalladas ? '<button type="button" class="btn" data-action="repasar-falladas">Repasar falladas</button>' : '')) +
+      faltantesHtml +
+      '<div class="d-resultado">' +
+      '<section class="d-bloque d-veredicto"><span class="resultado-badge ' + (s.aprobado ? 'ok' : 'no') + '">' + (s.aprobado ? 'APROBADO' : 'NO APROBADO') + '</span>' +
+      '<div class="d-veredicto-grupos">' + medidorUmbral('Conocimientos', s.conocOk, s.conocTotal) + medidorUmbral('Actitudes', s.actOk, s.actTotal) + '</div></section>' +
+      '<section class="d-bloque"><h3>Reporte por núcleo</h3><table class="d-tabla"><thead><tr><th>Núcleo</th><th class="num">Correctas</th><th class="num">Preguntas</th><th class="num">Acierto</th></tr></thead><tbody>' + filasN + '</tbody></table></section>' +
+      '<section class="d-bloque"><h3>Qué hacer ahora</h3>' +
+      '<p>' + (nFalladas ? 'Fallaste ' + plural(nFalladas, 'pregunta', 'preguntas') + '. Revísalas abajo con el filtro «Falladas» y luego practícalas en «Repasar falladas».' : 'Respondiste todo bien. Prueba con otro simulacro para ver preguntas nuevas.') + '</p>' +
+      (nMarcadas ? '<p>Marcaste ' + plural(nMarcadas, 'pregunta', 'preguntas') + ' para revisar: tienen su propio filtro.</p>' : '') +
+      '</section>' +
+      '</div>' +
+      '<div class="d-rev-cab"><h2>Revisión pregunta por pregunta</h2><div class="chips-fila">' + chips + '</div></div>' +
+      '<div class="d-rev"><div class="d-rev-lista">' + lista + '</div>' +
+      '<aside class="d-rev-mapa"><div class="d-bloque d-mapa"><div class="fila entre"><h3>Ir a</h3></div><div class="d-celdas">' + celdas + '</div>' +
+      '<div class="d-leyenda"><span><i class="d-celda-mini ok"></i>Correcta</span><span><i class="d-celda-mini mal"></i>Incorrecta</span><span><i class="d-celda-mini marcada"></i>Marcada</span></div></div></aside>' +
+      '</div></div>';
+  }
+
+  // ----- Práctica -----
+
+  function etiquetaPractica() {
+    var pr = VISTA.practica;
+    if (pr.modoRepaso || pr.fueRepaso) return 'Repaso de falladas';
+    var partes = [];
+    if (pr.soloOrden) partes.push('Ejercicios de ordenar');
+    if (pr.tema && ficha(pr.tema)) partes.push(ficha(pr.tema).titulo);
+    else if (pr.nucleo && pr.nucleo !== 'todos') partes.push(NUCLEO_LABEL[pr.nucleo]);
+    if (!partes.length) partes.push('Todo el banco');
+    return partes.join(' · ');
+  }
+
+  function renderPracticaEscritorio() {
+    var pr = VISTA.practica;
+    if (pr.status === 'seleccion' || pr.status === 'fin') return renderPracticaSeleccionEscritorio();
+    if (pr.status === 'vacio') {
+      return '<div class="d-pagina d-angosta">' + cabecera('Práctica') +
+        '<div class="d-bloque"><p>No hay preguntas que coincidan con este filtro todavía.</p>' +
+        '<button type="button" class="btn" data-action="practica-elegir-otro" style="width:auto;">Elegir otro tema</button></div></div>';
+    }
+    return renderPracticaEnCursoEscritorio();
+  }
+
+  function tileNucleo(titulo, items, datos, clase) {
+    var preguntas = items.filter(function (x) { return x.tipo !== 'orden'; });
+    var ordenes = items.length - preguntas.length;
+    var base = preguntas.length ? preguntas : items;
+    var e = estadisticas(base);
+    var pct = pctDe(e.correctas, e.total);
+    var meta = preguntas.length
+      ? plural(preguntas.length, 'pregunta', 'preguntas') + (ordenes ? ' · ' + ordenes + ' de ordenar' : '')
+      : plural(items.length, 'ejercicio', 'ejercicios');
+    return '<button type="button" class="d-tile' + (clase ? ' ' + clase : '') + '"' + (items.length ? ' ' + datos : ' disabled') + '>' +
+      '<span class="d-tile-tit">' + titulo + '</span>' +
+      '<span class="d-tile-meta">' + (items.length ? meta : 'Sin preguntas con estos filtros') + '</span>' +
+      (items.length ? '<span class="d-tile-pie">' + medidor(pct) + '<span class="mono">' + pct + '&nbsp;%</span></span>' : '') +
+      '</button>';
+  }
+
+  function tileTema(f) {
+    var items = filtrarPractica({ nucleo: f.nucleo, tema: f.id });
+    var preguntas = items.filter(function (x) { return x.tipo !== 'orden'; });
+    var ordenes = items.length - preguntas.length;
+    var e = estadisticas(preguntas.length ? preguntas : items);
+    var pct = pctDe(e.correctas, e.total);
+    var meta = items.length
+      ? (preguntas.length ? plural(preguntas.length, 'pregunta', 'preguntas') : '') + (preguntas.length && ordenes ? ' · ' : '') + (ordenes ? ordenes + ' de ordenar' : '')
+      : 'Sin preguntas con estos filtros';
+    return '<button type="button" class="d-tema"' + (items.length ? ' data-action="practica-ir" data-nucleo="' + f.nucleo + '" data-tema="' + esc(f.id) + '"' : ' disabled') + '>' +
+      '<span class="d-tema-cab"><span class="d-tema-num">' + f.orden + '</span>' + (f.moto ? '<span class="badge moto">moto</span>' : '') + '</span>' +
+      '<span class="d-tema-tit">' + esc(f.titulo) + '</span>' +
+      '<span class="d-tema-meta">' + meta + '</span>' +
+      (items.length ? '<span class="d-tema-pie">' + medidor(pct) + '<span class="mono">' + pct + '&nbsp;%</span></span>' : '') +
+      '</button>';
+  }
+
+  function renderPracticaSeleccionEscritorio() {
+    var pr = VISTA.practica;
+    var todos = filtrarPractica({ nucleo: 'todos' });
+    var ordenes = poolOrdenFiltrado();
+    var falladas = idsFalladas();
+    var chipsFiltro =
+      '<button type="button" class="chip' + (PROGRESO.ajustes.soloMoto ? ' activo' : '') + '" data-action="ajuste-chip" data-ajuste="soloMoto" aria-pressed="' + !!PROGRESO.ajustes.soloMoto + '">Solo moto</button>' +
+      '<button type="button" class="chip' + (PROGRESO.ajustes.soloDestacada ? ' activo' : '') + '" data-action="ajuste-chip" data-ajuste="soloDestacada" aria-pressed="' + !!PROGRESO.ajustes.soloDestacada + '">Solo ★ examen</button>';
+    var fin = pr.status === 'fin' && pr.total
+      ? '<div class="d-fin"><div><strong>Sesión terminada: ' + pr.aciertos + ' de ' + pr.total + ' bien.</strong> <span>' + esc(etiquetaPractica()) + '</span></div>' +
+        '<button type="button" class="btn" data-action="practica-repetir">Practicar otra vez lo mismo</button></div>'
+      : '';
+    var tiles = tileNucleo('Todo el banco', todos, 'data-action="practica-ir" data-nucleo="todos"', 'especial') +
+      NUCLEOS.map(function (n) {
+        return tileNucleo(NUCLEO_LABEL[n], filtrarPractica({ nucleo: n }), 'data-action="practica-ir" data-nucleo="' + n + '"');
+      }).join('') +
+      (ordenes.length ? tileNucleo('Ejercicios de ordenar', ordenes, 'data-action="practica-ir" data-nucleo="todos" data-orden="1"', 'especial') : '') +
+      (falladas.length
+        ? '<button type="button" class="d-tile repaso" data-action="repasar-falladas"><span class="d-tile-tit">Repasar falladas</span>' +
+          '<span class="d-tile-meta">' + plural(falladas.length, 'pregunta', 'preguntas') + ' que fallaste la última vez</span></button>'
+        : '');
+    var temas = NUCLEOS.map(function (n) {
+      var fichas = DATA.fichas.filter(function (f) { return f.nucleo === n && fichaVisible(f); }).sort(function (a, b) { return a.orden - b.orden; });
+      if (!fichas.length) return '';
+      return '<h2 class="d-seccion-tit">' + NUCLEO_LABEL[n] + '</h2><div class="d-rejilla temas">' + fichas.map(tileTema).join('') + '</div>';
+    }).join('');
+    return '<div class="d-pagina">' +
+      cabecera('Práctica', 'Elige un núcleo o un tema. Cada pregunta muestra el fundamento al responder, y los ejercicios de ordenar entran mezclados con las preguntas de su tema.', chipsFiltro) +
+      avisoBorrador() + fin +
+      '<h2 class="d-seccion-tit">Por núcleo</h2><div class="d-rejilla">' + tiles + '</div>' +
+      temas + '</div>';
+  }
+
+  function sesionMini() {
+    var pr = VISTA.practica;
+    var quedan = pr.cola.length - pr.indice - (pr.revelado ? 1 : 0);
+    return '<dl class="d-sesion"><div><dt>Aciertos en esta sesión</dt><dd class="mono">' + (pr.aciertos || 0) + ' de ' + (pr.total || 0) + '</dd></div>' +
+      '<div><dt>Quedan</dt><dd class="mono">' + quedan + '</dd></div></dl>';
+  }
+
+  function renderPracticaEnCursoEscritorio() {
+    var pr = VISTA.practica;
+    var item = buscarItem(pr.cola[pr.indice]);
+    var esOrden = item.tipo === 'orden';
+    var est = esOrden ? estadoOrden(item) : null;
+    var cab = '<div class="d-prac-cab"><div><span class="d-prac-ctx">' + esc(etiquetaPractica()) + '</span>' +
+      '<span class="d-prac-n">' + (pr.indice + 1) + ' de ' + pr.cola.length + '</span></div>' +
+      '<button type="button" class="btn fantasma" data-action="practica-terminar">Terminar la sesión</button></div>' +
+      medidor(pctDe(pr.indice + (pr.revelado ? 1 : 0), pr.cola.length), 'd-prac-barra');
+
+    var izquierda;
+    if (esOrden) {
+      izquierda = renderOrdenCard(item, est, pr.revelado, false) + botonesOrden(est, pr.revelado, false, 'd-acciones');
+    } else {
+      izquierda = renderPreguntaCard(item, { respuesta: pr.respuesta, revelado: pr.revelado, sinFundamento: true }) +
+        (pr.revelado ? '' : '<div class="d-acciones"><button type="button" class="btn primario" data-action="practica-responder"' + (pr.respuesta == null ? ' disabled' : '') + '>Responder<span class="atajo-teclado">Enter ↵</span></button></div>');
+    }
+
+    var panel;
+    if (pr.revelado) {
+      panel = '<aside class="d-panel revelado" aria-live="polite">' +
+        (esOrden ? renderFundamentoOrden(item, est) : renderFundamento(item, pr.respuesta)) +
+        '<div class="d-panel-siguiente"><button type="button" class="btn primario" data-action="practica-siguiente" data-foco="practica-siguiente">' +
+        (pr.indice + 1 < pr.cola.length ? 'Siguiente' : 'Terminar') + '<span class="atajo-teclado">Enter ↵</span></button></div>' +
+        sesionMini() + '</aside>';
+    } else {
+      var teclas = esOrden
+        ? '<div><kbd>Tab</kbd> elige un elemento · <kbd>Enter</kbd> lo pone en el primer puesto libre</div>' +
+          '<div><kbd>1</kbd>…<kbd>' + Math.min(9, item.elementos.length) + '</kbd> lo lleva a ese puesto · <kbd>↑</kbd> <kbd>↓</kbd> lo mueve · <kbd>Supr</kbd> lo devuelve</div>'
+        : item.tipo === 'actitud'
+          ? '<div><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> <kbd>4</kbd> eligen en la escala</div><div><kbd>Enter</kbd> responde</div>'
+          : '<div><kbd>A</kbd> <kbd>B</kbd> <kbd>C</kbd> o <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> eligen</div><div><kbd>Enter</kbd> responde</div>';
+      panel = '<aside class="d-panel">' +
+        (esOrden
+          ? '<h3>Cómo ordenar</h3><p class="d-panel-espera">Haz clic en los elementos en el orden que creas correcto, o arrástralos a su puesto. Al comprobar verás qué puestos quedaron bien y por qué va cada uno ahí.</p>'
+          : '<h3>Fundamento</h3><p class="d-panel-espera">Cuando respondas, aquí verás si acertaste, la regla que hay que recordar, por qué cada opción es correcta o no y la fuente.</p>') +
+        '<div class="d-teclas">' + teclas + '</div>' + sesionMini() + '</aside>';
+    }
+    return '<div class="d-pagina">' + cab + '<div class="d-practica"><div class="d-prac-izq">' + izquierda + '</div>' + panel + '</div></div>';
+  }
+
+  // ----- Conocimiento -----
+
+  function fichasNavegables() {
+    var lista = [];
+    NUCLEOS.forEach(function (n) {
+      DATA.fichas.filter(function (f) { return f.nucleo === n && fichaVisible(f); })
+        .sort(function (a, b) { return a.orden - b.orden; })
+        .forEach(function (f) { lista.push(f); });
+    });
+    return lista;
+  }
+
+  function renderSaberEscritorio() {
+    var f = VISTA.saber.fichaId ? ficha(VISTA.saber.fichaId) : null;
+    if (f && !fichaVisible(f)) { f = null; VISTA.saber.fichaId = null; }
+    if (f) registrarFichaVista(f.id);
+    return '<div class="d-saber">' +
+      '<nav class="d-indice" aria-label="Fichas del espacio de conocimiento">' + renderIndiceEscritorio(f) + '</nav>' +
+      (f ? renderLecturaEscritorio(f) + renderRielFicha(f) : renderBienvenidaSaber()) +
+      '</div>';
+  }
+
+  function renderIndiceEscritorio(actual) {
+    var borrador = modoBorrador();
+    var aviso = borrador && (DATA.ejemplo.fichas || DATA.fichas.some(function (f) { return f.estado === 'borrador'; }))
+      ? '<div class="aviso">Modo borrador: incluye fichas de ejemplo y sin revisar.</div>' : '';
+    return aviso + NUCLEOS.map(function (n) {
+      var todas = DATA.fichas.filter(function (f) { return f.nucleo === n; }).sort(function (a, b) { return a.orden - b.orden; });
+      var mostrar = borrador ? todas : todas.filter(function (f) { return f.estado === 'lista'; });
+      if (!mostrar.length) return '';
+      var vistas = mostrar.filter(function (f) { return PROGRESO.fichasVistas.indexOf(f.id) !== -1; }).length;
+      return '<div class="d-indice-grupo"><h3>' + NUCLEO_LABEL[n] + '<span class="mono">' + vistas + '/' + mostrar.length + '</span></h3>' +
+        mostrar.map(function (f) {
+          var es = actual && actual.id === f.id;
+          var vista = PROGRESO.fichasVistas.indexOf(f.id) !== -1;
+          return '<button type="button" class="d-indice-item' + (es ? ' activa' : '') + '"' +
+            (fichaVisible(f) ? ' data-action="saber-abrir" data-id="' + esc(f.id) + '" data-foco="ficha-' + esc(f.id) + '"' : ' disabled') +
+            (es ? ' aria-current="page"' : '') + '>' +
+            '<span class="num">' + f.orden + '</span><span class="tit">' + esc(f.titulo) + '</span>' +
+            (vista ? '<span class="visto" title="Estudiada"></span><span class="solo-lector">, estudiada</span>' : '') + '</button>';
+        }).join('') + '</div>';
+    }).join('');
+  }
+
+  function renderLecturaEscritorio(f) {
+    var lista = fichasNavegables();
+    var pos = lista.indexOf(f);
+    var ant = pos > 0 ? lista[pos - 1] : null;
+    var sig = pos !== -1 && pos < lista.length - 1 ? lista[pos + 1] : null;
+    var items = filtrarPractica({ nucleo: f.nucleo, tema: f.id });
+    var nOrden = items.filter(function (x) { return x.tipo === 'orden'; }).length;
+    var nPreguntas = items.length - nOrden;
+    var fuentesHtml = (f.fuentes || []).map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('');
+    return '<article class="d-lectura">' +
+      '<div class="d-lectura-barra">' +
+      '<span class="ruta">' + NUCLEO_LABEL[f.nucleo] + ' / <strong>' + esc(f.titulo) + '</strong></span>' +
+      (nOrden ? '<button type="button" class="btn" data-action="saber-ordenar" data-tema="' + esc(f.id) + '">Ordenar · ' + nOrden + '</button>' : '') +
+      '<button type="button" class="btn primario" data-action="saber-practicar" data-tema="' + esc(f.id) + '"' + (items.length ? '' : ' disabled') + '>Practicar este tema' + (nPreguntas ? ' · ' + nPreguntas : '') + '</button>' +
+      '</div>' +
+      '<header class="d-lectura-cab">' +
+      '<div class="fila" style="gap:6px;flex-wrap:wrap;">' +
+      '<span class="badge" style="background:var(--surface-2);color:var(--ink-soft);">' + NUCLEO_LABEL[f.nucleo] + '</span>' +
+      (f.moto ? '<span class="badge moto">moto</span>' : '') +
+      (f.ejemplo ? '<span class="badge ejemplo">ejemplo</span>' : '') +
+      '</div>' +
+      '<h1>' + esc(f.titulo) + '</h1>' +
+      (f.alcance ? '<p class="d-lectura-alcance">' + md(f.alcance) + '</p>' : '') +
+      '</header>' +
+      '<div class="ficha-contenido d-prosa">' + (f.html || '<p>Esta ficha todavía no está lista.</p>') + '</div>' +
+      (fuentesHtml ? '<h4>Fuentes</h4><ul class="fuentes">' + fuentesHtml + '</ul>' : '') +
+      ((ant || sig) ? '<nav class="d-lectura-nav" aria-label="Otras fichas">' +
+        (ant ? '<button type="button" data-action="saber-abrir" data-id="' + esc(ant.id) + '"><small>← Anterior</small><span>' + esc(ant.titulo) + '</span></button>' : '') +
+        (sig ? '<button type="button" class="sig" data-action="saber-abrir" data-id="' + esc(sig.id) + '"><small>Siguiente →</small><span>' + esc(sig.titulo) + '</span></button>' : '') +
+        '</nav>' : '') +
+      '</article>';
+  }
+
+  // "En esta ficha": los subtítulos (##) de la ficha, solo en pantallas anchas.
+  function renderRielFicha(f) {
+    var titulos = [];
+    String(f.html || '').replace(/<h3>([\s\S]*?)<\/h3>/g, function (todo, t) { titulos.push(t.replace(/<[^>]+>/g, '')); return todo; });
+    if (titulos.length < 2) return '<aside class="d-riel"></aside>';
+    return '<aside class="d-riel" aria-label="En esta ficha"><h3>En esta ficha</h3>' + titulos.map(function (t, i) {
+      return '<button type="button" data-action="saber-seccion" data-sec="sec-' + i + '">' + t + '</button>';
+    }).join('') + '</aside>';
+  }
+
+  function renderBienvenidaSaber() {
+    var lista = fichasNavegables();
+    var vistas = lista.filter(function (f) { return PROGRESO.fichasVistas.indexOf(f.id) !== -1; }).length;
+    var siguiente = lista.filter(function (f) { return PROGRESO.fichasVistas.indexOf(f.id) === -1; })[0] || lista[0];
+    var filas = NUCLEOS.map(function (n) {
+      var deN = lista.filter(function (f) { return f.nucleo === n; });
+      if (!deN.length) return '';
+      var v = deN.filter(function (f) { return PROGRESO.fichasVistas.indexOf(f.id) !== -1; }).length;
+      return '<tr><td>' + NUCLEO_LABEL[n] + '</td><td class="num">' + v + ' / ' + deN.length + '</td><td style="width:45%;">' + medidor(pctDe(v, deN.length)) + '</td></tr>';
+    }).join('');
+    return '<div class="d-bienvenida">' +
+      '<h1>Espacio de conocimiento</h1>' +
+      '<p class="d-lectura-alcance">' + plural(lista.length, 'ficha', 'fichas') + ' con la regla, los ejemplos y las trampas del examen de cada tema. Has abierto ' + vistas + '. Elige una en el índice o sigue con la próxima.</p>' +
+      '<table class="d-tabla"><thead><tr><th>Núcleo</th><th class="num">Abiertas</th><th></th></tr></thead><tbody>' + filas + '</tbody></table>' +
+      (siguiente ? '<button type="button" class="btn primario" data-action="saber-abrir" data-id="' + esc(siguiente.id) + '">' + (vistas ? 'Seguir con' : 'Empezar con') + ': ' + esc(siguiente.titulo) + '</button>' : '') +
+      '</div>';
+  }
+
+  // ----- Progreso -----
+
+  function renderProgresoEscritorio() {
+    var pf = VISTA.progreso;
+    var pool = poolBase();
+    var ordenes = poolOrden();
+    var hayOrden = ordenes.length > 0;
+    var global = estadisticas(pool);
+    var fichasListas = DATA.fichas.filter(function (f) { return f.estado === 'lista'; });
+    var fichasVistas = fichasListas.filter(function (f) { return PROGRESO.fichasVistas.indexOf(f.id) !== -1; }).length;
+    var sims = PROGRESO.simulacros;
+    var simsOk = sims.filter(function (s) { return s.aprobado; }).length;
+    var aprobadas = DATA.preguntas.filter(function (p) { return p.aprobada; }).length;
+    var totalBanco = DATA.preguntas.length;
+    var usuario = (SESION && SESION.usuario) || '';
+
+    var resumen = '<dl class="d-resumen">' +
+      '<div><dt>Preguntas respondidas</dt><dd>' + global.respondidas + ' <small>de ' + global.total + '</small></dd></div>' +
+      '<div><dt>Acierto en el último intento</dt><dd>' + (global.respondidas ? pctDe(global.correctas, global.respondidas) + '&nbsp;%' : '—') + '</dd></div>' +
+      '<div><dt>Fichas estudiadas</dt><dd>' + fichasVistas + ' <small>de ' + fichasListas.length + '</small></dd></div>' +
+      '<div><dt>Simulacros entregados</dt><dd>' + sims.length + ' <small>' + (sims.length ? plural(simsOk, 'aprobado', 'aprobados') : '') + '</small></dd></div>' +
+      '</dl>';
+
+    var grupos = porNucleo(pool);
+    var ordenPorNucleo = porNucleo(ordenes);
+    var cuerpo = '';
+    NUCLEOS.forEach(function (n) {
+      if (pf.nucleo !== 'todos' && pf.nucleo !== n) return;
+      var porTema = {};
+      grupos[n].forEach(function (p) { (porTema[p.tema] = porTema[p.tema] || { preguntas: [], ordenes: [] }).preguntas.push(p); });
+      ordenPorNucleo[n].forEach(function (e) { (porTema[e.tema] = porTema[e.tema] || { preguntas: [], ordenes: [] }).ordenes.push(e); });
+      var filas = Object.keys(porTema).map(function (tema) {
+        var e = estadisticas(porTema[tema].preguntas);
+        return {
+          tema: tema, f: ficha(tema), e: e, ord: estadisticas(porTema[tema].ordenes),
+          dominio: pctDe(e.correctas, e.total), vista: PROGRESO.fichasVistas.indexOf(tema) !== -1
+        };
+      }).filter(function (r) {
+        return (!pf.conFalladas || r.e.falladas > 0 || r.ord.falladas > 0) && (!pf.sinEstudiar || !r.vista);
+      });
+      if (pf.orden === 'debiles') filas.sort(function (a, b) { return a.dominio - b.dominio || b.e.falladas - a.e.falladas; });
+      else filas.sort(function (a, b) { return (a.f ? a.f.orden : 999) - (b.f ? b.f.orden : 999); });
+      if (!filas.length) return;
+      var eN = estadisticas(grupos[n]);
+      var domN = pctDe(eN.correctas, eN.total);
+      cuerpo += '<tr class="grupo"><td>' + NUCLEO_LABEL[n] + '</td><td class="num">' + eN.total + '</td><td class="num">' + eN.respondidas + '</td>' +
+        '<td class="num">' + (eN.respondidas ? pctDe(eN.correctas, eN.respondidas) + '&nbsp;%' : '—') + '</td>' +
+        '<td class="dominio"><div>' + medidor(domN) + '<span class="mono">' + domN + '&nbsp;%</span></div></td>' +
+        (hayOrden ? '<td></td>' : '') + '<td></td><td></td></tr>';
+      filas.forEach(function (r) {
+        var visible = r.f && fichaVisible(r.f);
+        cuerpo += '<tr><td class="tema">' + esc(r.f ? r.f.titulo : r.tema) + (r.e.falladas ? '<span class="falladas">' + r.e.falladas + ' mal</span>' : '') + '</td>' +
+          '<td class="num">' + r.e.total + '</td><td class="num">' + r.e.respondidas + '</td>' +
+          '<td class="num">' + (r.e.respondidas ? pctDe(r.e.correctas, r.e.respondidas) + '&nbsp;%' : '—') + '</td>' +
+          '<td class="dominio"><div>' + medidor(r.dominio) + '<span class="mono">' + r.dominio + '&nbsp;%</span></div></td>' +
+          (hayOrden ? '<td class="num">' + (r.ord.total ? r.ord.correctas + '/' + r.ord.total : '—') + '</td>' : '') +
+          '<td class="estudiada">' + (r.vista ? icono('check') + '<span class="solo-lector">Estudiada</span>' : '<span class="no" aria-label="Sin estudiar">—</span>') + '</td>' +
+          '<td class="acc"><button type="button" class="btn" data-action="practica-ir" data-nucleo="' + n + '" data-tema="' + esc(r.tema) + '">Practicar</button>' +
+          (visible ? ' <button type="button" class="btn" data-action="estudiar-tema" data-tema="' + esc(r.tema) + '">Estudiar</button>' : '') + '</td></tr>';
+      });
+    });
+
+    var chips = ['todos'].concat(NUCLEOS).map(function (n) {
+      return '<button type="button" class="chip' + (pf.nucleo === n ? ' activo' : '') + '" data-action="progreso-filtro" data-clave="nucleo" data-valor="' + n + '">' + (n === 'todos' ? 'Todos' : NUCLEO_LABEL[n]) + '</button>';
+    }).join('') +
+      '<button type="button" class="chip' + (pf.conFalladas ? ' activo' : '') + '" data-action="progreso-filtro" data-clave="conFalladas" aria-pressed="' + pf.conFalladas + '">Con falladas</button>' +
+      '<button type="button" class="chip' + (pf.sinEstudiar ? ' activo' : '') + '" data-action="progreso-filtro" data-clave="sinEstudiar" aria-pressed="' + pf.sinEstudiar + '">Sin estudiar</button>';
+    var selectOrden = '<select id="progreso-orden" aria-label="Orden de la tabla">' +
+      '<option value="temario"' + (pf.orden === 'temario' ? ' selected' : '') + '>Orden del temario</option>' +
+      '<option value="debiles"' + (pf.orden === 'debiles' ? ' selected' : '') + '>Más débiles primero</option></select>';
+    var tabla = cuerpo
+      ? '<div class="tabla-ancha" style="border:0;border-radius:0;margin:0;"><table class="d-tabla d-tabla-prog"><thead><tr><th>Núcleo y tema</th><th class="num">Preguntas</th><th class="num">Respondidas</th><th class="num">Acierto</th><th>Dominio</th>' +
+        (hayOrden ? '<th class="num">Ordenar</th>' : '') + '<th>Ficha</th><th></th></tr></thead><tbody>' + cuerpo + '</tbody></table></div>'
+      : '<p class="vacio">Ningún tema coincide con estos filtros.</p>';
+
+    var avisoEjemplo = (DATA.ejemplo.banco || DATA.ejemplo.fichas)
+      ? '<div class="aviso">Estás viendo datos de ejemplo mientras se completa el banco y el espacio de conocimiento reales.</div>' : '';
+
+    var lado = '<div class="d-lado">' +
+      '<section class="d-bloque"><h3>Filtros de práctica</h3>' +
+      '<div class="toggle-fila"><div><div class="etiqueta">Solo moto</div><div class="nota">Práctica, repaso y espacio de conocimiento</div></div>' +
+      '<label class="switch"><input type="checkbox" id="filtro-moto"' + (PROGRESO.ajustes.soloMoto ? ' checked' : '') + '><span class="track"></span><span class="knob"></span></label></div>' +
+      '<div class="toggle-fila"><div><div class="etiqueta">Solo destacadas ★</div><div class="nota">Las que el profesor marcó como de examen</div></div>' +
+      '<label class="switch"><input type="checkbox" id="filtro-destacada"' + (PROGRESO.ajustes.soloDestacada ? ' checked' : '') + '><span class="track"></span><span class="knob"></span></label></div>' +
+      '<div class="toggle-fila"><div><div class="etiqueta">Modo borrador</div><div class="nota">Incluye preguntas sin aprobar · ' + aprobadas + ' de ' + totalBanco + ' aprobadas</div></div>' +
+      '<label class="switch"><input type="checkbox" id="filtro-borrador"' + (modoBorrador() ? ' checked' : '') + '><span class="track"></span><span class="knob"></span></label></div>' +
+      '</section>' +
+      '<section class="d-bloque"><h3>Cuenta</h3><p>Sesión de <strong>' + esc(usuario) + '</strong>. Tu progreso se guarda en el servidor y se ve igual en el celular.</p>' +
+      '<div class="btn-fila"><button type="button" class="btn" data-action="cerrar-sesion">Cerrar sesión</button>' +
+      '<button type="button" class="btn peligro" data-action="borrar-progreso">Borrar mi progreso</button></div></section>' +
+      '</div>';
+
+    return '<div class="d-pagina">' +
+      cabecera('Progreso', 'Cómo vas por núcleo y por tema. El dominio cuenta las preguntas que respondiste bien la última vez, sobre todas las del tema; el acierto, sobre las que ya respondiste.') +
+      avisoEjemplo + resumen +
+      '<div class="d-progreso">' +
+      '<section class="d-bloque"><div class="d-herramientas"><div class="chips-fila">' + chips + '</div>' + selectOrden + '</div>' + tabla + '</section>' +
+      lado + '</div></div>';
+  }
+
+  // ----- Ayuda de atajos -----
+
+  var FOCO_ANTES_DE_ATAJOS = null;
+  function abrirAtajos() {
+    var overlay = document.getElementById('atajos-overlay');
+    if (!overlay.hidden) return;
+    FOCO_ANTES_DE_ATAJOS = document.activeElement;
+    overlay.hidden = false;
+    overlay.querySelector('[data-action="atajos-cerrar"]').focus();
+  }
+  function cerrarAtajos() {
+    var overlay = document.getElementById('atajos-overlay');
+    if (overlay.hidden) return;
+    overlay.hidden = true;
+    if (FOCO_ANTES_DE_ATAJOS && document.contains(FOCO_ANTES_DE_ATAJOS)) FOCO_ANTES_DE_ATAJOS.focus();
+    FOCO_ANTES_DE_ATAJOS = null;
+  }
+
   // ---------- modal de confirmación ----------
 
   var confirmCallback = null;
@@ -1109,25 +2797,63 @@
   // ---------- eventos ----------
 
   document.addEventListener('click', function (ev) {
+    if (ev.target.id === 'atajos-overlay') { cerrarAtajos(); return; }
     var el = ev.target.closest('[data-action]');
     if (!el) return;
     var accion = el.dataset.action;
 
     if (accion === 'tab') { cambiarTab(el.dataset.tab); return; }
+    if (accion === 'atajos') { abrirAtajos(); return; }
+    if (accion === 'atajos-cerrar') { cerrarAtajos(); return; }
+    if (accion.indexOf('ord-') === 0) { accionOrden(accion, el); return; }
 
     if (accion === 'sim-iniciar') { iniciarSimulacro(); return; }
     if (accion === 'sim-anterior') { VISTA.simulacro.indice--; render(); return; }
     if (accion === 'sim-siguiente') { VISTA.simulacro.indice++; render(); return; }
+    if (accion === 'sim-ir') { VISTA.simulacro.indice = Number(el.dataset.indice); render(); return; }
+    if (accion === 'sim-marcar') {
+      var sm = VISTA.simulacro;
+      if (sm.status !== 'en_curso') return;
+      sm.marcadas = sm.marcadas || {};
+      var idm = sm.ordenIds[sm.indice];
+      if (sm.marcadas[idm]) delete sm.marcadas[idm];
+      else sm.marcadas[idm] = true;
+      guardarSimulacroEnCurso();
+      render();
+      return;
+    }
+    if (accion === 'sim-filtro') { VISTA.simulacro.filtro = el.dataset.filtro; render(); return; }
+    if (accion === 'sim-rev-ir') {
+      var idx = Number(el.dataset.indice);
+      if (!document.getElementById('rev-' + idx)) { VISTA.simulacro.filtro = 'todas'; render(); }
+      var destinoRev = document.getElementById('rev-' + idx);
+      if (destinoRev) destinoRev.scrollIntoView({ block: 'start' });
+      return;
+    }
     if (accion === 'sim-entregar') {
-      mostrarConfirm('¿Entregar el simulacro ahora? No podrás cambiar tus respuestas.', finalizarSimulacro);
+      var mensaje = '¿Entregar el simulacro ahora? No podrás cambiar tus respuestas.';
+      if (ESCRITORIO) {
+        var se = VISTA.simulacro;
+        var sinResponder = se.ordenIds.filter(function (id) { return se.respuestas[id] == null; }).length;
+        var nMarcadas = Object.keys(se.marcadas || {}).length;
+        var detalles = [];
+        if (sinResponder) detalles.push(plural(sinResponder, 'pregunta sin responder', 'preguntas sin responder'));
+        if (nMarcadas) detalles.push(plural(nMarcadas, 'marcada', 'marcadas') + ' para revisar');
+        if (detalles.length) mensaje = 'Tienes ' + detalles.join(' y ') + '. ' + mensaje;
+      }
+      mostrarConfirm(mensaje, finalizarSimulacro);
       return;
     }
     if (accion === 'sim-reiniciar') { VISTA.simulacro = { status: 'inicio' }; render(); return; }
     if (accion === 'sim-continuar') {
-      VISTA.simulacro.status = 'en_curso';
-      VISTA.simulacro.indice = 0;
-      VISTA.simulacro.segundos = tiempoRestante();
-      arrancarCronometro();
+      // En escritorio también se llega desde Inicio, con el simulacro ya en curso.
+      if (VISTA.simulacro.status === 'retomar') {
+        VISTA.simulacro.status = 'en_curso';
+        VISTA.simulacro.indice = 0;
+        VISTA.simulacro.segundos = tiempoRestante();
+        arrancarCronometro();
+      }
+      VISTA.tab = 'simulacro';
       render();
       return;
     }
@@ -1139,8 +2865,37 @@
       return;
     }
 
-    if (accion === 'practica-nucleo') { VISTA.practica.nucleo = el.dataset.nucleo; VISTA.practica.tema = null; VISTA.practica.status = 'seleccion'; render(); return; }
-    if (accion === 'practica-iniciar') { iniciarPractica(); return; }
+    if (accion === 'practica-nucleo') { VISTA.practica.nucleo = el.dataset.nucleo; VISTA.practica.tema = null; VISTA.practica.soloOrden = false; VISTA.practica.status = 'seleccion'; render(); return; }
+    if (accion === 'practica-iniciar') { VISTA.practica.soloOrden = false; iniciarPractica(); return; }
+    if (accion === 'practica-orden') {
+      VISTA.practica.nucleo = 'todos';
+      VISTA.practica.tema = null;
+      VISTA.practica.soloOrden = true;
+      VISTA.practica.modoRepaso = false;
+      iniciarPractica();
+      return;
+    }
+    if (accion === 'practica-ir') {
+      VISTA.practica.nucleo = el.dataset.nucleo || 'todos';
+      VISTA.practica.tema = el.dataset.tema || null;
+      VISTA.practica.soloOrden = el.dataset.orden === '1';
+      VISTA.practica.modoRepaso = false;
+      VISTA.tab = 'practica';
+      iniciarPractica();
+      return;
+    }
+    if (accion === 'practica-repetir') {
+      if (VISTA.practica.fueRepaso) practicarFalladas();
+      else iniciarPractica();
+      return;
+    }
+    if (accion === 'ajuste-chip') {
+      var clave = el.dataset.ajuste;
+      PROGRESO.ajustes[clave] = !PROGRESO.ajustes[clave];
+      guardarProgreso();
+      render();
+      return;
+    }
     if (accion === 'practica-elegir-otro') { VISTA.practica.status = 'seleccion'; render(); return; }
     if (accion === 'practica-terminar') { VISTA.practica.status = 'fin'; VISTA.practica.modoRepaso = false; render(); return; }
     if (accion === 'practica-responder') {
@@ -1158,6 +2913,7 @@
       VISTA.practica.indice++;
       VISTA.practica.respuesta = null;
       VISTA.practica.revelado = false;
+      VISTA.practica.ord = null;
       if (VISTA.practica.indice >= VISTA.practica.cola.length) {
         VISTA.practica.status = 'fin';
         VISTA.practica.modoRepaso = false;
@@ -1169,6 +2925,19 @@
     if (accion === 'estudiar-tema') { VISTA.saber.fichaId = el.dataset.tema; VISTA.tab = 'saber'; render(); return; }
     if (accion === 'saber-abrir') { VISTA.saber.fichaId = el.dataset.id; render(); return; }
     if (accion === 'saber-volver') { VISTA.saber.fichaId = null; render(); return; }
+    if (accion === 'saber-ordenar') { practicarTema(el.dataset.tema, true); return; }
+    if (accion === 'saber-seccion') {
+      var seccion = document.getElementById(el.dataset.sec);
+      if (seccion) seccion.scrollIntoView({ block: 'start' });
+      return;
+    }
+    if (accion === 'progreso-filtro') {
+      var pf = VISTA.progreso;
+      if (el.dataset.clave === 'nucleo') pf.nucleo = el.dataset.valor;
+      else pf[el.dataset.clave] = !pf[el.dataset.clave];
+      render();
+      return;
+    }
 
     if (accion === 'repasar-falladas') { practicarFalladas(); return; }
     if (accion === 'borrar-progreso') {
@@ -1219,6 +2988,7 @@
     if (ev.target.id === 'filtro-moto') { PROGRESO.ajustes.soloMoto = ev.target.checked; guardarProgreso(); render(); return; }
     if (ev.target.id === 'filtro-destacada') { PROGRESO.ajustes.soloDestacada = ev.target.checked; guardarProgreso(); render(); return; }
     if (ev.target.id === 'filtro-borrador') { PROGRESO.ajustes.modoBorrador = ev.target.checked; guardarProgreso(); render(); return; }
+    if (ev.target.id === 'progreso-orden') { VISTA.progreso.orden = ev.target.value; render(); return; }
   });
 
   document.getElementById('form-auth').addEventListener('submit', function (ev) {
@@ -1256,10 +3026,29 @@
   });
 
   document.addEventListener('keydown', function (ev) {
-    if (!SESION) return;
+    if (!SESION || !ev.key) return;
+    var overlayAtajos = document.getElementById('atajos-overlay');
+    var overlayModal = document.getElementById('modal-overlay');
+    if (ev.key === 'Escape') {
+      if (!overlayAtajos.hidden) { ev.preventDefault(); cerrarAtajos(); }
+      else if (!overlayModal.hidden) { ev.preventDefault(); cerrarConfirm(); }
+      return;
+    }
+    if (!overlayAtajos.hidden || !overlayModal.hidden) return;
+    if (ev.ctrlKey || ev.metaKey || ev.altKey) return;
     var activo = document.activeElement;
     var etiqueta = (activo && activo.tagName || '').toLowerCase();
     if (etiqueta === 'input' || etiqueta === 'select' || etiqueta === 'textarea') return;
+    if (ESCRITORIO && ev.key === '?') { ev.preventDefault(); abrirAtajos(); return; }
+    if (activo && activo.closest && activo.closest('.ord') && teclaOrden(ev, activo)) return;
+    // Actitudes: 1 a 4 eligen en la escala, en el orden en que se ve.
+    var primeraEscala = document.querySelector('.escala .opcion:not([disabled])');
+    if (primeraEscala && /^[1-4]$/.test(ev.key)) {
+      var deLaEscala = primeraEscala.parentNode.querySelectorAll('.opcion:not([disabled])');
+      var elegida = deLaEscala[Number(ev.key) - 1];
+      if (elegida) { ev.preventDefault(); elegida.click(); }
+      return;
+    }
     var letraPorTecla = { a: 'A', '1': 'A', b: 'B', '2': 'B', c: 'C', '3': 'C' };
     var letra = letraPorTecla[ev.key.toLowerCase()];
     if (letra) {
@@ -1267,10 +3056,22 @@
       if (opcion) { ev.preventDefault(); opcion.click(); }
       return;
     }
+    if (VISTA.tab === 'simulacro' && VISTA.simulacro.status === 'en_curso') {
+      var accionPorTecla = { ArrowLeft: 'sim-anterior', ArrowRight: 'sim-siguiente', m: 'sim-marcar', M: 'sim-marcar' };
+      if (accionPorTecla[ev.key]) {
+        var botonSim = document.querySelector('[data-action="' + accionPorTecla[ev.key] + '"]:not([disabled])');
+        if (botonSim) { ev.preventDefault(); botonSim.click(); }
+        return;
+      }
+    }
     if (ev.key === 'Enter') {
+      // Con el foco en un botón (la barra lateral, un tema, un puesto…), Enter
+      // lo activa como siempre; las opciones de respuesta sí pasan a "Responder".
+      if (activo && activo !== document.body && activo.matches('button, a') && !activo.matches('.opcion')) return;
       var objetivo = null;
       if (VISTA.tab === 'practica') {
         objetivo = document.querySelector('[data-action="practica-responder"]:not([disabled])') ||
+          document.querySelector('[data-action="ord-comprobar"]:not([disabled])') ||
           document.querySelector('[data-action="practica-siguiente"]');
       } else if (VISTA.tab === 'simulacro' && VISTA.simulacro.status === 'en_curso') {
         objetivo = document.querySelector('[data-action="sim-siguiente"]:not([disabled])');
@@ -1279,12 +3080,26 @@
     }
   });
 
+  function alCambiarAncho() {
+    var antes = ESCRITORIO;
+    ESCRITORIO = !!(MQ_ESCRITORIO && MQ_ESCRITORIO.matches);
+    if (antes === ESCRITORIO) return;
+    cerrarAtajos();
+    if (SESION && DATA && !document.getElementById('raiz').hidden) render();
+  }
+  if (MQ_ESCRITORIO) {
+    if (MQ_ESCRITORIO.addEventListener) MQ_ESCRITORIO.addEventListener('change', alCambiarAncho);
+    else if (MQ_ESCRITORIO.addListener) MQ_ESCRITORIO.addListener(alCambiarAncho);
+  }
+
   // ---------- arranque ----------
 
   async function arrancar() {
     var resp = await fetch('data/datos.json');
     DATA = await resp.json();
     DATA.fichas.forEach(function (f) { FICHAS_POR_ID[f.id] = f; });
+    DATA.orden = Array.isArray(DATA.orden) ? DATA.orden : [];
+    DATA.preguntas.concat(DATA.orden).forEach(function (p) { POR_ID[p.id] = p; });
 
     var yo = null;
     try {
@@ -1315,6 +3130,7 @@
         ordenIds: guardado.ordenIds,
         indice: 0,
         respuestas: guardado.respuestas || {},
+        marcadas: guardado.marcadas || {},
         horaFin: guardado.horaFin,
         segundos: restanteSeg,
         faltantes: guardado.faltantes || {}

@@ -36,7 +36,9 @@ Estado al 27/11/2026: el examen en los CALE (centros de la UNAD; en Barranquilla
 
 ## Estado (28/11/2026)
 
-- **Completo para las 11 clases vistas:** 42 fichas del espacio de conocimiento (`temario/`), 794 preguntas (`banco/`) y 150 imágenes (`recursos/`), todo revisado y aprobado.
+- **Completo para las 11 clases vistas:** 42 fichas del espacio de conocimiento (`temario/`), 794 preguntas (`banco/`), 66 ejercicios de ordenar (`banco/orden.json`, solo en Práctica y fichas, nunca en el simulacro) y 150 imágenes (`recursos/`). Todo revisado y aprobado.
+- **Diseño:** celular (por debajo de 900 px) es el original, que Hanner aprobó. Escritorio (desde 1024 px) tiene barra lateral, inicio con tarjetas, fundamento en un panel lateral, simulacro con cuadrícula 1–40 y atajos de teclado (fase 2, 28/11/2026, `coordinacion/para-simulador-fase2.md`).
+- **Trabajo pesado con la API:** desde el 28/11/2026 la fase 2 se hizo con `claude -p` y los créditos de la API (ver `CLAUDE.local.md`). Costó unos 31 USD: ordenar 9,6; revisión 4,6; escritorio 16,6.
 - **Simulador:** https://licencia.hanner.dev, en línea desde el 28/11/2026, con HTTPS de certbot. Lo arma `app/build.mjs` y lo sirve `app/server/server.mjs`. Para crear una cuenta hace falta el código de invitación (ver `CLAUDE.local.md`). Para publicar una versión: commit, push y `bash deploy/publicar.sh`.
 - **Calidad del banco:** `python coordinacion/verificar-banco.py` debe dar exit 0. El estándar del fundamento y del largo de las opciones está en `coordinacion/para-preguntas.md`.
 - **Pendiente:** los apuntes de las 4 clases que faltan (Movilidad I y V, Norma V, Señalización IV). Cuando lleguen: coordinación los verifica contra la ley y actualiza o crea fichas; preguntas escribe sobre lo nuevo; la revisora aprueba; el simulador vuelve a publicar.
@@ -62,4 +64,5 @@ Nombres al 28/11/2026, 10:15, después de un reinicio. Cada sesión sigue firman
 ## Cómo se trabaja: sesiones de Claude Code
 
 - Se desarrolla abriendo sesiones de Claude Code en esta carpeta (`claude` en la terminal, o la app de escritorio o VS Code apuntando aquí). Cada sesión carga este archivo al empezar. Se pueden tener varias abiertas a la vez.
+- **Git y publicación:** solo coordinación hace commit, push y `deploy/publicar.sh`. Las demás sesiones trabajan en su carpeta y avisan cuando terminan. Así nunca hay dos sesiones tocando git.
 - **El repositorio es público.** Nunca subir claves, contraseñas, `.env`, la base de datos ni `CLAUDE.local.md` (ver `.gitignore`). El código de invitación del simulador solo vive en el `.env` del servidor.

@@ -1,0 +1,115 @@
+[
+  {
+    "id": "EJ-ORD-001",
+    "version": 1,
+    "nucleo": "senalizacion",
+    "tema": "senalizacion.prelacion-de-senales",
+    "tipo": "orden",
+    "situacion": "En un cruce hay un semáforo, una señal de PARE, una línea pintada en el piso, una señal naranja de obra y un agente de tránsito. No todos dicen lo mismo.",
+    "enunciado": "Ordena las señales según su prelación: ¿cuál se obedece primero?",
+    "criterio": { "primero": "Se obedece primero", "ultimo": "Se obedece de último" },
+    "elementos": [
+      "Señales y órdenes de los agentes de tránsito",
+      "Señales transitorias",
+      "Semáforos",
+      "Señales verticales",
+      "Señales horizontales o demarcadas sobre la vía"
+    ],
+    "fundamento": {
+      "regla": "Agente → transitoria → semáforo → vertical → horizontal (artículo 111). Manda la señal que mejor conoce lo que pasa ahora mismo.",
+      "explicacion": "1. El agente está ahí y ve la situación real, por eso manda sobre todo lo demás. 2. La transitoria (naranja) se puso porque algo cambió por un tiempo, como una obra: va antes que el semáforo, y es la trampa más común. 3. El semáforo regula el cruce con su ciclo de luces. 4. La señal vertical es fija y permanente. 5. La marca en el piso es la última: además se borra o se tapa más fácil.",
+      "fuentes": [{ "doc": "ley-769", "ref": "art. 111" }]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": "Señalización 2",
+    "destacada": true,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "EJ-ORD-002",
+    "version": 1,
+    "nucleo": "movilidad",
+    "tema": "movilidad.protocolo-pas",
+    "tipo": "orden",
+    "situacion": "Vas en tu moto y encuentras un choque recién ocurrido con un herido en la vía.",
+    "enunciado": "Ordena los pasos del protocolo PAS.",
+    "criterio": { "primero": "Se hace primero", "ultimo": "Se hace de último" },
+    "elementos": [
+      "Proteger: ubicarte en un lugar seguro y señalizar el área",
+      "Avisar: llamar al 123 en la ciudad o al #767 en carretera",
+      "Socorrer: atender a la víctima sin causar daño adicional"
+    ],
+    "fundamento": {
+      "regla": "Proteger, Avisar, Socorrer: en ese orden (manual de la ANSV, págs. 22–23).",
+      "explicacion": "1. Primero proteger, para no sumar víctimas: ni otro choque ni que te atropellen a ti mientras ayudas. 2. Luego avisar, para que la ayuda profesional ya venga en camino. 3. Por último socorrer, mientras llega la ayuda y solo hasta donde sepas.",
+      "fuentes": [{ "doc": "manual-ansv", "ref": "págs. 22–23" }]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "EJ-ORD-003",
+    "version": 1,
+    "nucleo": "normas",
+    "tema": "normas.velocidad",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Ordena estos lugares según su velocidad máxima, del límite más bajo al más alto.",
+    "criterio": { "primero": "Límite más bajo", "ultimo": "Límite más alto" },
+    "elementos": [
+      "Zona escolar o residencial",
+      "Vía urbana",
+      "Servicio público de carga en carretera",
+      "Carretera nacional o departamental",
+      "Doble calzada sin pasos peatonales"
+    ],
+    "fundamento": {
+      "regla": "30 → 50 → 80 → 90 → 120 km/h (artículos 106 y 107). Son máximos: la autoridad puede fijar uno menor.",
+      "explicacion": "1. Zona escolar o residencial, 30 km/h: hay niños y peatones. 2. Vía urbana, 50 km/h: la ciudad nunca pasa de ahí. 3. Carga en carretera, 80 km/h: el vehículo pesado tiene su propio tope, más bajo que el de la vía. 4. Carretera nacional o departamental, 90 km/h. 5. Doble calzada sin pasos peatonales, 120 km/h: es el único sitio donde se permite.",
+      "fuentes": [{ "doc": "ley-769", "ref": "arts. 106 y 107" }]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "EJ-ORD-004",
+    "version": 1,
+    "nucleo": "normas",
+    "tema": "normas.autoridades",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Ordena las autoridades de tránsito como las lista el artículo 3, «en su orden».",
+    "criterio": { "primero": "Primera de la lista", "ultimo": "Última de la lista" },
+    "elementos": [
+      "El Ministro de Transporte",
+      "Los gobernadores y los alcaldes",
+      "Los organismos de tránsito departamentales, municipales o distritales",
+      "La Policía Nacional, por medio de la Dirección de Tránsito y Transporte",
+      "Los inspectores de policía, los inspectores de tránsito y los corregidores",
+      "La Superintendencia de Puertos y Transporte",
+      "Las Fuerzas Militares, solo donde no haya autoridad de tránsito",
+      "Los agentes de tránsito y transporte"
+    ],
+    "fundamento": {
+      "regla": "Va de lo nacional a lo local: Ministro, gobernadores y alcaldes, organismos de tránsito, Policía, inspectores, Superintendencia, Fuerzas Militares y, al final, los agentes (artículo 3).",
+      "explicacion": "1. El Ministro de Transporte encabeza la lista: el Ministerio es la autoridad suprema. 2. Siguen gobernadores y alcaldes, que ordenan el tránsito en su territorio. 3. Luego los organismos de tránsito, que son las secretarías de cada lugar. 4. La Policía Nacional, que controla las carreteras nacionales. 5. Los inspectores y corregidores, que deciden las infracciones. 6. La Superintendencia, que vigila a todos. 7. Las Fuerzas Militares, solo donde no hay otra autoridad. 8. Los agentes cierran la lista: son los que ves en la calle.",
+      "fuentes": [{ "doc": "ley-769", "ref": "art. 3" }]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 3
+  }
+]

@@ -49,6 +49,38 @@ async function cargarPreguntas() {
   return { preguntas, ejemplo: !usarReal };
 }
 
+// --- Ejercicios de ordenar (banco/orden.json) ------------------------------
+// Misma regla de aprobación que las preguntas. Si banco/orden.json todavía no
+// existe se usan los de app/ejemplo/, pero junto a un banco real nunca cuentan
+// como aprobados: solo se ven en modo borrador, con la etiqueta "ejemplo".
+
+async function cargarOrden(bancoEsEjemplo) {
+  const realFile = path.join(ROOT, 'banco', 'orden.json');
+  const usarReal = existsSync(realFile);
+  const archivo = usarReal ? realFile : path.join(EJEMPLO, 'banco', 'orden.json');
+  const revision = usarReal
+    ? path.join(ROOT, 'revision', 'banco-orden.json')
+    : path.join(EJEMPLO, 'revision', 'banco-orden.json');
+  const lista = (await readJsonIfExists(archivo)) ?? [];
+  const veredictos = (await readJsonIfExists(revision)) ?? [];
+  const orden = [];
+  for (const e of lista) {
+    const elementos = Array.isArray(e.elementos) ? e.elementos : [];
+    if (e.tipo !== 'orden' || elementos.length < 2 || new Set(elementos).size !== elementos.length) {
+      console.warn(`Aviso: el ejercicio de ordenar "${e.id}" no tiene el formato esperado y no se incluye.`);
+      continue;
+    }
+    const veredicto = veredictos.findLast((v) => v.id === e.id && v.version === e.version);
+    const aprobadoEnSuArchivo = veredicto?.veredicto === 'aprobada';
+    orden.push({
+      ...e,
+      aprobada: usarReal ? aprobadoEnSuArchivo : bancoEsEjemplo && aprobadoEnSuArchivo,
+      ejemplo: !usarReal,
+    });
+  }
+  return { orden, ejemplo: !usarReal && orden.length > 0 };
+}
+
 // --- Markdown mínimo (nuestro propio formato controlado) -----------------
 // Soporta: ## y ### encabezados, párrafos con **negrita**, listas con
 // guion o numeradas (con un nivel de anidación por indentación), tablas
@@ -315,7 +347,8 @@ async function main() {
   }
 
   const { preguntas, ejemplo: bancoEjemplo } = await cargarPreguntas();
-  for (const p of preguntas) {
+  const { orden, ejemplo: ordenEjemplo } = await cargarOrden(bancoEjemplo);
+  for (const p of [...preguntas, ...orden]) {
     if (p.imagen?.id) resolverImagen(p.imagen.id);
   }
 
@@ -331,8 +364,9 @@ async function main() {
 
   const datos = {
     generado: new Date().toISOString(),
-    ejemplo: { banco: bancoEjemplo, fichas: fichasEjemplo },
+    ejemplo: { banco: bancoEjemplo, fichas: fichasEjemplo, orden: ordenEjemplo },
     preguntas,
+    orden,
     fichas,
     imagenes: imagenesFinal,
   };
@@ -342,6 +376,7 @@ async function main() {
 
   console.log(
     `Listo: ${preguntas.length} preguntas (${bancoEjemplo ? 'ejemplo' : 'banco real'}), ` +
+      `${orden.length} ejercicios de ordenar (${ordenEjemplo ? 'ejemplo' : `${orden.filter((e) => e.aprobada).length} aprobados`}), ` +
       `${fichas.length} fichas (${fichas.filter((f) => f.estado === 'lista').length} con contenido), ` +
       `${usadas.size} imágenes.`
   );

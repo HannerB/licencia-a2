@@ -104,8 +104,26 @@ def main():
         for q in a:
             if q.get("conducta") not in ("riesgosa", "segura"):
                 falla("actitud sin conducta válida", q["id"])
+        o = [q for q in qs if q.get("tipo") == "orden"]
+        for q in o:
+            qid = q["id"]
+            el = q.get("elementos") or []
+            if not (3 <= len(el) <= 8):
+                falla("orden con menos de 3 o más de 8 elementos", qid)
+            if len(set(e.strip().lower() for e in el)) != len(el):
+                falla("orden con elementos repetidos", qid)
+            cr = q.get("criterio") or {}
+            if not cr.get("primero") or not cr.get("ultimo"):
+                falla("orden sin criterio (primero/ultimo)", qid)
+            if len(q.get("fundamento", {}).get("explicacion", "")) < 90:
+                falla("orden con explicación corta (< 90 caracteres)", qid)
+        otros = [q for q in qs if q.get("tipo") not in ("conocimiento", "actitud", "orden")]
+        for q in otros:
+            falla("tipo desconocido", q.get("id", "?"))
 
-        print(f"\n== {nombre}: {len(qs)} preguntas ({len(k)} de conocimiento, {len(a)} de actitud)")
+        n_orden = sum(1 for q in qs if q.get("tipo") == "orden")
+        extra = f", {n_orden} de ordenar" if n_orden else ""
+        print(f"\n== {nombre}: {len(qs)} preguntas ({len(k)} de conocimiento, {len(a)} de actitud{extra})")
         if k:
             dist = Counter(q.get("correcta") for q in k)
             mas_larga = sum(1 for q in k if max("ABC", key=lambda L: len(q["opciones"].get(L, ""))) == q.get("correcta"))

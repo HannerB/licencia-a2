@@ -86,6 +86,51 @@ Un archivo por núcleo: `movilidad.json`, `normas.json`, `senalizacion.json`, `v
 
 Los apuntes no son fuente por sí solos. Si un concepto solo está en los apuntes (algo explicado en clase), pon `{ "doc": "apuntes", "ref": "<clase>" }` y la revisora decide.
 
+## Ejercicios de ordenar (`banco/orden.json`)
+
+Pedido de Hanner (28/11/2026): para aprenderse las prelaciones y demás órdenes, ejercicios donde **se ordenan los elementos** en vez de elegir A, B o C.
+
+- Van en un archivo aparte, `banco/orden.json`, con ids `ORD-001`, `ORD-002`…, y veredictos en `revision/banco-orden.json`.
+- **No entran al simulacro**, porque el examen real solo trae selección múltiple y actitudes. Aparecen en **Práctica** (por núcleo y por ficha, y como un grupo propio "Ejercicios de ordenar") y desde la ficha con "Practicar este tema".
+
+```json
+{
+  "id": "ORD-001",
+  "version": 1,
+  "nucleo": "senalizacion",
+  "tema": "senalizacion.prelacion-de-senales",
+  "tipo": "orden",
+  "situacion": null,
+  "enunciado": "Ordena las señales de tránsito según su prelación: ¿cuál se obedece primero?",
+  "criterio": { "primero": "Se obedece primero", "ultimo": "Se obedece de último" },
+  "elementos": [
+    "Señales y órdenes de los agentes de tránsito",
+    "Señales transitorias",
+    "Semáforos",
+    "Señales verticales",
+    "Señales horizontales o demarcadas sobre la vía"
+  ],
+  "fundamento": {
+    "regla": "Agente → transitoria → semáforo → vertical → horizontal (artículo 111).",
+    "explicacion": "1. El agente: ve la situación real… 2. … (una frase por posición que ayude a recordarla).",
+    "fuentes": [{ "doc": "ley-769", "ref": "art. 111" }]
+  },
+  "imagen": null,
+  "origen": "ley",
+  "clase": "Señalización 2",
+  "destacada": true,
+  "moto": false,
+  "dificultad": 2
+}
+```
+
+| Campo | Regla |
+| --- | --- |
+| `elementos` | Entre 3 y 8, escritos **en el orden correcto**. La página los muestra mezclados, nunca ya ordenados. Sin repetidos. |
+| `criterio` | Qué significa estar arriba y abajo, por ejemplo "Se obedece primero" y "Se obedece de último", o "Menor multa" y "Mayor multa". La página lo muestra como etiquetas en los extremos. |
+| `fundamento.explicacion` | Una frase por posición que explique **por qué va ahí** y ayude a memorizarla (la lógica o un truco). Mínimo 90 caracteres. |
+| Calificación | Acierta si todo el orden es exacto. Al comprobar, la página marca cada posición como correcta o incorrecta y muestra el orden correcto. |
+
 ## El veredicto (`revision/banco-<nucleo>.json`)
 
 Solo la revisora escribe aquí. Es la única que aprueba.

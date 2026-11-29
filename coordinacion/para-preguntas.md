@@ -89,6 +89,31 @@ Reglas:
 - Pídelas en `banco/imagenes-pedidas.json` con `{ "id", "descripcion", "referencia", "usada_en": [...] }`. Si es una señal, la referencia es el código y la página del Manual de Señalización 2024.
 - Pon el `id` en la pregunta aunque la imagen todavía no exista. La hace `licencia-f5`.
 
+## Ejercicios de ordenar (pedido de Hanner, 28/11/2026)
+
+Hanner quiere aprenderse las **prelaciones** y demás órdenes ordenando los elementos él mismo. El formato está en `coordinacion/formato.md` ("Ejercicios de ordenar"): van en `banco/orden.json` con ids `ORD-`, no entran al simulacro, y cada uno verifica su orden en la fuente.
+
+Qué cubrir (cada orden, varias veces: completo, por partes de 3 a 5 elementos, y al revés, de último a primero):
+
+| Tema (`tema`) | Orden | Fuente |
+| --- | --- | --- |
+| `senalizacion.prelacion-de-senales` | Prelación de las señales (5) | art. 111 |
+| `normas.autoridades` | Autoridades de tránsito "en su orden" (8; también por partes) | art. 3 |
+| `senalizacion.la-via` | Clasificación de vías para la prelación: urbanas (13) y rurales (7), en partes de 4 a 6 | art. 105 |
+| `normas.leyes-y-codigo` | Orden de actores que dio el profe (peatones → … → pasajeros), **marcado de clase** en el fundamento | apuntes Normas 2 |
+| `senalizacion.semaforos` | Luces del semáforo vertical, de arriba abajo | manual ANSV, glosario |
+| `movilidad.protocolo-pas` | Proteger → Avisar → Socorrer, y lo que va en cada paso | manual ANSV págs. 22–23 |
+| `normas.infracciones-y-multas` | Letras por valor de la multa (A 4, G 6, B 8, C 15, D 30, E 45) | art. 131 |
+| `normas.alcohol-y-sustancias` | Grados por mg (0 → 3); sanciones de un mismo grado según la vez; multas que escalan | art. 152 |
+| `movilidad.conduccion-preventiva` | Distancia de seguridad según la velocidad | art. 108 |
+| `normas.comparendo-y-procedimiento` | Pasos y plazos del procedimiento del comparendo | arts. 135–136 |
+| `normas.velocidad` | Límites de menor a mayor (30 escolar, 50 urbana, 80 carga, 90 carretera, 120 doble calzada) | arts. 106–107 |
+| `vehiculo.puesta-en-marcha` y `vehiculo.moto-frenos-abs-cbs` | Secuencias del manual que tengan un orden real (no inventes órdenes) | manual ANSV |
+| Otros | Cualquier orden real que encuentres en las fichas (títulos del Código, prelación en intersecciones, etc.) | la ficha |
+
+- `explicacion`: una frase por posición que explique por qué va ahí o un truco para recordarla. Es lo que hace que se aprenda.
+- Antes de entregar, `python coordinacion/verificar-banco.py orden` debe dar 0 fallas.
+
 ## Lo que no haces
 
 - No escribes fuera de `banco/`.

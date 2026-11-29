@@ -1,0 +1,2425 @@
+[
+  {
+    "id": "ORD-001",
+    "version": 1,
+    "nucleo": "senalizacion",
+    "tema": "senalizacion.prelacion-de-senales",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Ordena las señales de tránsito según su prelación: ¿cuál se obedece primero?",
+    "criterio": {
+      "primero": "Se obedece primero",
+      "ultimo": "Se obedece de último"
+    },
+    "elementos": [
+      "Señales y órdenes de los agentes de tránsito",
+      "Señales transitorias",
+      "Semáforos",
+      "Señales verticales",
+      "Señales horizontales o demarcadas sobre la vía"
+    ],
+    "fundamento": {
+      "regla": "Agente → transitoria → semáforo → vertical → horizontal (artículo 111).",
+      "explicacion": "1. El agente de tránsito: está ahí y ve lo que pasa en ese momento (un choque, un trancón), así que puede mandar algo distinto a cualquier señal. 2. Las señales transitorias (las naranjas): se pusieron porque algo cambió por un tiempo, como una obra, y por eso mandan sobre las fijas; es la trampa más común, porque van antes que el semáforo. 3. El semáforo: regula el cruce con su ciclo de luces y manda sobre las señales de poste y de piso. 4. Las señales verticales (de poste): son fijas y permanentes. 5. Las horizontales (pintadas en el piso): van de últimas, y además se borran o se tapan con facilidad. Truco: manda la señal que mejor conoce lo que está pasando ahora.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 111"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": "Señalización 2",
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "ORD-002",
+    "version": 1,
+    "nucleo": "senalizacion",
+    "tema": "senalizacion.prelacion-de-senales",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Ordena las señales al revés: desde la que tiene menos prelación hasta la que tiene más.",
+    "criterio": {
+      "primero": "Menos prelación",
+      "ultimo": "Más prelación"
+    },
+    "elementos": [
+      "Señales horizontales o demarcadas sobre la vía",
+      "Señales verticales",
+      "Semáforos",
+      "Señales transitorias",
+      "Señales y órdenes de los agentes de tránsito"
+    ],
+    "fundamento": {
+      "regla": "De menor a mayor prelación: horizontal → vertical → semáforo → transitoria → agente (el artículo 111 leído al revés).",
+      "explicacion": "1. Las horizontales (pintadas en el piso): son las que menos mandan; se borran y se tapan fácil. 2. Las verticales (de poste): son fijas y permanentes, y mandan sobre la pintura del piso. 3. El semáforo: manda sobre las señales fijas del cruce; por ejemplo, sobre un PARE de poste. 4. Las transitorias (naranjas): un cambio temporal, como una obra, manda incluso sobre el semáforo. 5. El agente de tránsito: está por encima de todo, porque ve la situación real en ese momento.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 111"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": "Señalización 2",
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "ORD-003",
+    "version": 1,
+    "nucleo": "senalizacion",
+    "tema": "senalizacion.prelacion-de-senales",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Ordena estas tres señales de mayor a menor prelación.",
+    "criterio": {
+      "primero": "Se obedece primero",
+      "ultimo": "Se obedece de último"
+    },
+    "elementos": [
+      "Señales y órdenes de los agentes de tránsito",
+      "Señales transitorias",
+      "Semáforos"
+    ],
+    "fundamento": {
+      "regla": "Los tres primeros puestos del artículo 111: agente, transitoria, semáforo.",
+      "explicacion": "1. El agente: siempre va primero, incluso por encima de un semáforo en verde. 2. La señal transitoria (naranja): si una obra cambia el paso, se obedece aunque el semáforo diga otra cosa; es la que más se confunde. 3. El semáforo: queda tercero, detrás del agente y de la transitoria, pero por encima de las señales de poste y de las pintadas en el piso.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 111"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": "Señalización 2",
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "ORD-004",
+    "version": 1,
+    "nucleo": "senalizacion",
+    "tema": "senalizacion.prelacion-de-senales",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "En un cruce sin agente ni obras, ordena estas tres señales de mayor a menor prelación.",
+    "criterio": {
+      "primero": "Se obedece primero",
+      "ultimo": "Se obedece de último"
+    },
+    "elementos": [
+      "Semáforos",
+      "Señales verticales",
+      "Señales horizontales o demarcadas sobre la vía"
+    ],
+    "fundamento": {
+      "regla": "Los tres últimos puestos del artículo 111: semáforo, vertical, horizontal.",
+      "explicacion": "1. El semáforo: si funciona, manda sobre las otras dos; por ejemplo, sobre un PARE de poste en el mismo cruce. 2. La señal vertical (de poste): manda sobre lo pintado en el piso cuando dicen cosas distintas. 3. La horizontal (pintada en el piso): es la de menor prelación de todas las señales de tránsito.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 111"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": "Señalización 2",
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "ORD-005",
+    "version": 1,
+    "nucleo": "senalizacion",
+    "tema": "senalizacion.prelacion-de-senales",
+    "tipo": "orden",
+    "situacion": "Vas en tu moto por una avenida de Barranquilla donde están haciendo obras. No hay ningún agente de tránsito a la vista.",
+    "enunciado": "Ordena estas señales de la que más manda a la que menos.",
+    "criterio": {
+      "primero": "Manda más",
+      "ultimo": "Manda menos"
+    },
+    "elementos": [
+      "Señales transitorias",
+      "Semáforos",
+      "Señales verticales",
+      "Señales horizontales o demarcadas sobre la vía"
+    ],
+    "fundamento": {
+      "regla": "Sin agente, manda la transitoria; después, semáforo, vertical y horizontal (artículo 111).",
+      "explicacion": "1. La señal transitoria: es naranja y está ahí por la obra; cambia por un tiempo el uso normal de la vía (artículo 110), así que manda sobre todo lo demás cuando no hay agente. 2. El semáforo: manda sobre las señales fijas, pero cede ante la transitoria. 3. La vertical (de poste): manda sobre lo pintado. 4. La horizontal (en el piso): es la última; en una obra, además, suele quedar tapada o desactualizada.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "arts. 110 y 111"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": "Señalización 2",
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "ORD-006",
+    "version": 1,
+    "nucleo": "senalizacion",
+    "tema": "senalizacion.prelacion-de-senales",
+    "tipo": "orden",
+    "situacion": "En un cruce con obras, Daniela ve cuatro señales que no coinciden: una flecha pintada en el piso que indica seguir derecho, un semáforo en verde, una señal naranja de desvío y una señal de poste que permite seguir derecho.",
+    "enunciado": "Ordena las señales que ve Daniela, de la que debe obedecer primero a la que obedece de último.",
+    "criterio": {
+      "primero": "Se obedece primero",
+      "ultimo": "Se obedece de último"
+    },
+    "elementos": [
+      "La señal naranja de desvío",
+      "El semáforo en verde",
+      "La señal de poste que permite seguir derecho",
+      "La flecha pintada en el piso"
+    ],
+    "fundamento": {
+      "regla": "Transitoria → semáforo → vertical → horizontal: Daniela toma el desvío (artículo 111).",
+      "explicacion": "1. La señal naranja de desvío: es transitoria, y la transitoria manda sobre el semáforo; por eso Daniela toma el desvío aunque el semáforo esté en verde. 2. El semáforo en verde: manda sobre las señales fijas, pero no sobre la transitoria. 3. La señal de poste: es vertical y queda por debajo del semáforo. 4. La flecha del piso: es horizontal, la de menor prelación.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "arts. 110 y 111"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": "Señalización 2",
+    "destacada": false,
+    "moto": false,
+    "dificultad": 3
+  },
+  {
+    "id": "ORD-007",
+    "version": 1,
+    "nucleo": "senalizacion",
+    "tema": "senalizacion.prelacion-de-senales",
+    "tipo": "orden",
+    "situacion": "Un sábado hay concierto cerca del estadio. En el cruce hay un agente de tránsito dirigiendo el tráfico, un semáforo, una línea de PARE pintada, una señal de poste y unos conos con una señal naranja de vía cerrada.",
+    "enunciado": "Ordena estas señales de la que menos manda a la que más manda.",
+    "criterio": {
+      "primero": "Manda menos",
+      "ultimo": "Manda más"
+    },
+    "elementos": [
+      "La línea de PARE pintada en el piso",
+      "La señal de poste",
+      "El semáforo",
+      "La señal naranja de vía cerrada",
+      "Las señas del agente de tránsito"
+    ],
+    "fundamento": {
+      "regla": "Al revés del artículo 111: piso → poste → semáforo → transitoria → agente.",
+      "explicacion": "1. La línea pintada en el piso: es horizontal, la que menos manda. 2. La señal de poste: es vertical y manda sobre la pintura. 3. El semáforo: manda sobre las dos señales fijas. 4. La señal naranja de vía cerrada: es transitoria, puesta solo para el evento, y manda sobre el semáforo. 5. Las señas del agente: mandan sobre todo; si el agente te hace seguir con el semáforo en rojo, le obedeces a él.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 111"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": "Señalización 2",
+    "destacada": false,
+    "moto": false,
+    "dificultad": 3
+  },
+  {
+    "id": "ORD-008",
+    "version": 1,
+    "nucleo": "normas",
+    "tema": "normas.autoridades",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "El artículo 3 de la Ley 769 enumera las autoridades de tránsito «en su orden». Ordénalas como aparecen en la ley.",
+    "criterio": {
+      "primero": "Primera de la lista del art. 3",
+      "ultimo": "Última de la lista del art. 3"
+    },
+    "elementos": [
+      "El Ministro de Transporte",
+      "Los gobernadores y los alcaldes",
+      "Los organismos de tránsito departamentales, municipales o distritales",
+      "La Policía Nacional (Dirección de Tránsito y Transporte)",
+      "Los inspectores de policía y de tránsito, y los corregidores",
+      "La Superintendencia de Puertos y Transporte",
+      "Las Fuerzas Militares (solo donde no haya autoridad de tránsito)",
+      "Los agentes de tránsito y transporte"
+    ],
+    "fundamento": {
+      "regla": "Ministro → gobernadores y alcaldes → organismos de tránsito → Policía → inspectores → Superintendencia → Fuerzas Militares → agentes (artículo 3).",
+      "explicacion": "1. El Ministro de Transporte: encabeza la lista, y el Ministerio es la autoridad suprema de tránsito (artículo 1). 2. Los gobernadores y los alcaldes: después de la Nación vienen los jefes del departamento y del municipio. 3. Los organismos de tránsito: las secretarías de tránsito de esos departamentos, municipios y distritos. 4. La Policía Nacional (Dirección de Tránsito y Transporte): controla sobre todo las carreteras nacionales. 5. Los inspectores de policía y de tránsito y los corregidores: son los que deciden las infracciones en la audiencia. 6. La Superintendencia de Puertos y Transporte (hoy Superintendencia de Transporte): vigila y controla a autoridades y organismos. 7. Las Fuerzas Militares: van casi al final porque solo regulan el tránsito donde no hay autoridad de tránsito. 8. Los agentes de tránsito y transporte: los de la calle cierran la lista. La ley dice «en su orden» pero no explica cada puesto; para memorizarlo: «Mi Gata Olga Pide Iguana, Salmón, Fresas y Atún» (Ministro, Gobernadores, Organismos, Policía, Inspectores, Superintendencia, Fuerzas Militares, Agentes).",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 3 y parágrafos 3 y 5"
+        },
+        {
+          "doc": "ley-769",
+          "ref": "art. 1"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": "Señalización 2",
+    "destacada": true,
+    "moto": false,
+    "dificultad": 3
+  },
+  {
+    "id": "ORD-009",
+    "version": 1,
+    "nucleo": "normas",
+    "tema": "normas.autoridades",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Ordena las autoridades de tránsito del artículo 3 al revés: desde la última de la lista hasta la primera.",
+    "criterio": {
+      "primero": "Última de la lista del art. 3",
+      "ultimo": "Primera de la lista del art. 3"
+    },
+    "elementos": [
+      "Los agentes de tránsito y transporte",
+      "Las Fuerzas Militares (solo donde no haya autoridad de tránsito)",
+      "La Superintendencia de Puertos y Transporte",
+      "Los inspectores de policía y de tránsito, y los corregidores",
+      "La Policía Nacional (Dirección de Tránsito y Transporte)",
+      "Los organismos de tránsito departamentales, municipales o distritales",
+      "Los gobernadores y los alcaldes",
+      "El Ministro de Transporte"
+    ],
+    "fundamento": {
+      "regla": "Al revés: agentes → Fuerzas Militares → Superintendencia → inspectores → Policía → organismos de tránsito → gobernadores y alcaldes → Ministro (artículo 3).",
+      "explicacion": "1. Los agentes de tránsito y transporte: son los últimos de la lista, aunque sean los que más ves en la calle. 2. Las Fuerzas Militares: penúltimas, porque solo actúan donde no hay autoridad de tránsito (parágrafo 5). 3. La Superintendencia de Puertos y Transporte: la que vigila y controla a autoridades y organismos (parágrafo 3). 4. Los inspectores de policía y de tránsito y los corregidores: deciden las infracciones en la audiencia. 5. La Policía Nacional (Dirección de Tránsito y Transporte): justo en la mitad, y cuida las carreteras nacionales. 6. Los organismos de tránsito: las secretarías de tránsito de cada departamento, municipio o distrito. 7. Los gobernadores y los alcaldes: los jefes del territorio, justo debajo del Ministro. 8. El Ministro de Transporte: el primero de la lista; el Ministerio es la autoridad suprema (artículo 1). Leída de abajo hacia arriba, la frase es la misma: «Mi Gata Olga Pide Iguana, Salmón, Fresas y Atún».",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 3 y parágrafos 3 y 5"
+        },
+        {
+          "doc": "ley-769",
+          "ref": "art. 1"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": "Señalización 2",
+    "destacada": false,
+    "moto": false,
+    "dificultad": 3
+  },
+  {
+    "id": "ORD-010",
+    "version": 1,
+    "nucleo": "normas",
+    "tema": "normas.autoridades",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Ordena estas cuatro autoridades de tránsito según el puesto que ocupan en la lista del artículo 3.",
+    "criterio": {
+      "primero": "Más arriba en la lista",
+      "ultimo": "Más abajo en la lista"
+    },
+    "elementos": [
+      "El Ministro de Transporte",
+      "Los gobernadores y los alcaldes",
+      "Los organismos de tránsito departamentales, municipales o distritales",
+      "La Policía Nacional (Dirección de Tránsito y Transporte)"
+    ],
+    "fundamento": {
+      "regla": "Los cuatro primeros puestos del artículo 3: Ministro, gobernadores y alcaldes, organismos de tránsito y Policía Nacional.",
+      "explicacion": "1. El Ministro de Transporte: siempre primero; el Ministerio es la autoridad suprema de tránsito (artículo 1). 2. Los gobernadores y los alcaldes: se baja de la Nación al departamento y al municipio. 3. Los organismos de tránsito: las secretarías de tránsito que funcionan en esos departamentos, municipios y distritos. 4. La Policía Nacional, a través de su Dirección de Tránsito y Transporte: cierra la primera mitad de la lista. Truco: «Mi Gata Olga Pide…».",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 3"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": "Señalización 2",
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "ORD-011",
+    "version": 1,
+    "nucleo": "normas",
+    "tema": "normas.autoridades",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Ordena estas cinco autoridades de tránsito como aparecen en la segunda parte de la lista del artículo 3.",
+    "criterio": {
+      "primero": "Más arriba en la lista",
+      "ultimo": "Más abajo en la lista"
+    },
+    "elementos": [
+      "La Policía Nacional (Dirección de Tránsito y Transporte)",
+      "Los inspectores de policía y de tránsito, y los corregidores",
+      "La Superintendencia de Puertos y Transporte",
+      "Las Fuerzas Militares (solo donde no haya autoridad de tránsito)",
+      "Los agentes de tránsito y transporte"
+    ],
+    "fundamento": {
+      "regla": "Del 4.º al 8.º puesto del artículo 3: Policía, inspectores, Superintendencia, Fuerzas Militares y agentes.",
+      "explicacion": "1. La Policía Nacional (Dirección de Tránsito y Transporte): es la 4.ª y abre esta parte. 2. Los inspectores de policía y de tránsito y los corregidores: los que deciden las infracciones en la audiencia. 3. La Superintendencia de Puertos y Transporte: vigila y controla a las autoridades y a los organismos de tránsito. 4. Las Fuerzas Militares: solo actúan donde no hay autoridad de tránsito; por eso van casi al final. 5. Los agentes de tránsito y transporte: los últimos de la lista. Truco para esta parte: «…Pide Iguana, Salmón, Fresas y Atún».",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 3 y parágrafos 3 y 5"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": "Señalización 2",
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "ORD-012",
+    "version": 1,
+    "nucleo": "normas",
+    "tema": "normas.autoridades",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "No están todas: ordena estas cuatro autoridades según el puesto que tienen en el artículo 3.",
+    "criterio": {
+      "primero": "Más arriba en la lista",
+      "ultimo": "Más abajo en la lista"
+    },
+    "elementos": [
+      "El Ministro de Transporte",
+      "La Policía Nacional (Dirección de Tránsito y Transporte)",
+      "La Superintendencia de Puertos y Transporte",
+      "Los agentes de tránsito y transporte"
+    ],
+    "fundamento": {
+      "regla": "Ministro (1.º), Policía (4.º), Superintendencia (6.º) y agentes (8.º), según el artículo 3.",
+      "explicacion": "1. El Ministro de Transporte: puesto 1; el Ministerio es la autoridad suprema de tránsito. 2. La Policía Nacional (Dirección de Tránsito y Transporte): puesto 4, justo en la mitad. 3. La Superintendencia de Puertos y Transporte: puesto 6; va después de la Policía y de los inspectores, aunque es la que vigila a todos. 4. Los agentes de tránsito y transporte: puesto 8, cierran la lista. La que más se confunde es la Superintendencia: por vigilar a los demás, se tiende a ponerla arriba.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 3 y parágrafo 3"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": "Señalización 2",
+    "destacada": false,
+    "moto": false,
+    "dificultad": 3
+  },
+  {
+    "id": "ORD-013",
+    "version": 1,
+    "nucleo": "normas",
+    "tema": "normas.leyes-y-codigo",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Según lo visto en clase, ordena a los actores viales en el orden que dio el profe.",
+    "criterio": {
+      "primero": "Primero en el orden de clase",
+      "ultimo": "Último en el orden de clase"
+    },
+    "elementos": [
+      "Peatones",
+      "Ciclistas y motociclistas",
+      "Conductores (de servicio público y particular)",
+      "Agentes de tránsito",
+      "Pasajeros"
+    ],
+    "fundamento": {
+      "regla": "⚠️ De clase: peatones → ciclistas y motociclistas → conductores → agentes de tránsito → pasajeros. La ley (artículo 1) los nombra, pero no los ordena.",
+      "explicacion": "⚠️ Este orden es de clase: el artículo 1 de la Ley 769 solo nombra a los actores, sin orden de prelación; si el examen de la escuela lo pregunta, es este. 1. Peatones: primero, porque son los más vulnerables y el artículo 1 pide proteger «especialmente» a los peatones. 2. Ciclistas y motociclistas: junto con el peatón son los tres actores vulnerables que se vieron en la clase de Movilidad 2 (Movilidad segura y sostenible). 3. Conductores (de servicio público y particular): manejan el vehículo, que es el que genera el peligro. 4. Agentes de tránsito: los que regulan y controlan la vía. 5. Pasajeros: cierran la lista. Truco: empieza y termina con P (Peatones… Pasajeros).",
+      "fuentes": [
+        {
+          "doc": "apuntes",
+          "ref": "Normas de tránsito 2"
+        },
+        {
+          "doc": "ley-769",
+          "ref": "art. 1"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "apuntes",
+    "clase": "Normas 2",
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "ORD-014",
+    "version": 1,
+    "nucleo": "normas",
+    "tema": "normas.leyes-y-codigo",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Según lo visto en clase, ordena a los actores viales al revés: del último al primero del orden que dio el profe.",
+    "criterio": {
+      "primero": "Último en el orden de clase",
+      "ultimo": "Primero en el orden de clase"
+    },
+    "elementos": [
+      "Pasajeros",
+      "Agentes de tránsito",
+      "Conductores (de servicio público y particular)",
+      "Ciclistas y motociclistas",
+      "Peatones"
+    ],
+    "fundamento": {
+      "regla": "⚠️ De clase, al revés: pasajeros → agentes de tránsito → conductores → ciclistas y motociclistas → peatones.",
+      "explicacion": "⚠️ De clase: la ley no ordena a los actores (artículo 1); este es el orden del profe, leído al revés. 1. Pasajeros: son los últimos del orden de clase. 2. Agentes de tránsito: van justo antes de los pasajeros. 3. Conductores (de servicio público y particular): quedan en la mitad. 4. Ciclistas y motociclistas: segundos en el orden del profe; con el peatón, son los actores vulnerables. 5. Peatones: los primeros, los más vulnerables y a quienes la ley pide proteger especialmente. Recuerda: P al principio y P al final.",
+      "fuentes": [
+        {
+          "doc": "apuntes",
+          "ref": "Normas de tránsito 2"
+        },
+        {
+          "doc": "ley-769",
+          "ref": "art. 1"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "apuntes",
+    "clase": "Normas 2",
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "ORD-015",
+    "version": 1,
+    "nucleo": "normas",
+    "tema": "normas.leyes-y-codigo",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Según lo visto en clase, ¿quiénes encabezan el orden de actores que dio el profe? Ordena estos tres.",
+    "criterio": {
+      "primero": "Primero en el orden de clase",
+      "ultimo": "Tercero en el orden de clase"
+    },
+    "elementos": [
+      "Peatones",
+      "Ciclistas y motociclistas",
+      "Conductores (de servicio público y particular)"
+    ],
+    "fundamento": {
+      "regla": "⚠️ De clase: los tres primeros son peatones, ciclistas y motociclistas, y conductores.",
+      "explicacion": "⚠️ De clase: la ley nombra a los actores en el artículo 1, pero no los ordena; este es el orden del profe. 1. Peatones: primero, porque son los más vulnerables y la ley pide proteger especialmente a los peatones. 2. Ciclistas y motociclistas: van segundos; junto con el peatón son los tres actores vulnerables que se vieron en la clase de Movilidad 2 (Movilidad segura y sostenible). 3. Conductores, de servicio público y particular: van después de los vulnerables, porque manejan el vehículo que genera el riesgo. Del más frágil al que maneja el vehículo.",
+      "fuentes": [
+        {
+          "doc": "apuntes",
+          "ref": "Normas de tránsito 2"
+        },
+        {
+          "doc": "ley-769",
+          "ref": "art. 1"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "apuntes",
+    "clase": "Normas 2",
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "ORD-016",
+    "version": 1,
+    "nucleo": "normas",
+    "tema": "normas.leyes-y-codigo",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Ordena los cuatro títulos del Código Nacional de Tránsito (Ley 769 de 2002) como aparecen en la ley.",
+    "criterio": {
+      "primero": "Título I",
+      "ultimo": "Título IV"
+    },
+    "elementos": [
+      "Disposiciones generales",
+      "Régimen nacional de tránsito",
+      "Normas de comportamiento",
+      "Sanciones y procedimientos"
+    ],
+    "fundamento": {
+      "regla": "I Disposiciones generales (arts. 1–11) → II Régimen nacional de tránsito (12–54) → III Normas de comportamiento (55–121) → IV Sanciones y procedimientos (122–170).",
+      "explicacion": "1. Título I, Disposiciones generales: abre el Código con los principios, las definiciones y las autoridades (artículos 1 a 11). 2. Título II, Régimen nacional de tránsito: los papeles, como la licencia de conducción, la licencia de tránsito, el SOAT, las placas y la revisión técnico-mecánica (12 a 54). 3. Título III, Normas de comportamiento: cómo se circula, desde el artículo 55; el profe lo marcó como el más importante. 4. Título IV, Sanciones y procedimientos: lo que pasa si incumples, con las multas y el comparendo (122 a 170). Truco: quién manda, qué papeles necesitas, cómo te comportas y qué pasa si no cumples.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "Títulos I a IV"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": "Señalización 2",
+    "destacada": true,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "ORD-017",
+    "version": 1,
+    "nucleo": "normas",
+    "tema": "normas.leyes-y-codigo",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Ordena los títulos del Código Nacional de Tránsito al revés, del último al primero.",
+    "criterio": {
+      "primero": "Título IV",
+      "ultimo": "Título I"
+    },
+    "elementos": [
+      "Sanciones y procedimientos",
+      "Normas de comportamiento",
+      "Régimen nacional de tránsito",
+      "Disposiciones generales"
+    ],
+    "fundamento": {
+      "regla": "IV Sanciones y procedimientos → III Normas de comportamiento → II Régimen nacional de tránsito → I Disposiciones generales.",
+      "explicacion": "1. Sanciones y procedimientos (Título IV, artículos 122 a 170): cierra el Código con las multas, el comparendo y la alcoholemia. 2. Normas de comportamiento (Título III, 55 a 121): las reglas para circular, el título más importante según el profe. 3. Régimen nacional de tránsito (Título II, 12 a 54): licencias, SOAT, placas y revisión técnico-mecánica. 4. Disposiciones generales (Título I, 1 a 11): principios, definiciones y autoridades, el comienzo de todo. Al revés: primero lo que pasa si incumples y al final quién manda.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "Títulos I a IV"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": "Señalización 2",
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "ORD-018",
+    "version": 1,
+    "nucleo": "normas",
+    "tema": "normas.leyes-y-codigo",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Ordena estos temas según el número del artículo de la Ley 769 donde están, del más bajo al más alto.",
+    "criterio": {
+      "primero": "Artículo más bajo",
+      "ultimo": "Artículo más alto"
+    },
+    "elementos": [
+      "Autoridades de tránsito",
+      "Comportamiento del conductor, pasajero o peatón",
+      "Normas específicas para motocicletas",
+      "Prelación de las señales",
+      "Multas por tipo de infracción",
+      "Grados de alcoholemia"
+    ],
+    "fundamento": {
+      "regla": "Art. 3 autoridades → 55 comportamiento → 96 motos → 111 prelación de señales → 131 multas → 152 alcoholemia.",
+      "explicacion": "1. Autoridades de tránsito: artículo 3, en el Título I, al comienzo del Código. 2. Comportamiento del conductor, pasajero o peatón: artículo 55, el que abre el Título III. 3. Normas específicas para motocicletas: artículo 96, el de la A2, que reescribió la Ley 2251 de 2022. 4. Prelación de las señales: artículo 111, en el capítulo de señales de tránsito. 5. Multas: artículo 131, ya en el Título IV, con las letras A a G. 6. Grados de alcoholemia: artículo 152, con la tabla de sanciones por alcohol. Truco: el Código va de quién manda (Título I) a cómo te comportas (Título III) y termina en las sanciones (Título IV).",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "arts. 3, 55, 96, 111, 131 y 152"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": "Normas 2",
+    "destacada": false,
+    "moto": false,
+    "dificultad": 3
+  },
+  {
+    "id": "ORD-019",
+    "version": 1,
+    "nucleo": "normas",
+    "tema": "normas.leyes-y-codigo",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Ordena estas normas de la más antigua a la más reciente.",
+    "criterio": {
+      "primero": "Más antigua",
+      "ultimo": "Más reciente"
+    },
+    "elementos": [
+      "Estatuto Nacional de Transporte",
+      "Código Nacional de Tránsito",
+      "Reforma que reescribió las multas del artículo 131",
+      "Ley de cero tolerancia al alcohol",
+      "Ley Julián Esteban (sistema seguro)",
+      "Ley de los organismos de apoyo y los CEA"
+    ],
+    "fundamento": {
+      "regla": "Ley 336 de 1996 → Ley 769 de 2002 → Ley 1383 de 2010 → Ley 1696 de 2013 → Ley 2251 de 2022 → Ley 2283 de 2023.",
+      "explicacion": "1. Estatuto Nacional de Transporte: Ley 336 de 1996, la más antigua; regula el transporte (el servicio público), no el tránsito. 2. Código Nacional de Tránsito: Ley 769 de 2002. 3. La gran reforma del Código: Ley 1383 de 2010, que reescribió, entre otros, el artículo 131 de las multas. 4. Ley de cero tolerancia: Ley 1696 de 2013, que cambió el artículo 152 y sanciona desde 20 mg. 5. Ley Julián Esteban: Ley 2251 de 2022, la del sistema seguro y los límites de 50 y 30 km/h. 6. Ley de los CEA: Ley 2283 de 2023, la más reciente de las seis. Truco: en estas seis leyes, a mayor número, más reciente (336, 769, 1383, 1696, 2251, 2283).",
+      "fuentes": [
+        {
+          "doc": "otra",
+          "ref": "Ley 336 de 1996, Estatuto Nacional de Transporte",
+          "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0336_1996.html"
+        },
+        {
+          "doc": "ley-769",
+          "ref": "encabezado; notas de los arts. 131 (Ley 1383 de 2010), 152 (Ley 1696 de 2013) y 12 (Ley 2283 de 2023)"
+        },
+        {
+          "doc": "ley-2251",
+          "ref": "título (Ley Julián Esteban)"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": "Normas 2",
+    "destacada": false,
+    "moto": false,
+    "dificultad": 3
+  },
+  {
+    "id": "ORD-020",
+    "version": 1,
+    "nucleo": "senalizacion",
+    "tema": "senalizacion.semaforos",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "En un semáforo vertical, ¿en qué orden van las luces de arriba hacia abajo?",
+    "criterio": {
+      "primero": "Arriba",
+      "ultimo": "Abajo"
+    },
+    "elementos": [
+      "Roja",
+      "Amarilla",
+      "Verde"
+    ],
+    "fundamento": {
+      "regla": "Semáforo vertical: rojo arriba, amarillo en el medio y verde abajo.",
+      "explicacion": "1. Roja: arriba; truco: la orden más importante, detenerse, va en lo más alto. 2. Amarilla: en el medio, igual que en el ciclo, donde es la transición entre el verde y el rojo. 3. Verde: abajo. El orden es fijo en todos los semáforos verticales, así que aunque no distingas bien un color, sabes cuál está encendida por su posición.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "glosario, pág. 123"
+        },
+        {
+          "doc": "manual-senalizacion",
+          "ref": "pág. 393 (despliegue vertical)"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "ORD-021",
+    "version": 1,
+    "nucleo": "senalizacion",
+    "tema": "senalizacion.semaforos",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Ahora al revés: ordena las luces de un semáforo vertical de abajo hacia arriba.",
+    "criterio": {
+      "primero": "Abajo",
+      "ultimo": "Arriba"
+    },
+    "elementos": [
+      "Verde",
+      "Amarilla",
+      "Roja"
+    ],
+    "fundamento": {
+      "regla": "De abajo hacia arriba: verde, amarillo, rojo.",
+      "explicacion": "1. Verde: es la luz de abajo, la de vía libre. 2. Amarilla: siempre en el medio, entre el verde y el rojo. 3. Roja: la de arriba, la que ordena detenerse. Truco: leído de abajo hacia arriba, el semáforo va en el mismo orden en que cambian las luces cuando se acaba el verde: verde, amarillo, rojo.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "glosario, pág. 123"
+        },
+        {
+          "doc": "manual-senalizacion",
+          "ref": "pág. 393 (despliegue vertical)"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "ORD-022",
+    "version": 1,
+    "nucleo": "senalizacion",
+    "tema": "senalizacion.semaforos",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Algunos semáforos se instalan acostados (horizontales). ¿En qué orden van sus luces de izquierda a derecha?",
+    "criterio": {
+      "primero": "Izquierda",
+      "ultimo": "Derecha"
+    },
+    "elementos": [
+      "Roja",
+      "Amarilla",
+      "Verde"
+    ],
+    "fundamento": {
+      "regla": "El semáforo horizontal conserva el orden: rojo a la izquierda, amarillo en el medio y verde a la derecha.",
+      "explicacion": "1. Roja: a la izquierda; el Manual de Señalización dice que el horizontal mantiene el mismo orden de colores del vertical, con el rojo en el extremo izquierdo. 2. Amarilla: en el medio, igual que en el vertical. 3. Verde: a la derecha. Truco: se lee como un texto, de izquierda a derecha, en el mismo orden que el vertical de arriba hacia abajo. El horizontal se usa cuando no hay espacio suficiente por encima para que pasen los vehículos altos.",
+      "fuentes": [
+        {
+          "doc": "manual-senalizacion",
+          "ref": "pág. 393 (despliegue horizontal)"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "ORD-023",
+    "version": 1,
+    "nucleo": "senalizacion",
+    "tema": "senalizacion.semaforos",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Empezando por el verde, ordena las luces del semáforo en el orden en que se encienden.",
+    "criterio": {
+      "primero": "Se enciende primero",
+      "ultimo": "Se enciende de último"
+    },
+    "elementos": [
+      "Verde: vía libre",
+      "Amarilla: atención, va a cambiar",
+      "Roja: detenerse"
+    ],
+    "fundamento": {
+      "regla": "Verde → amarillo → rojo: el amarillo es la transición entre «siga» y «pare».",
+      "explicacion": "1. Verde: vía libre; puedes seguir si el cruce está despejado. 2. Amarilla: avisa que viene el cambio; no se arranca ni se acelera, y si ya estás dentro del cruce terminas de pasar (artículo 118). 3. Roja: te detienes sin pisar la raya del paso peatonal o, si no está pintada, a dos metros del semáforo. El amarillo no es para acelerar: es el puente entre el verde y el rojo.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "glosario, pág. 123"
+        },
+        {
+          "doc": "ley-769",
+          "ref": "art. 118"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "ORD-024",
+    "version": 1,
+    "nucleo": "movilidad",
+    "tema": "movilidad.protocolo-pas",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "En un siniestro con heridos, ¿en qué orden se aplican los pasos del protocolo PAS?",
+    "criterio": {
+      "primero": "Se hace primero",
+      "ultimo": "Se hace de último"
+    },
+    "elementos": [
+      "Proteger",
+      "Avisar",
+      "Socorrer"
+    ],
+    "fundamento": {
+      "regla": "P-A-S: Proteger, Avisar, Socorrer, en ese orden (manual de la ANSV, pág. 22).",
+      "explicacion": "1. Proteger: primero aseguras la escena (te ubicas en un lugar seguro y señalizas) para que no haya un segundo choque ni otra víctima, que podrías ser tú. 2. Avisar: luego llamas al 123 en la ciudad o al #767 en carretera, para que la ayuda profesional ya venga en camino. 3. Socorrer: por último atiendes a la víctima mientras llega la ayuda, según lo que sepas y sin causar daño adicional. El nombre es la clave: las letras P-A-S ya vienen en orden.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "págs. 22–23"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "ORD-025",
+    "version": 1,
+    "nucleo": "movilidad",
+    "tema": "movilidad.protocolo-pas",
+    "tipo": "orden",
+    "situacion": "Camilo va en su moto por una carretera del Atlántico y encuentra un choque: un motociclista está en el piso, herido.",
+    "enunciado": "Ordena lo que debe hacer Camilo, de lo primero a lo último.",
+    "criterio": {
+      "primero": "Lo primero",
+      "ultimo": "Lo último"
+    },
+    "elementos": [
+      "Ubicarse en un lugar seguro, evaluar los riesgos y señalizar el área",
+      "Llamar al #767, decir dónde está con un punto de referencia y seguir las instrucciones",
+      "Hacer contacto con el herido y ayudarlo según su capacidad, sin causar daño adicional"
+    ],
+    "fundamento": {
+      "regla": "Proteger (escena segura y señalizada) → Avisar (#767 en carretera) → Socorrer (ayuda inicial sin daño adicional).",
+      "explicacion": "1. Proteger: Camilo primero se pone a salvo y señaliza el área, para reducir la probabilidad de otro choque encima del primero. 2. Avisar: en carretera el número es el #767 (en la ciudad, el 123); da un punto de referencia, su número de teléfono y sigue lo que le diga el operador. 3. Socorrer: solo entonces atiende al herido con la ayuda inicial que sepa dar, sin causar daño adicional; si no sabe primeros auxilios, lo acompaña hasta que lleguen los socorristas.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "págs. 22–23"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "ORD-026",
+    "version": 1,
+    "nucleo": "movilidad",
+    "tema": "movilidad.protocolo-pas",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Ordena estas seis acciones del protocolo PAS, desde la primera hasta la última.",
+    "criterio": {
+      "primero": "Primera acción",
+      "ultimo": "Última acción"
+    },
+    "elementos": [
+      "Ubicarte en un lugar seguro y evaluar los riesgos de la escena",
+      "Señalizar el área para evitar otro siniestro",
+      "Llamar al 123 (ciudad) o al #767 (carretera)",
+      "Seguir las instrucciones del operador de emergencias",
+      "Hacer contacto con la víctima",
+      "Dar la ayuda inicial según tu capacidad, sin causar daño adicional"
+    ],
+    "fundamento": {
+      "regla": "Dos acciones por paso: Proteger (lugar seguro, señalizar) → Avisar (llamar, seguir instrucciones) → Socorrer (contacto, ayuda inicial).",
+      "explicacion": "1. Ubicarte en un lugar seguro y evaluar los riesgos: es lo primero de Proteger, porque no puedes ayudar si te atropellan a ti. 2. Señalizar el área: cierra Proteger; con triángulos o lámparas a una distancia que les dé tiempo a los demás de frenar o de esquivar. 3. Llamar al 123 o al #767: empieza Avisar, con la escena ya protegida. 4. Seguir las instrucciones del operador: termina Avisar; también le das tu ubicación y tu número. 5. Hacer contacto con la víctima: empieza Socorrer, cuando la ayuda ya viene en camino. 6. Dar la ayuda inicial: lo último, solo hasta donde sepas y sin causar daño adicional. Truco: P-A-S, dos acciones en cada letra.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "págs. 22–23 y 84"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "ORD-027",
+    "version": 1,
+    "nucleo": "movilidad",
+    "tema": "movilidad.protocolo-pas",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Ordena los pasos del protocolo PAS al revés: del último que se hace al primero.",
+    "criterio": {
+      "primero": "Se hace de último",
+      "ultimo": "Se hace primero"
+    },
+    "elementos": [
+      "Socorrer",
+      "Avisar",
+      "Proteger"
+    ],
+    "fundamento": {
+      "regla": "Al revés: Socorrer, Avisar, Proteger. Socorrer va de último, nunca de primero.",
+      "explicacion": "1. Socorrer: es lo último; la tentación es correr hacia la víctima, pero sin una escena segura puedes terminar siendo otra víctima. 2. Avisar: va en la mitad; llamas al 123 o al #767 cuando la escena ya está protegida. 3. Proteger: es lo primero que se hace: lugar seguro, evaluar los riesgos y señalizar. Al revés se lee S-A-P; al derecho, P-A-S.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "págs. 22–23"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "ORD-028",
+    "version": 1,
+    "nucleo": "normas",
+    "tema": "normas.infracciones-y-multas",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Ordena los tipos de infracción del artículo 131 según el valor de su multa, de la más barata a la más cara.",
+    "criterio": {
+      "primero": "Menor multa",
+      "ultimo": "Mayor multa"
+    },
+    "elementos": [
+      "Tipo A (vehículos no automotores o de tracción animal)",
+      "Tipo G (vehículos eléctricos livianos, como las patinetas)",
+      "Tipo B",
+      "Tipo C",
+      "Tipo D",
+      "Tipo E"
+    ],
+    "fundamento": {
+      "regla": "A 4 → G 6 → B 8 → C 15 → D 30 → E 45 SMDLV. La F (alcohol) va aparte: su multa sale del artículo 152.",
+      "explicacion": "1. A, 4 SMDLV: la más barata; es para bicicletas, triciclos y vehículos de tracción animal. 2. G, 6 SMDLV: la letra más nueva (Ley 2486 de 2025) y la que rompe el orden alfabético, porque vale menos que la B. 3. B, 8 SMDLV: faltas como no llevar la licencia consigo o tenerla vencida. 4. C, 15 SMDLV: por ejemplo, el celular sin manos libres o el exceso de velocidad. 5. D, 30 SMDLV: conductas de alto riesgo, como pasarse el semáforo en rojo o ir en contravía. 6. E, 45 SMDLV: la más cara, como llevar personas junto con explosivos. Truco: 4, 8, 15, 30, 45 es la escalera de la A a la E, y la G se mete entre la A y la B.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 131, literales A a G"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": "Normas 2",
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "ORD-029",
+    "version": 2,
+    "nucleo": "normas",
+    "tema": "normas.infracciones-y-multas",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Ordena los tipos de infracción del artículo 131 de la multa más alta a la más baja.",
+    "criterio": {
+      "primero": "Mayor multa",
+      "ultimo": "Menor multa"
+    },
+    "elementos": [
+      "Tipo E",
+      "Tipo D",
+      "Tipo C",
+      "Tipo B",
+      "Tipo G (vehículos eléctricos livianos, como las patinetas)",
+      "Tipo A (vehículos no automotores o de tracción animal)"
+    ],
+    "fundamento": {
+      "regla": "E 45 → D 30 → C 15 → B 8 → G 6 → A 4 SMDLV. La F (alcohol) va aparte: su multa sale del artículo 152, desde 90 SMDLV.",
+      "explicacion": "1. E, 45 SMDLV: la más alta de las multas fijas del artículo 131, como transportar personas junto con sustancias peligrosas (E.4). 2. D, 30 SMDLV: alto riesgo, como pasarse el rojo (D.4) o conducir sin haber sacado nunca la licencia (D.1). 3. C, 15 SMDLV: la mitad de la D, como no usar el cinturón (C.6). 4. B, 8 SMDLV: documentos y condiciones del vehículo, como llevar la licencia vencida (B.2). 5. G, 6 SMDLV: patinetas eléctricas y similares; queda entre la B y la A aunque sea la última letra. 6. A, 4 SMDLV: la más baja, para bicicletas y vehículos de tracción animal.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 131, literales A a G"
+        },
+        {
+          "doc": "ley-769",
+          "ref": "art. 131 literal F y art. 152"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": "Normas 2",
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "ORD-030",
+    "version": 2,
+    "nucleo": "normas",
+    "tema": "normas.infracciones-y-multas",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "La letra G se agregó en 2025. Ordena estas cuatro letras de menor a mayor multa para ver dónde queda.",
+    "criterio": {
+      "primero": "Menor multa",
+      "ultimo": "Mayor multa"
+    },
+    "elementos": [
+      "Tipo A (vehículos no automotores o de tracción animal)",
+      "Tipo G (vehículos eléctricos livianos, como las patinetas)",
+      "Tipo B",
+      "Tipo C"
+    ],
+    "fundamento": {
+      "regla": "A 4 → G 6 → B 8 → C 15 SMDLV: la G va entre la A y la B.",
+      "explicacion": "1. A, 4 SMDLV: sigue siendo la más barata, para vehículos no automotores como la bicicleta. 2. G, 6 SMDLV: aunque es la última letra del artículo 131, su multa es la segunda más baja; es para patinetas eléctricas y otros vehículos eléctricos livianos (Ley 2486 de 2025). 3. B, 8 SMDLV: el doble de la A. 4. C, 15 SMDLV: casi el doble de la B. La trampa es ordenar por el abecedario: la G no va al final.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 131, literales A, B, C y G"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": "Normas 2",
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "ORD-031",
+    "version": 2,
+    "nucleo": "normas",
+    "tema": "normas.infracciones-y-multas",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Ordena estas conductas según la multa que trae cada una, de la más barata a la más cara.",
+    "criterio": {
+      "primero": "Menor multa",
+      "ultimo": "Mayor multa"
+    },
+    "elementos": [
+      "Ir en bicicleta por el andén",
+      "Ir en patineta eléctrica sin casco",
+      "Conducir la moto sin llevar consigo la licencia",
+      "Hablar por celular sin manos libres mientras conduces",
+      "Pasarse un semáforo en rojo",
+      "Llevar pasajeros junto con explosivos en el mismo vehículo"
+    ],
+    "fundamento": {
+      "regla": "A.4 (4) → G.10 (6) → B.1 (8) → C.38 (15) → D.4 (30) → E.4 (45 SMDLV).",
+      "explicacion": "1. Bicicleta por el andén: A.4, 4 SMDLV; la A es para vehículos no automotores. 2. Patineta eléctrica sin casco: G.10, 6 SMDLV, y además se inmoviliza la patineta. 3. Sin llevar la licencia consigo: B.1, 8 SMDLV. 4. Celular sin manos libres: C.38, 15 SMDLV. 5. Pasarse el rojo: D.4, 30 SMDLV, una de las de alto riesgo. 6. Personas junto con explosivos: E.4, 45 SMDLV, la más cara de estas seis (la F, por alcohol, va aparte: su multa sale del artículo 152), con suspensión de la licencia e inmovilización. Para ordenarlas, primero ubica la letra de cada conducta y luego aplica A 4, G 6, B 8, C 15, D 30, E 45.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 131: A.4, G.10, B.1, C.38, D.4 y E.4"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": "Normas 2",
+    "destacada": false,
+    "moto": false,
+    "dificultad": 3
+  },
+  {
+    "id": "ORD-032",
+    "version": 1,
+    "nucleo": "normas",
+    "tema": "normas.infracciones-y-multas",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Ordena estas infracciones de la multa más alta a la más baja.",
+    "criterio": {
+      "primero": "Mayor multa",
+      "ultimo": "Menor multa"
+    },
+    "elementos": [
+      "Conducir sin haber sacado nunca la licencia",
+      "No usar el cinturón de seguridad",
+      "Llevar a un niño de 8 años en el asiento de adelante",
+      "Ir en patineta eléctrica por el andén",
+      "Montar en bicicleta agarrado de un bus en marcha"
+    ],
+    "fundamento": {
+      "regla": "D.1 (30) → C.6 (15) → B.22 (8) → G.3 (6) → A.2 (4 SMDLV).",
+      "explicacion": "1. Sin haber sacado nunca la licencia: D.1, 30 SMDLV, y el vehículo queda inmovilizado hasta que lo retire alguien con licencia; no la confundas con no llevarla consigo (B.1, 8 SMDLV). 2. Sin cinturón: C.6, 15 SMDLV. 3. Niño menor de 10 años adelante: B.22, 8 SMDLV. 4. Patineta eléctrica por el andén: G.3, 6 SMDLV. 5. Bicicleta agarrada de otro vehículo: A.2, 4 SMDLV, la letra más barata. La trampa está en la primera: «sin licencia» puede ser B.1 o D.1, y aquí es D.1 porque nunca la sacó.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 131: D.1, C.6, B.22, G.3, A.2 y B.1"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": "Normas 2",
+    "destacada": false,
+    "moto": false,
+    "dificultad": 3
+  },
+  {
+    "id": "ORD-033",
+    "version": 1,
+    "nucleo": "normas",
+    "tema": "normas.infracciones-y-multas",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Ordena estas infracciones que puede cometer un motociclista, de la más barata a la más cara.",
+    "criterio": {
+      "primero": "Menor multa",
+      "ultimo": "Mayor multa"
+    },
+    "elementos": [
+      "Conducir la moto con la licencia vencida",
+      "Llevar al acompañante sin casco",
+      "Adelantar en una curva"
+    ],
+    "fundamento": {
+      "regla": "Licencia vencida B.2 (8) → acompañante sin casco C.24 (15) → adelantar en curva D.6 (30 SMDLV).",
+      "explicacion": "1. Licencia vencida: B.2, 8 SMDLV; la licencia existe, pero no está al día. 2. Acompañante sin casco: es incumplir las normas de las motos, C.24, 15 SMDLV, y además se inmoviliza la moto (artículo 94). 3. Adelantar en una curva: D.6, 30 SMDLV, porque no ves lo que viene de frente; es de las conductas de alto riesgo. Fíjate en la escalera: B 8, C 15 (casi el doble) y D 30 (el doble de la C).",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 131: B.2, C.24 y D.6"
+        },
+        {
+          "doc": "ley-769",
+          "ref": "art. 94"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": "Normas 2",
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ORD-034",
+    "version": 1,
+    "nucleo": "normas",
+    "tema": "normas.alcohol-y-sustancias",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Ordena estos resultados de una prueba de alcoholemia, del que tiene menos alcohol en la sangre al que tiene más.",
+    "criterio": {
+      "primero": "Menos alcohol",
+      "ultimo": "Más alcohol"
+    },
+    "elementos": [
+      "Resultado negativo",
+      "Grado cero",
+      "Primer grado de embriaguez",
+      "Segundo grado de embriaguez",
+      "Tercer grado de embriaguez"
+    ],
+    "fundamento": {
+      "regla": "Negativo (menos de 20) → grado 0 (20–39) → grado 1 (40–99) → grado 2 (100–149) → grado 3 (150 o más), en mg de etanol por 100 ml de sangre.",
+      "explicacion": "1. Negativo: menos de 20 mg; por debajo de ese límite la prueba se considera negativa (Resolución 1844). 2. Grado cero: de 20 a 39 mg; ya hay sanción, por eso se habla de cero tolerancia. 3. Primer grado: de 40 a 99 mg. 4. Segundo grado: de 100 a 149 mg. 5. Tercer grado: 150 mg o más, el más alto. Los límites que hay que memorizar: 20, 40, 100 y 150.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 152, numerales 1 a 4"
+        },
+        {
+          "doc": "res-1844",
+          "ref": "num. 7.3.3.1"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": "Normas 3",
+    "destacada": true,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "ORD-035",
+    "version": 1,
+    "nucleo": "normas",
+    "tema": "normas.alcohol-y-sustancias",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Ordena estos rangos de alcoholemia del grado más alto al más bajo.",
+    "criterio": {
+      "primero": "Tercer grado",
+      "ultimo": "Grado cero"
+    },
+    "elementos": [
+      "150 mg o más",
+      "De 100 a 149 mg",
+      "De 40 a 99 mg",
+      "De 20 a 39 mg"
+    ],
+    "fundamento": {
+      "regla": "150 o más = grado 3; 100–149 = grado 2; 40–99 = grado 1; 20–39 = grado 0 (mg de etanol por 100 ml de sangre, artículo 152).",
+      "explicacion": "1. 150 mg o más: tercer grado de embriaguez, el más alto; la primera vez ya son 10 años de suspensión. 2. De 100 a 149 mg: segundo grado. 3. De 40 a 99 mg: primer grado. 4. De 20 a 39 mg: grado cero, el más bajo, pero ya con sanción: suspensión de 1 año la primera vez. Por debajo de 20 mg la prueba es negativa.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 152, numerales 1 a 4"
+        },
+        {
+          "doc": "res-1844",
+          "ref": "num. 7.3.3.1"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": "Normas 3",
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "ORD-036",
+    "version": 1,
+    "nucleo": "normas",
+    "tema": "normas.alcohol-y-sustancias",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Para el grado cero de alcoholemia (20 a 39 mg), ordena las sanciones según la vez: de la primera a la tercera.",
+    "criterio": {
+      "primero": "Primera vez",
+      "ultimo": "Tercera vez"
+    },
+    "elementos": [
+      "Suspensión de 1 año, multa de 90 SMDLV, 20 horas comunitarias y 1 día de inmovilización",
+      "Suspensión de 1 año, multa de 135 SMDLV, 20 horas comunitarias y 1 día de inmovilización",
+      "Suspensión de 3 años, multa de 180 SMDLV, 30 horas comunitarias y 3 días de inmovilización"
+    ],
+    "fundamento": {
+      "regla": "Grado 0: 1.ª vez, 1 año y 90 SMDLV; 2.ª vez, 1 año y 135; 3.ª vez, 3 años y 180 (artículo 152, numeral 1).",
+      "explicacion": "1. Primera vez: suspensión de 1 año y 90 SMDLV; es la sanción más baja de toda la tabla. 2. Segunda vez: la suspensión sigue en 1 año y las horas y la inmovilización no cambian; lo único que sube es la multa, a 135 SMDLV (90 más la mitad). 3. Tercera vez: salta a 3 años, 180 SMDLV, 30 horas y 3 días, las mismas sanciones del grado 1 la primera vez. La pista para distinguir las dos primeras es la multa: 90 y 135.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 152, numeral 1"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": "Normas 3",
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "ORD-037",
+    "version": 1,
+    "nucleo": "normas",
+    "tema": "normas.alcohol-y-sustancias",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "En el primer grado de embriaguez (40 a 99 mg), ordena las sanciones según la vez, de la primera a la tercera.",
+    "criterio": {
+      "primero": "Primera vez",
+      "ultimo": "Tercera vez"
+    },
+    "elementos": [
+      "Suspensión de 3 años y multa de 180 SMDLV",
+      "Suspensión de 6 años y multa de 270 SMDLV",
+      "Cancelación de la licencia y multa de 360 SMDLV"
+    ],
+    "fundamento": {
+      "regla": "Primer grado: 3 años y 180 → 6 años y 270 → cancelación y 360 (artículo 152, numeral 2).",
+      "explicacion": "1. Primera vez: suspensión de 3 años y 180 SMDLV, con 30 horas comunitarias y 3 días de inmovilización. 2. Segunda vez: la suspensión se duplica a 6 años y la multa sube a 270 SMDLV, con 50 horas y 5 días. 3. Tercera vez: ya no es suspensión sino cancelación, con 360 SMDLV, 60 horas y 10 días de inmovilización. En el primer grado, la cancelación llega a la tercera vez.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 152, numeral 2"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": "Normas 3",
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "ORD-038",
+    "version": 1,
+    "nucleo": "normas",
+    "tema": "normas.alcohol-y-sustancias",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "En el segundo grado de embriaguez (100 a 149 mg), ordena las sanciones de la primera vez a la tercera.",
+    "criterio": {
+      "primero": "Primera vez",
+      "ultimo": "Tercera vez"
+    },
+    "elementos": [
+      "Suspensión de 5 años y multa de 360 SMDLV",
+      "Suspensión de 10 años y multa de 540 SMDLV",
+      "Cancelación de la licencia y multa de 720 SMDLV"
+    ],
+    "fundamento": {
+      "regla": "Segundo grado: 5 años y 360 → 10 años y 540 → cancelación y 720 (artículo 152, numeral 3).",
+      "explicacion": "1. Primera vez: suspensión de 5 años y 360 SMDLV, con 40 horas comunitarias y 6 días de inmovilización. 2. Segunda vez: la suspensión se duplica a 10 años y la multa sube a 540 SMDLV, con 60 horas y 10 días. 3. Tercera vez: cancelación, 720 SMDLV, 80 horas y 20 días de inmovilización. Fíjate que la multa de la primera vez (360) es la misma de la tercera vez del grado 1: cada grado arranca donde terminó el anterior.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 152, numeral 3"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": "Normas 3",
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "ORD-039",
+    "version": 1,
+    "nucleo": "normas",
+    "tema": "normas.alcohol-y-sustancias",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "En el tercer grado de embriaguez (150 mg o más), ordena las sanciones de la primera vez a la tercera.",
+    "criterio": {
+      "primero": "Primera vez",
+      "ultimo": "Tercera vez"
+    },
+    "elementos": [
+      "Suspensión de 10 años y multa de 720 SMDLV",
+      "Cancelación de la licencia y multa de 1.080 SMDLV",
+      "Cancelación de la licencia y multa de 1.440 SMDLV"
+    ],
+    "fundamento": {
+      "regla": "Tercer grado: 10 años y 720 → cancelación y 1.080 → cancelación y 1.440 (artículo 152, numeral 4).",
+      "explicacion": "1. Primera vez: suspensión de 10 años y 720 SMDLV, con 50 horas comunitarias y 10 días de inmovilización. 2. Segunda vez: ya es cancelación desde la segunda vez, con 1.080 SMDLV, 80 horas y 20 días. 3. Tercera vez: cancelación con la multa más alta de la tabla, 1.440 SMDLV, 90 horas y 20 días. Entre la segunda y la tercera, las dos son cancelación: la diferencia está en la multa.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 152, numeral 4"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": "Normas 3",
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "ORD-040",
+    "version": 1,
+    "nucleo": "normas",
+    "tema": "normas.alcohol-y-sustancias",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Ordena estos casos de alcohol de la multa más baja a la más alta.",
+    "criterio": {
+      "primero": "Multa más baja",
+      "ultimo": "Multa más alta"
+    },
+    "elementos": [
+      "Grado 0, primera vez",
+      "Grado 1, primera vez",
+      "Grado 2, primera vez",
+      "Grado 3, primera vez",
+      "Negarse a hacer la prueba"
+    ],
+    "fundamento": {
+      "regla": "Primera vez: 90 → 180 → 360 → 720 SMDLV; negarse a la prueba: 1.440, la multa máxima (artículo 152 y su parágrafo 3).",
+      "explicacion": "1. Grado 0, primera vez: 90 SMDLV, el punto de partida. 2. Grado 1, primera vez: 180 SMDLV, el doble. 3. Grado 2, primera vez: 360 SMDLV, otra vez el doble. 4. Grado 3, primera vez: 720 SMDLV, el doble del anterior. 5. Negarse a la prueba: 1.440 SMDLV, más cancelación de la licencia y 20 días hábiles de inmovilización; negarse nunca sale más barato que soplar. Truco: en la primera vez, cada grado duplica la multa del anterior.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 152, numerales 1 a 4 y parágrafo 3"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": "Normas 3",
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "ORD-041",
+    "version": 1,
+    "nucleo": "normas",
+    "tema": "normas.alcohol-y-sustancias",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Ordena estos casos de alcohol según lo que le pasa a la licencia, de la sanción más leve a la más dura.",
+    "criterio": {
+      "primero": "Sanción más leve para la licencia",
+      "ultimo": "Sanción más dura para la licencia"
+    },
+    "elementos": [
+      "Grado 0, primera vez",
+      "Grado 1, primera vez",
+      "Grado 2, primera vez",
+      "Grado 1, segunda vez",
+      "Grado 3, primera vez",
+      "Grado 3, segunda vez"
+    ],
+    "fundamento": {
+      "regla": "Suspensión de 1, 3, 5, 6 y 10 años; la cancelación es lo más duro (artículo 152).",
+      "explicacion": "1. Grado 0, primera vez: suspensión de 1 año, la más corta. 2. Grado 1, primera vez: suspensión de 3 años. 3. Grado 2, primera vez: suspensión de 5 años. 4. Grado 1, segunda vez: suspensión de 6 años; ojo, es más larga que la del grado 2 la primera vez, porque en la segunda vez la suspensión se duplica. 5. Grado 3, primera vez: suspensión de 10 años. 6. Grado 3, segunda vez: cancelación; ya no es por un tiempo, y al ser por reincidir con alcohol, solo se puede pedir otra licencia pasados 25 años (artículo 26).",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 152, numerales 1 a 4"
+        },
+        {
+          "doc": "ley-769",
+          "ref": "art. 26"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": "Normas 3",
+    "destacada": false,
+    "moto": false,
+    "dificultad": 3
+  },
+  {
+    "id": "ORD-042",
+    "version": 1,
+    "nucleo": "normas",
+    "tema": "normas.alcohol-y-sustancias",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Ordena estos casos de alcohol según los días hábiles que queda inmovilizado el vehículo, de menos a más.",
+    "criterio": {
+      "primero": "Menos días de inmovilización",
+      "ultimo": "Más días de inmovilización"
+    },
+    "elementos": [
+      "Grado 0, primera vez",
+      "Grado 1, primera vez",
+      "Grado 1, segunda vez",
+      "Grado 2, primera vez",
+      "Grado 1, tercera vez",
+      "Grado 2, tercera vez"
+    ],
+    "fundamento": {
+      "regla": "Inmovilización de 1, 3, 5, 6, 10 y 20 días hábiles según el grado y la vez (artículo 152).",
+      "explicacion": "1. Grado 0, primera vez: 1 día hábil, el mínimo. 2. Grado 1, primera vez: 3 días. 3. Grado 1, segunda vez: 5 días. 4. Grado 2, primera vez: 6 días, uno más que el grado 1 la segunda vez. 5. Grado 1, tercera vez: 10 días; la tercera vez del grado 1 pasa por encima del grado 2 la primera vez. 6. Grado 2, tercera vez: 20 días, el máximo de la tabla, igual que el grado 3 desde la segunda vez y que negarse a la prueba. Con alcohol el vehículo siempre se inmoviliza (artículo 131, literal F).",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 152, numerales 1 a 3"
+        },
+        {
+          "doc": "ley-769",
+          "ref": "art. 131, literal F"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": "Normas 3",
+    "destacada": false,
+    "moto": false,
+    "dificultad": 3
+  },
+  {
+    "id": "ORD-043",
+    "version": 1,
+    "nucleo": "normas",
+    "tema": "normas.alcohol-y-sustancias",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Ordena estos casos de alcohol según las horas de acciones comunitarias que impone la ley, de menos a más.",
+    "criterio": {
+      "primero": "Menos horas",
+      "ultimo": "Más horas"
+    },
+    "elementos": [
+      "Grado 0, primera vez",
+      "Grado 1, primera vez",
+      "Grado 2, primera vez",
+      "Grado 1, segunda vez",
+      "Grado 2, segunda vez",
+      "Grado 3, tercera vez"
+    ],
+    "fundamento": {
+      "regla": "Acciones comunitarias: 20, 30, 40, 50, 60 y hasta 90 horas (artículo 152).",
+      "explicacion": "1. Grado 0, primera vez: 20 horas, el mínimo. 2. Grado 1, primera vez: 30 horas. 3. Grado 2, primera vez: 40 horas; en la primera vez, cada grado suma 10 horas. 4. Grado 1, segunda vez: 50 horas, más que el grado 2 la primera vez. 5. Grado 2, segunda vez: 60 horas. 6. Grado 3, tercera vez: 90 horas, el máximo de toda la tabla. Son acciones comunitarias para la prevención de la conducción bajo el influjo del alcohol o de otras sustancias.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 152, numerales 1 a 4"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": "Normas 3",
+    "destacada": false,
+    "moto": false,
+    "dificultad": 3
+  },
+  {
+    "id": "ORD-044",
+    "version": 1,
+    "nucleo": "normas",
+    "tema": "normas.alcohol-y-sustancias",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Ordena los pasos de la prueba de alcoholemia con alcohosensor, según la guía de Medicina Legal.",
+    "criterio": {
+      "primero": "Primer paso",
+      "ultimo": "Último paso"
+    },
+    "elementos": [
+      "Entrevista: preguntar si bebió, fumó o vomitó en los últimos 15 minutos",
+      "Si lo hizo, esperar 15 minutos",
+      "Primera medición, con una boquilla nueva",
+      "Segunda medición, entre 2 y 10 minutos después, si la primera dio 20 mg o más"
+    ],
+    "fundamento": {
+      "regla": "Entrevista → espera de 15 minutos si hace falta → primera medición → segunda medición entre 2 y 10 minutos después (Resolución 1844 de 2015).",
+      "explicacion": "1. Entrevista: antes de medir, el agente le pregunta a la persona, entre otras cosas, si bebió, fumó o vomitó hace poco. 2. Espera de 15 minutos: si respondió que sí, se espera para asegurar que el resultado sea confiable. 3. Primera medición: siempre con una boquilla desechable nueva, que se le muestra a la persona antes de usarla. 4. Segunda medición: solo si la primera dio 20 mg o más; se hace entre 2 y 10 minutos después, y si pasa menos o más tiempo hay que repetir las mediciones. Un resultado menor de 20 mg se considera negativo.",
+      "fuentes": [
+        {
+          "doc": "res-1844",
+          "ref": "num. 7.3.1.2.2, 7.3.1.2.3, 7.3.2.1, 7.3.2.8 y 7.3.3.1"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": "Normas 3",
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "ORD-045",
+    "version": 1,
+    "nucleo": "normas",
+    "tema": "normas.velocidad",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Ordena estos límites máximos de velocidad de la ley, del más bajo al más alto.",
+    "criterio": {
+      "primero": "Límite más bajo",
+      "ultimo": "Límite más alto"
+    },
+    "elementos": [
+      "Zonas escolares y residenciales",
+      "Vías urbanas",
+      "Servicio público de carga en carretera",
+      "Carreteras nacionales y departamentales",
+      "Doble calzada sin pasos peatonales"
+    ],
+    "fundamento": {
+      "regla": "30 (escolar y residencial) → 50 (urbana) → 80 (carga) → 90 (carretera) → 120 km/h (doble calzada sin pasos peatonales), artículos 106 y 107.",
+      "explicacion": "1. Zonas escolares y residenciales: 30 km/h, el más bajo, porque ahí hay niños y peatones. 2. Vías urbanas: 50 km/h como máximo (Ley 2251 de 2022). 3. Servicio público de carga: 80 km/h en carretera, aunque la vía permita más. 4. Carreteras nacionales y departamentales: 90 km/h. 5. Doble calzada sin pasos peatonales: 120 km/h, el más alto, solo donde la vía no tiene pasos peatonales en su diseño. Son máximos: la autoridad puede fijar un límite menor y señalizarlo.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "arts. 106 y 107"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "ORD-046",
+    "version": 1,
+    "nucleo": "normas",
+    "tema": "normas.velocidad",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Ordena estos límites de velocidad del más alto al más bajo.",
+    "criterio": {
+      "primero": "Límite más alto",
+      "ultimo": "Límite más bajo"
+    },
+    "elementos": [
+      "Doble calzada sin pasos peatonales",
+      "Carreteras nacionales y departamentales",
+      "Servicio público de carga en carretera",
+      "Vías urbanas",
+      "Zonas escolares y residenciales"
+    ],
+    "fundamento": {
+      "regla": "120 → 90 → 80 → 50 → 30 km/h (artículos 106 y 107, cambiados por la Ley 2251 de 2022).",
+      "explicacion": "1. Doble calzada sin pasos peatonales: 120 km/h, el único límite por encima de 90. 2. Carreteras nacionales y departamentales: 90 km/h. 3. Servicio público de carga: 80 km/h, 10 menos que el resto en carretera. 4. Vías urbanas: 50 km/h; ⚠️ no 80 ni 60, que son los límites viejos que todavía trae la resolución del Ministerio en la C.29: manda la ley. 5. Zonas escolares y residenciales: 30 km/h, el más bajo de los cinco. Truco: 120, 90, 80, 50, 30, de la doble calzada al colegio.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "arts. 106 y 107"
+        },
+        {
+          "doc": "res-45295",
+          "ref": "art. 8.5.1, C.29"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "ORD-047",
+    "version": 1,
+    "nucleo": "normas",
+    "tema": "normas.velocidad",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "En la ciudad también hay límites para otros vehículos y zonas. Ordénalos del más bajo al más alto.",
+    "criterio": {
+      "primero": "Límite más bajo",
+      "ultimo": "Límite más alto"
+    },
+    "elementos": [
+      "Patineta eléctrica por la ciclorruta",
+      "Cualquier vehículo en una zona escolar",
+      "Bicicleta eléctrica por la vía",
+      "Carro o moto en una vía urbana"
+    ],
+    "fundamento": {
+      "regla": "25 (eléctricos livianos en ciclo-infraestructura) → 30 (zona escolar) → 40 (bicicletas y patinetas eléctricas) → 50 km/h (vía urbana).",
+      "explicacion": "1. Patineta eléctrica por la ciclorruta: 25 km/h como máximo en la ciclo-infraestructura (artículo 96-1, numeral 7). 2. Zona escolar: 30 km/h, igual que en las zonas residenciales (artículo 106). 3. Bicicleta eléctrica por la vía: 40 km/h como máximo (artículo 106, parágrafo 1). 4. Carro o moto en una vía urbana: 50 km/h, el máximo general en la ciudad (artículo 106). La moto no tiene un límite propio: va con el límite de la vía.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "arts. 96-1 (num. 7) y 106 (y parágrafo 1)"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 3
+  },
+  {
+    "id": "ORD-048",
+    "version": 1,
+    "nucleo": "normas",
+    "tema": "normas.velocidad",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "En carretera, ordena estos límites máximos de velocidad del más bajo al más alto.",
+    "criterio": {
+      "primero": "Límite más bajo",
+      "ultimo": "Límite más alto"
+    },
+    "elementos": [
+      "Camión de servicio público de carga",
+      "Carro o moto en una carretera nacional o departamental",
+      "Carro o moto en doble calzada sin pasos peatonales"
+    ],
+    "fundamento": {
+      "regla": "80 (carga) → 90 (carretera) → 120 km/h (doble calzada sin pasos peatonales), artículo 107.",
+      "explicacion": "1. Servicio público de carga: 80 km/h, aunque la carretera permita más; es un límite propio de ese servicio. 2. Carretera nacional o departamental: 90 km/h como máximo; lo fija el Ministerio o la gobernación según la vía. 3. Doble calzada sin pasos peatonales en su diseño: 120 km/h; si la doble calzada tiene pasos peatonales, el máximo vuelve a ser 90. La moto va con los mismos límites de la vía: la ley no le pone uno especial.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 107"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "ORD-049",
+    "version": 1,
+    "nucleo": "movilidad",
+    "tema": "movilidad.conduccion-preventiva",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "El artículo 108 fija la separación mínima con el vehículo de adelante según la velocidad. Ordena estos rangos de la menor separación a la mayor.",
+    "criterio": {
+      "primero": "Menor separación mínima",
+      "ultimo": "Mayor separación mínima"
+    },
+    "elementos": [
+      "Hasta 30 km/h",
+      "Entre 30 y 60 km/h",
+      "Entre 60 y 80 km/h",
+      "80 km/h o más"
+    ],
+    "fundamento": {
+      "regla": "Hasta 30 km/h: 10 m; de 30 a 60: 20 m; de 60 a 80: 25 m; 80 o más: 30 m (artículo 108).",
+      "explicacion": "1. Hasta 30 km/h: 10 metros, la separación más corta. 2. Entre 30 y 60 km/h: 20 metros, el doble. 3. Entre 60 y 80 km/h: 25 metros; aquí solo suben 5 metros. 4. De 80 km/h en adelante: 30 metros, o la que indique la autoridad. Son mínimos: con piso mojado, poca visibilidad o la moto cargada, deja más. Para memorizar: 10, 20, 25, 30.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 108"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": "Movilidad 4",
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "ORD-050",
+    "version": 1,
+    "nucleo": "movilidad",
+    "tema": "movilidad.conduccion-preventiva",
+    "tipo": "orden",
+    "situacion": "Juliana va en su moto y quiere saber cuánto espacio dejar con el carro de adelante en cuatro momentos de su viaje.",
+    "enunciado": "Ordena los momentos, del que exige más separación mínima al que exige menos.",
+    "criterio": {
+      "primero": "Más separación",
+      "ultimo": "Menos separación"
+    },
+    "elementos": [
+      "En carretera, a 90 km/h",
+      "En carretera, a 70 km/h",
+      "En una avenida, a 45 km/h",
+      "En una calle de barrio, a 20 km/h"
+    ],
+    "fundamento": {
+      "regla": "Más velocidad, más distancia: 30 m, 25 m, 20 m y 10 m (artículo 108).",
+      "explicacion": "1. A 90 km/h: 30 metros, porque va a 80 o más. 2. A 70 km/h: 25 metros, el rango de 60 a 80. 3. A 45 km/h: 20 metros, el rango de 30 a 60. 4. A 20 km/h: 10 metros, el rango de hasta 30. En moto, el manual también recomienda la regla de los 3 segundos, que deja bastante más espacio que estos mínimos.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 108"
+        },
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 96"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": "Movilidad 4",
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "ORD-051",
+    "version": 1,
+    "nucleo": "movilidad",
+    "tema": "movilidad.conduccion-preventiva",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Ordena los pasos de la regla de los 3 segundos para comprobar tu distancia en moto.",
+    "criterio": {
+      "primero": "Primer paso",
+      "ultimo": "Último paso"
+    },
+    "elementos": [
+      "Escoger una referencia fija adelante: un poste, un puente o un aviso",
+      "Esperar a que el vehículo de adelante pase por la referencia",
+      "Contar «mil ciento uno, mil ciento dos, mil ciento tres»",
+      "Si llegas a la referencia antes de terminar de contar, vas muy cerca: abre la distancia"
+    ],
+    "fundamento": {
+      "regla": "Referencia → el de adelante la pasa → cuentas 1101, 1102, 1103 → si llegas antes de terminar, vas muy cerca (manual de la ANSV, pág. 96).",
+      "explicacion": "1. La referencia: primero eliges algo que no se mueva, como un poste, un puente o un aviso. 2. El vehículo de adelante pasa por ella: ese es el momento de empezar a contar, ni antes ni después. 3. Cuentas «1101, 1102, 1103»: cada número dura más o menos un segundo. 4. Comparas: si pasas por la referencia antes de terminar, estás muy cerca; suelta un poco el acelerador hasta recuperar los 3 segundos. Así evitas el choque por alcance.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 96"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": "Movilidad 4",
+    "destacada": false,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "ORD-052",
+    "version": 1,
+    "nucleo": "movilidad",
+    "tema": "movilidad.conduccion-preventiva",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Según lo visto en clase, ordena las zonas de observación desde la más lejana hasta la más cercana a tu vehículo.",
+    "criterio": {
+      "primero": "Más lejos",
+      "ultimo": "Más cerca"
+    },
+    "elementos": [
+      "Zona verde: conducción proactiva",
+      "Zona amarilla: conducción activa",
+      "Zona roja: conducción reactiva"
+    ],
+    "fundamento": {
+      "regla": "⚠️ De clase: verde (lejos, proactiva) → amarilla (media, activa) → roja (muy cerca, reactiva).",
+      "explicacion": "⚠️ De clase: estas zonas las enseñó el profe y no están en el manual de la ANSV. 1. Zona verde: la más lejana; si miras ahí, ves el peligro con tiempo y actúas antes (proactiva). 2. Zona amarilla: la distancia media; todavía alcanzas a ajustar la velocidad o el carril (activa). 3. Zona roja: muy cerca; si el peligro aparece aquí, ya solo te queda reaccionar (reactiva). Truco: como en el semáforo, verde es calma y rojo es frenada. Lo que sí dice el manual (pág. 100): mira lo bastante lejos para reaccionar a tiempo.",
+      "fuentes": [
+        {
+          "doc": "apuntes",
+          "ref": "Movilidad segura y sostenible 4"
+        },
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 100"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "apuntes",
+    "clase": "Movilidad 4",
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "ORD-053",
+    "version": 1,
+    "nucleo": "movilidad",
+    "tema": "movilidad.factores-y-tipos-de-seguridad",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Según lo visto en clase, ordena los tipos de seguridad vial según el momento en que actúan, del primero al último.",
+    "criterio": {
+      "primero": "Antes de salir",
+      "ultimo": "Después del siniestro"
+    },
+    "elementos": [
+      "Preventiva",
+      "Activa",
+      "Pasiva",
+      "Paliativa"
+    ],
+    "fundamento": {
+      "regla": "⚠️ De clase: preventiva (antes de conducir) → activa (evita el choque) → pasiva (reduce las lesiones en el choque) → paliativa (después del siniestro).",
+      "explicacion": "⚠️ Preventiva y paliativa son de clase; el manual de la ANSV solo define la activa y la pasiva. 1. Preventiva: antes de conducir, por ejemplo con educación vial o revisando la moto. 2. Activa: los sistemas destinados a evitar que se produzca el choque, como los frenos con ABS o las luces (manual, pág. 66). 3. Pasiva: los que minimizan los efectos de un choque que ya pasó, como el cinturón o el casco (manual, pág. 80). 4. Paliativa: después del siniestro, con la atención de emergencias y los primeros auxilios. Truco: antes de salir, antes del choque, en el choque y después.",
+      "fuentes": [
+        {
+          "doc": "apuntes",
+          "ref": "Movilidad segura y sostenible 2"
+        },
+        {
+          "doc": "manual-ansv",
+          "ref": "págs. 66 y 80"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "apuntes",
+    "clase": "Movilidad 2",
+    "destacada": false,
+    "moto": false,
+    "dificultad": 1
+  },
+  {
+    "id": "ORD-054",
+    "version": 3,
+    "nucleo": "movilidad",
+    "tema": "movilidad.factores-y-tipos-de-seguridad",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Según lo visto en clase, ordena estos ejemplos según el tipo de seguridad vial al que pertenecen, del que actúa primero al que actúa de último.",
+    "criterio": {
+      "primero": "Actúa primero",
+      "ultimo": "Actúa de último"
+    },
+    "elementos": [
+      "Revisar los frenos y las llantas de la moto antes de salir",
+      "El ABS evita que la rueda se bloquee en una frenada fuerte",
+      "El casco reduce la lesión en la cabeza durante la caída",
+      "Atender al herido con el protocolo PAS mientras llega la ambulancia"
+    ],
+    "fundamento": {
+      "regla": "⚠️ De clase: revisión previa (preventiva) → ABS (activa) → casco (pasiva) → PAS mientras llega la ambulancia (paliativa).",
+      "explicacion": "⚠️ De clase: el profe usa cuatro tipos; el manual de la ANSV solo define activa y pasiva. 1. Revisar la moto antes de salir: es preventiva, actúa antes de conducir (es la revisión preoperacional, manual pág. 65). 2. El ABS: es activa, porque ayuda a evitar el choque (manual, pág. 66). 3. El casco: es pasiva; no evita la caída, pero reduce las lesiones (manual, pág. 92). 4. El PAS mientras llega la ambulancia: es paliativa, actúa después del siniestro; no se traslada al herido por cuenta propia, lo lleva la ambulancia y se socorre sin causar daño adicional (manual, pág. 23). Pregunta clave para activa y pasiva: ¿evita el choque o reduce el daño cuando ya pasó?",
+      "fuentes": [
+        {
+          "doc": "apuntes",
+          "ref": "Movilidad segura y sostenible 2"
+        },
+        {
+          "doc": "manual-ansv",
+          "ref": "págs. 23, 65, 66 y 92"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "apuntes",
+    "clase": "Movilidad 2",
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ORD-055",
+    "version": 1,
+    "nucleo": "normas",
+    "tema": "normas.comparendo-y-procedimiento",
+    "tipo": "orden",
+    "situacion": "A Andrés le ponen un comparendo por una infracción que él dice que no cometió.",
+    "enunciado": "Ordena los pasos del procedimiento, desde el comparendo hasta el recurso.",
+    "criterio": {
+      "primero": "Primer paso",
+      "ultimo": "Último paso"
+    },
+    "elementos": [
+      "El agente lo detiene y le entrega la orden de comparendo",
+      "Se presenta ante la autoridad de tránsito dentro de los 5 días hábiles y no acepta la infracción",
+      "En audiencia pública se decretan y practican las pruebas",
+      "El funcionario lo sanciona o lo absuelve, y la decisión se notifica en estrados",
+      "Si la decisión es de primera instancia y no está de acuerdo, apela oralmente en esa misma audiencia"
+    ],
+    "fundamento": {
+      "regla": "Comparendo → presentarse en 5 días hábiles → audiencia con pruebas → fallo notificado en estrados → recurso en la misma audiencia (artículos 135, 136, 139 y 142).",
+      "explicacion": "1. El comparendo: el agente ordena detener el vehículo y le entrega la orden para que se presente; todavía no es la multa, es la citación. 2. Presentarse en 5 días hábiles: ahí Andrés elige, y como no acepta la infracción, va a audiencia. 3. La audiencia pública: se decretan las pruebas que él pida y las que el funcionario considere útiles. 4. El fallo: lo sancionan o lo absuelven, y se le notifica en estrados, es decir, en la misma audiencia. 5. El recurso: la apelación procede contra la resolución que pone fin a la primera instancia y se interpone oralmente en la audiencia en que se dicta. Hay primera instancia en las multas de más de 20 salarios o con suspensión o cancelación de la licencia (artículo 134).",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "arts. 134, 135, 136, 139 y 142"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": "Normas 2",
+    "destacada": false,
+    "moto": false,
+    "dificultad": 3
+  },
+  {
+    "id": "ORD-056",
+    "version": 1,
+    "nucleo": "normas",
+    "tema": "normas.comparendo-y-procedimiento",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Si aceptas la infracción y haces el curso, ¿cuánto pagas según cuándo pagues? Ordena de lo que pagas menos a lo que pagas más.",
+    "criterio": {
+      "primero": "Pagas menos",
+      "ultimo": "Pagas más"
+    },
+    "elementos": [
+      "Pagar dentro de los 5 días siguientes al comparendo",
+      "Pagar dentro de los 20 días siguientes al comparendo",
+      "Pagar después de los 20 días"
+    ],
+    "fundamento": {
+      "regla": "Dentro de 5 días pagas el 50 %; dentro de 20 días, el 75 %; después, el 100 % más intereses (artículo 136).",
+      "explicacion": "1. Dentro de los 5 días: pagas el 50 % de la multa, siempre que hagas el curso sobre normas de tránsito. 2. Dentro de los 20 días: pagas el 75 %, también con el curso; ojo, el descuento es solo del 25 %. 3. Después: pagas el 100 % más los intereses de mora. El 50 % y el 75 % son lo que pagas, no lo que te descuentan. Con alcohol no hay descuento (artículo 152, parágrafo 5).",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 136, numerales 1 a 3"
+        },
+        {
+          "doc": "ley-769",
+          "ref": "art. 152, parágrafo 5"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "ORD-057",
+    "version": 1,
+    "nucleo": "normas",
+    "tema": "normas.comparendo-y-procedimiento",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Ordena estos plazos del procedimiento de tránsito del más corto al más largo.",
+    "criterio": {
+      "primero": "Plazo más corto",
+      "ultimo": "Plazo más largo"
+    },
+    "elementos": [
+      "Plazo para enviar la fotomulta al propietario",
+      "Plazo para presentarte ante la autoridad después del comparendo",
+      "Tiempo tras el cual, si no te presentas, el proceso sigue sin ti",
+      "Plazo para que la autoridad decida antes de que la acción caduque",
+      "Plazo para que la sanción prescriba"
+    ],
+    "fundamento": {
+      "regla": "3 días hábiles (envío de la fotomulta) → 5 días hábiles (presentarte) → 30 días calendario (sigue sin ti) → 1 año (caducidad) → 3 años (prescripción).",
+      "explicacion": "1. Envío de la fotomulta: 3 días hábiles para mandar la infracción y sus pruebas al propietario (artículo 135). 2. Presentarte: 5 días hábiles desde el comparendo para aceptar o pedir audiencia (artículos 135 y 136). 3. Si no te presentas sin justa causa: pasados 30 días calendario desde la infracción, el proceso sigue sin ti y se falla en audiencia (artículo 136). 4. Caducidad: la autoridad tiene 1 año desde los hechos para decidir la sanción; si no, la acción caduca (artículo 161). 5. Prescripción: la sanción prescribe a los 3 años desde los hechos, salvo que te notifiquen el mandamiento de pago (artículo 159).",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "arts. 135, 136, 159 y 161"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 3
+  },
+  {
+    "id": "ORD-058",
+    "version": 1,
+    "nucleo": "normas",
+    "tema": "normas.comparendo-y-procedimiento",
+    "tipo": "orden",
+    "situacion": "Marcela recibió un comparendo y quiere tener claros los plazos.",
+    "enunciado": "Ordena estos plazos del más largo al más corto.",
+    "criterio": {
+      "primero": "Plazo más largo",
+      "ultimo": "Plazo más corto"
+    },
+    "elementos": [
+      "Prescripción de la sanción",
+      "Caducidad de la acción",
+      "El proceso sigue sin ella si no se presenta",
+      "Presentarse ante la autoridad de tránsito"
+    ],
+    "fundamento": {
+      "regla": "3 años (prescripción) → 1 año (caducidad) → 30 días calendario (sigue sin ella) → 5 días hábiles (presentarse).",
+      "explicacion": "1. Prescripción: 3 años desde los hechos; es el plazo más largo y se interrumpe con la notificación del mandamiento de pago (artículo 159). 2. Caducidad: 1 año desde los hechos para que la autoridad decida la sanción (artículo 161). 3. Si Marcela no se presenta sin justa causa: a los 30 días calendario de la infracción el proceso sigue sin ella (artículo 136). 4. Presentarse: 5 días hábiles, el más corto de estos cuatro; ahí acepta y paga, o no acepta y va a audiencia (artículo 135).",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "arts. 135, 136, 159 y 161"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "ORD-059",
+    "version": 1,
+    "nucleo": "normas",
+    "tema": "normas.documentos",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Ordena estas licencias de conducción de la que dura más a la que dura menos.",
+    "criterio": {
+      "primero": "Dura más",
+      "ultimo": "Dura menos"
+    },
+    "elementos": [
+      "Servicio particular, conductor menor de 60 años",
+      "Servicio particular, conductor de 60 a 80 años",
+      "Servicio público, conductor menor de 60 años",
+      "Servicio particular, conductor mayor de 80 años"
+    ],
+    "fundamento": {
+      "regla": "Particular: 10 años (menor de 60), 5 (de 60 a 80) y 1 (mayor de 80). Público: 3 años (menor de 60) y 1 (mayor de 60). Artículo 22.",
+      "explicacion": "1. Particular, menor de 60 años: 10 años, la más larga. 2. Particular, de 60 a 80 años: 5 años, la mitad. 3. Servicio público, menor de 60 años: 3 años; la de servicio público se renueva más seguido. 4. Particular, mayor de 80 años: 1 año, la más corta. Para renovar se presenta un nuevo examen de aptitud física, mental y de coordinación motriz, y hay que estar a paz y salvo con las multas.",
+      "fuentes": [
+        {
+          "doc": "ley-769",
+          "ref": "art. 22"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "ley",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "ORD-060",
+    "version": 1,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-tecnicas-y-maniobras",
+    "tipo": "orden",
+    "situacion": "Valentina parqueó la moto en una calle empinada y ahora tiene que arrancar en subida, con un carro parqueado justo detrás.",
+    "enunciado": "Ordena los pasos para arrancar la moto en la subida sin que se devuelva.",
+    "criterio": {
+      "primero": "Primer paso",
+      "ultimo": "Último paso"
+    },
+    "elementos": [
+      "Sostener la moto con el freno delantero mientras enciende el motor y mete primera",
+      "Pasar al freno de pie para sostenerla y dejar libre la mano derecha para el acelerador",
+      "Acelerar un poco para tener más potencia",
+      "Soltar el embrague poco a poco"
+    ],
+    "fundamento": {
+      "regla": "Freno delantero (encender y meter primera) → freno de pie → acelerar un poco → soltar el embrague poco a poco (manual de la ANSV, págs. 97–98).",
+      "explicacion": "1. Freno delantero: sostiene la moto mientras enciende y mete primera, para que no se vaya hacia atrás contra el carro. 2. Freno de pie: pasa a sostenerla con el pie porque la mano derecha la necesita para el acelerador. 3. Acelerar un poco: le da la potencia que hace falta para subir. 4. Soltar el embrague poco a poco: cuando el motor baja las revoluciones, la transmisión engranó y el motor ya sostiene la moto; si lo suelta de golpe, la rueda delantera se puede levantar o el motor se puede apagar.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "págs. 97–98"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ORD-061",
+    "version": 1,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-tecnicas-y-maniobras",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Al tomar una curva en moto, ¿en qué orden haces estas tres cosas?",
+    "criterio": {
+      "primero": "Primero",
+      "ultimo": "Último"
+    },
+    "elementos": [
+      "Llegas sin frenar, a la velocidad de paso, y empiezas a inclinar la moto",
+      "Diriges la moto hacia el ápice de la curva",
+      "Aceleras de forma progresiva mientras enderezas la moto"
+    ],
+    "fundamento": {
+      "regla": "Punto de inicio → punto medio o ápice → punto de salida (manual de la ANSV, págs. 99–100).",
+      "explicacion": "1. Punto de inicio: ahí empieza la maniobra con la moto inclinada, y tienes que llegar ya con los frenos sueltos, porque no se entra a la curva frenando. 2. Punto medio o ápice: es hacia donde diriges la moto; si sabes dónde debes estar en la mitad, tienes claros el trazado y la velocidad de salida. 3. Punto de salida: hacia allí vas para seguir en la recta, y aceleras poco a poco a medida que la moto recupera la verticalidad. Truco: entrar despacio, salir acelerando.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "págs. 99–100"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ORD-062",
+    "version": 1,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-tecnicas-y-maniobras",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Ordena la secuencia completa para tomar una curva en moto, desde que la ves venir hasta que sales de ella.",
+    "criterio": {
+      "primero": "Primer paso",
+      "ultimo": "Último paso"
+    },
+    "elementos": [
+      "Mirar desde lejos cómo es la curva y decidir la velocidad y el trazado",
+      "Reducir la velocidad y cambiar de marcha antes de la curva",
+      "Llegar al punto de inicio con los frenos ya sueltos e inclinar la moto",
+      "Dirigir la moto hacia el punto medio (ápice), mirando al punto de fuga",
+      "Acelerar de forma progresiva hacia el punto de salida mientras enderezas la moto"
+    ],
+    "fundamento": {
+      "regla": "Mirar y decidir → reducir y cambiar antes → entrar sin frenar e inclinar → ápice → salir acelerando (manual de la ANSV, págs. 97, 99 y 100).",
+      "explicacion": "1. Mirar desde lejos: calculas si la curva es abierta, cerrada, larga o corta, y con eso decides la velocidad y el trazado. 2. Reducir y cambiar antes: el cambio y la frenada se hacen en la recta, porque un cambio brusco dentro del giro puede hacer patinar la rueda trasera. 3. Punto de inicio: llegas con los frenos sueltos, a la velocidad de paso, y te inclinas para contrarrestar la fuerza que te saca de la curva. 4. Punto medio: diriges la moto hacia el ápice y sigues mirando el punto de fuga, porque la curva se puede cerrar más de lo previsto. 5. Salida: aceleras poco a poco mientras la moto se endereza. Recuerda: la moto va hacia donde miras.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "págs. 97, 99 y 100"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 3
+  },
+  {
+    "id": "ORD-063",
+    "version": 1,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-acompanante",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Ordena los pasos para que el acompañante se suba a la moto de forma segura.",
+    "criterio": {
+      "primero": "Primer paso",
+      "ultimo": "Último paso"
+    },
+    "elementos": [
+      "El conductor, con el motor encendido, pone los dos pies en el suelo y aprieta el freno delantero",
+      "El acompañante, por el lado izquierdo, se apoya en el hombro del conductor y pone el pie izquierdo en el reposapiés",
+      "El acompañante pasa la pierna derecha por encima del asiento"
+    ],
+    "fundamento": {
+      "regla": "Conductor firme (pies en el suelo y freno delantero) → el acompañante se apoya y pisa el reposapiés izquierdo → pasa la pierna derecha (manual de la ANSV, pág. 101).",
+      "explicacion": "1. El conductor se prepara primero: motor encendido, los dos pies en el suelo y el freno delantero apretado, para que la moto no se mueva. 2. El acompañante sube por la izquierda, apoyado en el hombro del conductor y con el pie izquierdo en el reposapiés; por la izquierda, para no quemarse con el escape. 3. Por último pasa la pierna derecha sobre el asiento y queda a horcajadas, con los pies en los reposapiés. Ojo: al subir puede apoyarse en el hombro, pero en marcha va abrazado a la cintura.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 101"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 1
+  },
+  {
+    "id": "ORD-064",
+    "version": 1,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-acompanante",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Ordena todo el recorrido con acompañante, desde que se sube hasta que se baja.",
+    "criterio": {
+      "primero": "Primer momento",
+      "ultimo": "Último momento"
+    },
+    "elementos": [
+      "El conductor pone los dos pies en el suelo y aprieta el freno delantero",
+      "El acompañante sube por el lado izquierdo, apoyado en el hombro del conductor",
+      "En marcha, el acompañante va abrazado a la cintura del conductor y se deja llevar por sus movimientos",
+      "Al llegar, el conductor desengrana la moto y aprieta el freno delantero",
+      "El acompañante se apoya en el reposapiés izquierdo y baja por ese lado"
+    ],
+    "fundamento": {
+      "regla": "Conductor firme → subir por la izquierda → en marcha, abrazado a la cintura → el conductor desengrana y frena → bajar por la izquierda (manual de la ANSV, págs. 101–103).",
+      "explicacion": "1. El conductor se planta con los dos pies en el suelo y el freno delantero, con el motor encendido. 2. El acompañante sube por la izquierda, lejos del escape, apoyado en el hombro del conductor. 3. En marcha va abrazado a la cintura, nunca de los hombros ni de los brazos, y se inclina con el conductor, no en contra. 4. Para bajar, primero el conductor desengrana la moto y aprieta el freno delantero. 5. Solo entonces el acompañante se apoya en el reposapiés izquierdo y baja por la izquierda. Subir y bajar: siempre por la izquierda y con la moto frenada.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "págs. 101–103"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": true,
+    "dificultad": 2
+  },
+  {
+    "id": "ORD-065",
+    "version": 1,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.moto-frenos-abs-cbs",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "¿Qué pasa, en orden, desde que accionas el freno hasta que la rueda gira más despacio? Ordena la cadena.",
+    "criterio": {
+      "primero": "Pasa primero",
+      "ultimo": "Pasa de último"
+    },
+    "elementos": [
+      "Accionas la manigueta o el pedal del freno",
+      "Una válvula envía a presión el líquido de frenos contra unos cilindros",
+      "Los cilindros empujan las pastillas contra el disco",
+      "El roce entre las pastillas y el disco hace que la rueda gire más despacio o se detenga"
+    ],
+    "fundamento": {
+      "regla": "Freno hidráulico: accionar → el líquido a presión llega a los cilindros → pastillas contra el disco → la fricción frena la rueda (manual de la ANSV, págs. 66–67).",
+      "explicacion": "1. Accionas el freno: en la moto, la manigueta para el delantero y el pedal para el trasero. 2. El líquido a presión: por eso se llaman frenos hidráulicos, y por eso el nivel del líquido debe estar en la marca MAX. 3. Las pastillas contra el disco: los cilindros las empujan; en un freno de tambor, lo que roza son las bandas contra la campana. 4. La fricción: a más roce, más disminuye la rotación, hasta detener la rueda. Si el líquido baja aunque lo completes, hay una falla: ve al taller de inmediato.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "págs. 66–68"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": null,
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  },
+  {
+    "id": "ORD-066",
+    "version": 1,
+    "nucleo": "vehiculo",
+    "tema": "vehiculo.puesta-en-marcha",
+    "tipo": "orden",
+    "situacion": null,
+    "enunciado": "Vas a bajar una pendiente larga. Ordena lo que debes hacer.",
+    "criterio": {
+      "primero": "Primero",
+      "ultimo": "Último"
+    },
+    "elementos": [
+      "Antes de empezar a bajar, reducir la velocidad",
+      "Al inicio del descenso, poner el cambio que usarías para subir esa misma cuesta",
+      "Bajar dejando que el motor ayude a frenar, con poco uso de los frenos y nunca en neutro"
+    ],
+    "fundamento": {
+      "regla": "Reducir antes → cambio bajo al inicio del descenso → bajar con el motor, sin neutro (manual de la ANSV, pág. 90).",
+      "explicacion": "1. Reducir la velocidad antes de bajar: hasta un punto en que puedas controlarla sin usar mucho los frenos. 2. Poner el cambio al inicio del descenso: el manual da un truco, el mismo cambio que usarías para subir esa cuesta. 3. Bajar con el motor: así los frenos no se recalientan ni pierden fuerza; nunca en neutro, porque el vehículo toma tanto impulso que los frenos pueden no alcanzar a detenerlo. Es justo lo que se respondió en el Taller 4: reducir la marcha para que el motor ayude a bajar la velocidad.",
+      "fuentes": [
+        {
+          "doc": "manual-ansv",
+          "ref": "pág. 90"
+        },
+        {
+          "doc": "apuntes",
+          "ref": "Taller 4"
+        }
+      ]
+    },
+    "imagen": null,
+    "origen": "manual",
+    "clase": "Taller 4",
+    "destacada": false,
+    "moto": false,
+    "dificultad": 2
+  }
+]
